@@ -16,6 +16,8 @@ Las decisiones D36 a D40 y la spec están en Musa: `docs/musa-v2/04-decisiones.m
 | Nombre, categoría, precio y unidades | Musa, `GET /api/shop/products` |
 | Artista, técnica, medidas y tipo | `core/catalog/pieces.ts`, por código de producto |
 | Foto | `assets/pieces/<código>.webp`; cuáles hay, en `core/catalog/photos.ts` (lo escribe `tools/photos.py`) |
+| Compra y seguimiento | Musa, `POST /api/shop/orders` y `GET /api/shop/orders/{id}/{firma}` |
+| Datos del comprador | Solo en el formulario. No se guardan en el navegador |
 | Estado de un listado | La dirección: filtros, orden, búsqueda y cuántas se ven |
 
 `core/catalog/assemble.ts` los une. Una pieza sin ficha, sin foto o de una categoría desconocida no se muestra.
@@ -38,12 +40,20 @@ Las de Vestra: `core` (datos y estado), `shared` (componentes), `layouts` (cabec
 
 **Defectos de Vestra que no se copiaron:** dependencias con vulnerabilidades, el listado que se perdía al volver, el título igual en todas las fichas, el contraste del pie y el catálogo que fallaba en silencio.
 
+## La compra
+
+- **Reintentar es seguro.** `core/orders/purchase-attempt.ts` guarda una huella de la compra con su clave: repetir lo mismo, también después de recargar, devuelve el mismo pedido.
+- **Se compra lo que se vio.** Se envía el total de la pantalla; si Musa tiene otro, no hay pedido y se enseña el nuevo.
+- **Cada rechazo dice qué hacer:** un dato mal, la bolsa cambió o conviene reintentar (`problemOf`, en `core/orders/order.model.ts`).
+- **La página del pedido pregunta cada 10 segundos** mientras puede avanzar y está a la vista.
+- **El enlace es privado:** la página no lo revela a otros sitios (`referrer`), y quien lo tenga ve el pedido.
+
 ## Cómo se comprueba
 
 | Qué | Dónde |
 |---|---|
 | Unir los datos, la bolsa, el listado, los precios y los favoritos | `npm test` |
-| Contra Musa real: las 24 piezas, filtros, volver atrás, agotado, Musa caída, sin enlaces muertos, accesibilidad (axe) y celular | `npm run e2e` |
+| Contra Musa real: las 24 piezas, filtros, volver atrás, agotado, Musa caída, sin enlaces muertos, accesibilidad (axe) y celular. Y compras reales: de la pieza al pedido, doble clic, corte de red, pieza que se agota, precio que cambia y pedido ajeno | `npm run e2e` |
 
 ## Riesgos conocidos
 

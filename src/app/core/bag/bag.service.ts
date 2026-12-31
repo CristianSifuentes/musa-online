@@ -31,6 +31,11 @@ export class BagService {
     this.save(this.state().filter((_, i) => i !== index));
   }
 
+  // What was just ordered; the rest stays.
+  removeAll(ids: readonly string[]): void {
+    this.save(this.state().filter((line) => !ids.includes(line.id)));
+  }
+
   // Puts a removed line back where it was (the page's "Undo").
   restore(line: BagLine, index: number): void {
     const next = [...this.state()];

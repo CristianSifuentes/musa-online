@@ -37,6 +37,16 @@ export const routes: Routes = [
         loadComponent: () => import('./features/bag/pages/bag-page.component').then((m) => m.BagPageComponent)
       },
       {
+        path: 'checkout',
+        title: $localize`:@@title.checkout:Your details | Musa`,
+        loadComponent: () => import('./features/checkout/pages/checkout-page.component').then((m) => m.CheckoutPageComponent)
+      },
+      {
+        path: 'orders/:id/:signature',
+        title: $localize`:@@title.order:Your order | Musa`,
+        loadComponent: () => import('./features/order/pages/order-page.component').then((m) => m.OrderPageComponent)
+      },
+      {
         path: 'wishlist',
         title: $localize`:@@title.wishlist:Wishlist | Musa`,
         loadComponent: () => import('./features/wishlist/pages/wishlist-page.component').then((m) => m.WishlistPageComponent)

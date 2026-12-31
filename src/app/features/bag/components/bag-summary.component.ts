@@ -1,4 +1,5 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { BagSummary } from '../../../core/bag/bag.model';
 import { itemCount } from '../../../shared/i18n/plurals';
 import { PricePipe } from '../../../shared/pipes/price.pipe';
@@ -7,7 +8,7 @@ import { PricePipe } from '../../../shared/pipes/price.pipe';
 // else, so that is all it shows.
 @Component({
   selector: 'app-bag-summary',
-  imports: [PricePipe],
+  imports: [RouterLink, PricePipe],
   template: `
     <section class="border border-line p-6 sm:p-8" aria-labelledby="summary-heading">
       <h2 id="summary-heading" class="label-caps" i18n="@@summary.title">Summary</h2>
@@ -17,8 +18,9 @@ import { PricePipe } from '../../../shared/pipes/price.pipe';
         <span class="text-xl">{{ summary().total | price }}</span>
       </div>
       <p class="mt-1 text-right text-xs text-muted" i18n="@@summary.demo">Demonstration: it won't be charged</p>
-      <button type="button" class="btn btn-primary mt-6 w-full" disabled i18n="@@summary.continue">Continue</button>
-      <p class="mt-3 text-xs text-muted" i18n="@@summary.soon">Buying is not open yet.</p>
+      @if (summary().count) {
+        <a routerLink="/checkout" class="btn btn-primary mt-6 w-full" i18n="@@summary.continue">Continue</a>
+      }
     </section>
   `,
   changeDetection: ChangeDetectionStrategy.OnPush
