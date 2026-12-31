@@ -13,7 +13,7 @@ for (const path of PAGES) {
     const total = await groups.count();
     expect(total).toBeGreaterThan(0);
 
-    const stored = (key: string) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? '[]').length as number, key);
+    const stored = (key: string) => page.evaluate((k) => (JSON.parse(localStorage.getItem(k) ?? '[]') as unknown[]).length, key);
     for (let i = 0; i < total; i++) {
       // From scratch every time: saving a suggested piece takes it off the suggestions.
       await page.evaluate(() => localStorage.clear());

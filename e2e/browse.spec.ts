@@ -1,5 +1,6 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { Page, expect, test } from '@playwright/test';
+import { json } from './support';
 
 // What Musa's shop API answers for one piece.
 interface ShopProduct {
@@ -19,7 +20,7 @@ test.beforeEach(({ page }) => {
 });
 
 async function pieces(page: Page): Promise<ShopProduct[]> {
-  return (await page.request.get('/api/shop/products')).json();
+  return json<ShopProduct[]>(page.request.get('/api/shop/products'));
 }
 
 test('the 24 pieces are Musa’s, with its price and in its order', async ({ page }) => {
@@ -94,7 +95,7 @@ test('the bag never asks for more than there are, and Undo puts it back', async 
 
 test('a sold out piece is shown, and can’t be bought', async ({ page }) => {
   await page.route('**/api/shop/products', async (route) => {
-    const products: ShopProduct[] = await (await route.fetch()).json();
+    const products = await json<ShopProduct[]>(route.fetch());
     await route.fulfill({ json: products.map((product) => (product.code === 'PINT-101' ? { ...product, stock: 0 } : product)) });
   });
   await page.goto('/product/PINT-101');

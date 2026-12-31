@@ -1,5 +1,6 @@
 import { AxeBuilder } from '@axe-core/playwright';
 import { APIRequestContext, Page, expect, test } from '@playwright/test';
+import { json } from './support';
 
 // Real purchases. The operator's API, open from this machine, checks them on
 // the other side and cancels them at the end: the units come back.
@@ -8,17 +9,21 @@ const orders: number[] = [];
 
 test.afterAll(async ({ request }) => {
   for (const id of orders) {
-    const { customerId } = await (await request.get(`/api/sales/orders/${id}`)).json();
+    const { customerId } = await json<{ customerId: number }>(request.get(`/api/sales/orders/${id}`));
     await request.post(`/api/sales/orders/${id}/cancel`, { data: { reason: 'Prueba E2E' } });
     if (customerId > 100) {
       // Not one of SQLDeep's: made by these tests. Musa doesn't delete.
-      const customer = await (await request.get(`/api/customers/customers/${customerId}`)).json();
+      const customer = await json<object>(request.get(`/api/customers/customers/${customerId}`));
       await request.put(`/api/customers/customers/${customerId}`, { data: { ...customer, isActive: false } });
     }
   }
 });
 
-const stock = async (request: APIRequestContext, code = PIECE): Promise<number> => (await (await request.get(`/api/shop/products/${code}`)).json()).stock;
+const stock = async (request: APIRequestContext, code = PIECE): Promise<number> => (await json<{ stock: number }>(request.get(`/api/shop/products/${code}`))).stock;
+
+// A piece as the operator's API has it.
+const product = async (request: APIRequestContext, code: string) =>
+  (await json<{ productId: number; productCode: string; price: number }[]>(request.get('/api/catalog/products'))).find((p) => p.productCode === code)!;
 
 async function toCheckout(page: Page, code = PIECE) {
   await page.goto(`/product/${code}`);
@@ -82,7 +87,7 @@ test('if the connection drops after buying, trying again finds the same order, e
   const before = await stock(request);
   let first = 0;
   await page.route('**/api/shop/orders', async (route) => {
-    first = (await (await route.fetch()).json()).orderId; // Musa made the order…
+    first = (await json<{ orderId: number }>(route.fetch())).orderId; // Musa made the order…
     await route.abort(); // …and its answer never arrived
   });
   await toCheckout(page);
@@ -119,12 +124,12 @@ test('what is missing is said in its field, and nothing is sent', async ({ page 
 test('if someone else takes the only one, it says which, and the bag shows it', async ({ page, request }) => {
   await toCheckout(page, 'PINT-104');
   await fill(page);
-  const { productId } = (await (await request.get('/api/catalog/products')).json()).find((p: { productCode: string }) => p.productCode === 'PINT-104');
-  const other = await request.post('/api/sales/orders', {
+  const { productId } = await product(request, 'PINT-104');
+  const other = request.post('/api/sales/orders', {
     headers: { 'Idempotency-Key': crypto.randomUUID() },
     data: { customerId: 1, delivery: { street: 'a', city: 'b', country: 'Perú' }, lines: [{ productId, quantity: 1 }] }
   });
-  orders.push((await other.json()).orderId);
+  orders.push((await json<{ orderId: number }>(other)).orderId);
   await confirm(page).click();
   await expect(page.getByRole('alert')).toContainText('Jacarandas');
   await page.getByRole('link', { name: 'Volver a la bolsa' }).click();
@@ -132,7 +137,7 @@ test('if someone else takes the only one, it says which, and the bag shows it', 
 });
 
 test('if the price changes, nothing is ordered and the new total is shown', async ({ page, request }) => {
-  const { productId, price } = (await (await request.get('/api/catalog/products')).json()).find((p: { productCode: string }) => p.productCode === 'ILUS-102');
+  const { productId, price } = await product(request, 'ILUS-102');
   await toCheckout(page, 'ILUS-102');
   await fill(page);
   try {
