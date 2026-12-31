@@ -29,12 +29,12 @@ describe('problemOf', () => {
   });
 
   it('names the piece that sold out', () => {
-    expect(problemOf(409, { code: 'sold_out', codes: ['PINT-101'] }, find)).toMatchObject({ kind: 'bag', message: expect.stringContaining('Lluvia') });
+    expect(problemOf(409, { code: 'sold_out', codes: ['PINT-101'] }, find)).toMatchObject({ kind: 'bag', message: expect.stringContaining('Lluvia') as string });
     expect(problemOf(409, { code: 'sold_out', codes: [] }, find).kind).toBe('bag');
     expect(problemOf(409, { code: 'price_changed' }, find).kind).toBe('bag');
   });
 
   it('invites to try again when there is no answer, and says it is safe', () => {
-    for (const status of [0, 500, 503]) expect(problemOf(status, null, find)).toMatchObject({ kind: 'retry', message: expect.stringContaining("won't be made twice") });
+    for (const status of [0, 500, 503]) expect(problemOf(status, null, find)).toMatchObject({ kind: 'retry', message: expect.stringContaining("won't be made twice") as string });
   });
 });

@@ -94,6 +94,6 @@ export class SiteHeaderComponent {
 
   protected search(event: Event, query: string): void {
     event.preventDefault();
-    this.router.navigate(['/search'], { queryParams: { q: query.trim() || null } });
+    void this.router.navigate(['/search'], { queryParams: { q: query.trim() || null } });
   }
 }

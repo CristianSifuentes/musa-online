@@ -95,6 +95,7 @@
   </nav>
 
   @if (menuOpen()) {
+    <!-- eslint-disable-next-line @angular-eslint/template/click-events-have-key-events, @angular-eslint/template/interactive-supports-focus -- hears the links and buttons inside, which the keyboard reaches and presses -->
     <nav class="border-t border-line bg-canvas lg:hidden" aria-label="Menu" i18n-aria-label="@@header.menu" (click)="menuOpen.set(false)">
       <div class="page-container grid gap-8 py-8">
         <ul class="flex gap-6">

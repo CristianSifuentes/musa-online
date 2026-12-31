@@ -86,7 +86,7 @@ export class CheckoutPageComponent {
     this.placing.set(false);
     if (result.ok) {
       this.bag.removeAll(available.map((entry) => entry.item.id));
-      this.router.navigate(['/orders', result.order.orderId, result.order.signature], { replaceUrl: true, state: { justPlaced: true } });
+      void this.router.navigate(['/orders', result.order.orderId, result.order.signature], { replaceUrl: true, state: { justPlaced: true } });
       return;
     }
     this.problem.set(result.problem);

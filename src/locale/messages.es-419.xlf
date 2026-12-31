@@ -483,7 +483,7 @@
         <target>Idioma</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
-          <context context-type="linenumber">10,11</context>
+          <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.close" datatype="html">
@@ -491,7 +491,7 @@
         <target>Cerrar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
-          <context context-type="linenumber">11,12</context>
+          <context context-type="linenumber">12,13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="locale.languageIntro" datatype="html">
@@ -499,7 +499,7 @@
         <target>Elige el idioma en el que quieres navegar el sitio.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
-          <context context-type="linenumber">15,17</context>
+          <context context-type="linenumber">16,18</context>
         </context-group>
       </trans-unit>
       <trans-unit id="locale.languageNote" datatype="html">
@@ -507,7 +507,7 @@
         <target>La página se recarga en el idioma que elijas. Tu bolsa y tus favoritos no cambian. Los precios siempre están en dólares estadounidenses.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
-          <context context-type="linenumber">34,38</context>
+          <context context-type="linenumber">35,39</context>
         </context-group>
       </trans-unit>
       <trans-unit id="catalog.failed.title" datatype="html">
@@ -635,7 +635,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
-          <context context-type="linenumber">117,118</context>
+          <context context-type="linenumber">118,119</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.title" datatype="html">
@@ -775,7 +775,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
-          <context context-type="linenumber">98,99</context>
+          <context context-type="linenumber">99,100</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.departments" datatype="html">
@@ -819,7 +819,7 @@
         <target>Sí</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
-          <context context-type="linenumber">118,119</context>
+          <context context-type="linenumber">119,120</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.off" datatype="html">
@@ -827,7 +827,7 @@
         <target>No</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
-          <context context-type="linenumber">118,124</context>
+          <context context-type="linenumber">119,125</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.localeButton" datatype="html">

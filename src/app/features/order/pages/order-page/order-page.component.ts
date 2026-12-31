@@ -44,7 +44,7 @@ export class OrderPageComponent {
 
   // Only the navigation that follows a purchase carries it: opening the link
   // later doesn't say thank you again.
-  protected readonly justPlaced = history.state?.justPlaced === true;
+  protected readonly justPlaced = (history.state as { justPlaced?: boolean } | null)?.justPlaced === true;
   protected readonly copied = signal(false);
 
   protected readonly stopped = computed(() => this.value()?.status === 'Cancelled' || this.value()?.status === 'Failed');

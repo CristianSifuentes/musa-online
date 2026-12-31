@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "e2e": "playwright test",
     "photos": "python3 tools/photos.py",
-    "boundaries": "node tools/boundaries.mjs"
+    "boundaries": "node tools/boundaries.mjs",
+    "lint": "eslint ."
   },
   "dependencies": {
     "@angular/common": "^21.2.22",
@@ -30,13 +31,17 @@
     "@angular/compiler-cli": "^21.2.22",
     "@angular/localize": "^21.2.22",
     "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/postcss": "^4.1.12",
     "@types/node": "^22.17.1",
+    "angular-eslint": "^21.4.0",
     "autoprefixer": "^10.4.21",
+    "eslint": "^10.17.0",
     "postcss": "^8.5.6",
     "tailwindcss": "^4.1.12",
     "typescript": "^5.9.2",
+    "typescript-eslint": "^8.79.0",
     "vite-tsconfig-paths": "^5.1.4",
     "vitest": "^4.0.8"
   }

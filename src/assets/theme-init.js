@@ -7,7 +7,7 @@
   var theme = null;
   try {
     theme = localStorage.getItem('musa-online.theme.v1');
-  } catch (e) {
+  } catch {
     // Blocked storage: fall back to the system theme.
   }
   if (theme !== 'light' && theme !== 'dark') {

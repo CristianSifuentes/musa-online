@@ -123,12 +123,12 @@ export class ProductListingPageComponent {
   }
 
   protected update(params: Record<string, string | null>): void {
-    this.router.navigate([], { relativeTo: this.route, queryParams: { show: null, ...params }, queryParamsHandling: 'merge' });
+    void this.router.navigate([], { relativeTo: this.route, queryParams: { show: null, ...params }, queryParamsHandling: 'merge' });
   }
 
   // Replaces the entry, and stays where the reader is.
   protected loadMore(): void {
-    this.router.navigate([], {
+    void this.router.navigate([], {
       relativeTo: this.route,
       queryParams: { show: this.limit() + PAGE_SIZE },
       queryParamsHandling: 'merge',

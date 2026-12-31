@@ -67,8 +67,9 @@ Los componentes conservan su nombre de Vestra, también `designer-card` y `brand
 
 | Qué | Dónde |
 |---|---|
+| El código y el HTML, con las reglas de Angular (D51). Un aviso es un error, y cada excepción lleva su motivo | `npm run lint` |
 | Unir los datos, la bolsa, el listado, los precios y los favoritos | `npm test` |
-| Contra Musa real: las 24 piezas, filtros, volver atrás, agotado, Musa caída, sin enlaces muertos, accesibilidad (axe) y celular. Y compras reales: de la pieza al pedido, doble clic, corte de red, pieza que se agota, precio que cambia y pedido ajeno | `npm run e2e` |
+| Contra Musa real: las 24 piezas, filtros, volver atrás, agotado, Musa caída, sin enlaces muertos, accesibilidad (axe) y celular. Y compras reales: de la pieza al pedido, doble clic, corte de red, pieza que se agota, precio que cambia y pedido ajeno. El selector de idioma y el menú, solo con el teclado | `npm run e2e` |
 
 ## Riesgos conocidos
 

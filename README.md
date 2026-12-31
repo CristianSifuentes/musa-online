@@ -15,6 +15,7 @@ Musa tiene que estar levantada (`tools/verificacion/levantar.sh`, en su reposito
 | La tienda en español, en http://localhost:4300 | `npm start` |
 | En inglés | `npm run start:en` |
 | Pruebas | `npm test` |
+| Revisar el código (lint) | `npm run lint` |
 | Pruebas en el navegador, contra Musa real | `npm run e2e` |
 | Compilar los dos idiomas: español en `/`, inglés en `/en/` | `npm run build` |
 

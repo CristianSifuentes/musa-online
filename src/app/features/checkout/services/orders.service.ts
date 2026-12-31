@@ -28,7 +28,9 @@ export class OrdersService {
       this.finish();
       return { ok: true, order };
     } catch (error) {
-      const { status, error: body } = error instanceof HttpErrorResponse ? error : { status: 0, error: null };
+      const refusal = error instanceof HttpErrorResponse ? error : null;
+      const status = refusal?.status ?? 0;
+      const body: unknown = refusal?.error ?? null;
       if (status === 409) {
         this.finish();
       }
