@@ -1,9 +1,11 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Department, departmentInfo, featureDesigner } from '../../../core/catalog';
+import { departmentInfo } from '../../../core/data/taxonomy';
+import { Department } from '../../../core/models/catalog.model';
 import { CatalogStore } from '../../../core/services/catalog.store';
-import { BrandTile, BrandTilesComponent } from '../../../shared/ui/brand-tiles/brand-tiles.component';
-import { BreadcrumbComponent } from '../../../shared/ui/breadcrumb/breadcrumb.component';
+import { featureDesigner } from '../../../core/utils/designers';
+import { BrandTile, BrandTilesComponent } from '../../../shared/components/brand-tiles.component';
+import { BreadcrumbComponent } from '../../../shared/components/breadcrumb.component';
 
 const LETTERS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ', '#'];
 

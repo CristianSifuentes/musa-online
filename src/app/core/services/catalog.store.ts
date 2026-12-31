@@ -1,8 +1,8 @@
 import { httpResource } from '@angular/common/http';
-import { Injectable, computed, isDevMode } from '@angular/core';
-import { ShopProduct, assemble } from '../catalog/assemble';
-import { CatalogItem, Department } from '../catalog/catalog.model';
-import { PHOTOS } from '../catalog/photos';
+import { computed, Injectable, isDevMode } from '@angular/core';
+import { PHOTOS } from '../data/photos';
+import { CatalogItem, Department } from '../models/catalog.model';
+import { assemble, ShopProduct } from '../utils/assemble';
 
 // The one source of pieces for every feature: Musa's shop API. Loaded once;
 // pages derive their views from it with computed(). If Musa doesn't answer,

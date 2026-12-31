@@ -1,13 +1,14 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, DestroyRef, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { BagEntry, BagLine, summarizeBag } from '../../../core/bag/bag.model';
-import { BagService } from '../../../core/bag/bag.service';
-import { CatalogItem, DEPARTMENTS } from '../../../core/catalog';
+import { DEPARTMENTS } from '../../../core/data/taxonomy';
+import { BagEntry, BagLine, summarizeBag } from '../../../core/models/bag.model';
+import { CatalogItem } from '../../../core/models/catalog.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
 import { RecentlyViewedService } from '../../../core/services/recently-viewed.service';
 import { WishlistService } from '../../../core/services/wishlist.service';
-import { ProductCardComponent } from '../../../shared/ui/product-card/product-card.component';
-import { ProductCarouselComponent } from '../../../shared/ui/product-carousel/product-carousel.component';
+import { ProductCardComponent } from '../../../shared/components/product-card.component';
+import { ProductCarouselComponent } from '../../../shared/components/product-carousel.component';
 import { BagLineComponent } from '../components/bag-line.component';
 import { BagSummaryComponent } from '../components/bag-summary.component';
 

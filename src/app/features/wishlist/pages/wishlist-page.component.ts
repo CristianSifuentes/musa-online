@@ -1,10 +1,11 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, DestroyRef, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { CatalogItem, DEPARTMENTS } from '../../../core/catalog';
+import { DEPARTMENTS } from '../../../core/data/taxonomy';
+import { CatalogItem } from '../../../core/models/catalog.model';
 import { CatalogStore } from '../../../core/services/catalog.store';
 import { WishlistService } from '../../../core/services/wishlist.service';
-import { BreadcrumbComponent } from '../../../shared/ui/breadcrumb/breadcrumb.component';
-import { ProductCarouselComponent } from '../../../shared/ui/product-carousel/product-carousel.component';
+import { BreadcrumbComponent } from '../../../shared/components/breadcrumb.component';
+import { ProductCarouselComponent } from '../../../shared/components/product-carousel.component';
 import { WishlistCardComponent } from '../components/wishlist-card.component';
 
 type WishlistFilter = 'all' | 'available' | 'sold-out';

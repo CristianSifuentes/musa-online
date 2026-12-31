@@ -1,11 +1,12 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
-import { CATEGORIES, Department, ProductCategory, ProductEdit, categoryInfo, categoryLabel, departmentInfo, editInfo, isCategory, isEdit } from '../../../core/catalog';
+import { CATEGORIES, categoryInfo, categoryLabel, departmentInfo, editInfo, isCategory, isEdit } from '../../../core/data/taxonomy';
+import { Department, ProductCategory, ProductEdit } from '../../../core/models/catalog.model';
 import { CatalogStore } from '../../../core/services/catalog.store';
-import { BreadcrumbComponent, Crumb } from '../../../shared/ui/breadcrumb/breadcrumb.component';
-import { ProductCardComponent } from '../../../shared/ui/product-card/product-card.component';
-import { EVERYTHING, LISTING_SORTS, ListingSort, artistsIn, isListingSort, queryCatalog } from '../listing.query';
+import { artistsIn, EVERYTHING, isListingSort, LISTING_SORTS, ListingSort, queryCatalog } from '../../../core/utils/listing.query';
+import { BreadcrumbComponent, Crumb } from '../../../shared/components/breadcrumb.component';
+import { ProductCardComponent } from '../../../shared/components/product-card.component';
 
 const PAGE_SIZE = 8;
 

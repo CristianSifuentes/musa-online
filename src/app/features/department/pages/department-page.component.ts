@@ -1,18 +1,21 @@
 import { ChangeDetectionStrategy, Component, computed, inject, input } from '@angular/core';
 import { Params, RouterLink } from '@angular/router';
-import { CATEGORIES, CatalogItem, Department, EDITS, MISSING_PHOTO, departmentInfo, featureDesigner, isCategory, isEdit } from '../../../core/catalog';
-import { formatMoney } from '../../../core/locale';
+import { CATEGORIES, departmentInfo, EDITS, isCategory, isEdit } from '../../../core/data/taxonomy';
+import { CatalogItem, Department } from '../../../core/models/catalog.model';
 import { CatalogStore } from '../../../core/services/catalog.store';
-import { BrandTile, BrandTilesComponent } from '../../../shared/ui/brand-tiles/brand-tiles.component';
-import { BreadcrumbComponent } from '../../../shared/ui/breadcrumb/breadcrumb.component';
-import { EditTile, EditTilesComponent } from '../../../shared/ui/edit-tiles/edit-tiles.component';
-import { EditorialStoryComponent } from '../../../shared/ui/editorial-story/editorial-story.component';
-import { DirectoryColumn, LinkDirectoryComponent } from '../../../shared/ui/link-directory/link-directory.component';
-import { PageHeroComponent } from '../../../shared/ui/page-hero/page-hero.component';
-import { ProductCarouselComponent } from '../../../shared/ui/product-carousel/product-carousel.component';
-import { EVERYTHING, artistsIn, isListingSort, queryCatalog } from '../../listing/listing.query';
+import { MISSING_PHOTO } from '../../../core/utils/assemble';
+import { featureDesigner } from '../../../core/utils/designers';
+import { artistsIn, EVERYTHING, isListingSort, queryCatalog } from '../../../core/utils/listing.query';
+import { BrandTile, BrandTilesComponent } from '../../../shared/components/brand-tiles.component';
+import { BreadcrumbComponent } from '../../../shared/components/breadcrumb.component';
+import { ProductCarouselComponent } from '../../../shared/components/product-carousel.component';
+import { formatMoney } from '../../../shared/utils/money';
+import { pieceCount } from '../../../shared/utils/plurals';
+import { EditTile, EditTilesComponent } from '../components/edit-tiles.component';
+import { EditorialStoryComponent } from '../components/editorial-story.component';
+import { DirectoryColumn, LinkDirectoryComponent } from '../components/link-directory.component';
+import { PageHeroComponent } from '../components/page-hero.component';
 import { DEPARTMENT_CONTENT } from '../data/department-content';
-import { pieceCount } from '../../../shared/i18n/plurals';
 
 const CATEGORY_COLUMNS: Record<number, string> = { 1: 'md:grid-cols-1', 2: 'md:grid-cols-2', 3: 'md:grid-cols-3' };
 

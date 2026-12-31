@@ -7,7 +7,7 @@
         <target><x id="department"/> · Todas las piezas | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">17</context>
+          <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.departmentArtists" datatype="html">
@@ -23,7 +23,7 @@
         <target>Musa | Arte y diseño</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">29</context>
+          <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.search" datatype="html">
@@ -31,7 +31,7 @@
         <target>Todas las piezas | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">33</context>
+          <context context-type="linenumber">42</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.bag" datatype="html">
@@ -39,7 +39,7 @@
         <target>Bolsa | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">36</context>
+          <context context-type="linenumber">45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.checkout" datatype="html">
@@ -47,7 +47,7 @@
         <target>Tus datos | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">41</context>
+          <context context-type="linenumber">50</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.order" datatype="html">
@@ -55,7 +55,7 @@
         <target>Tu pedido | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">46</context>
+          <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.wishlist" datatype="html">
@@ -63,7 +63,7 @@
         <target>Favoritos | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">51</context>
+          <context context-type="linenumber">60</context>
         </context-group>
       </trans-unit>
       <trans-unit id="title.notFound" datatype="html">
@@ -71,50 +71,18 @@
         <target>Página no encontrada | Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/app.routes.ts</context>
-          <context context-type="linenumber">62</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="kind.original" datatype="html">
-        <source>Original, one of a kind</source>
-        <target>Original, pieza única</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/catalog.model.ts</context>
-          <context context-type="linenumber">37</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="kind.edition" datatype="html">
-        <source>Edition of <x id="size" equiv-text="item.editionSize ?? 0"/></source>
-        <target>Edición de <x id="size"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/catalog.model.ts</context>
-          <context context-type="linenumber">39</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="kind.print" datatype="html">
-        <source>Open edition print</source>
-        <target>Lámina, edición abierta</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/catalog.model.ts</context>
-          <context context-type="linenumber">41</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="kind.handmade" datatype="html">
-        <source>Handmade</source>
-        <target>Hecho a mano</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/catalog.model.ts</context>
-          <context context-type="linenumber">43</context>
+          <context context-type="linenumber">71</context>
         </context-group>
       </trans-unit>
       <trans-unit id="technique.oil-on-canvas" datatype="html">
         <source>Oil on canvas</source>
         <target>Óleo sobre lienzo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">15</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
@@ -122,7 +90,7 @@
         <source>Acrylic on canvas</source>
         <target>Acrílico sobre lienzo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
@@ -130,7 +98,7 @@
         <source>Watercolor on paper</source>
         <target>Acuarela sobre papel</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
@@ -138,7 +106,7 @@
         <source>Bronze</source>
         <target>Bronce</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -146,7 +114,7 @@
         <source>Mesquite wood</source>
         <target>Madera de mezquite</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">20</context>
         </context-group>
       </trans-unit>
@@ -154,7 +122,7 @@
         <source>Volcanic stone</source>
         <target>Piedra volcánica</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">21</context>
         </context-group>
       </trans-unit>
@@ -162,19 +130,19 @@
         <source>Pigment print</source>
         <target>Impresión de pigmento</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">22</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">23</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">24</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
@@ -182,7 +150,7 @@
         <source>Burnished clay vessel</source>
         <target>Vasija de barro bruñido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
@@ -190,7 +158,7 @@
         <source>Glazed stoneware vase</source>
         <target>Jarrón de gres esmaltado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">27</context>
         </context-group>
       </trans-unit>
@@ -198,7 +166,7 @@
         <source>Stoneware bowl</source>
         <target>Cuenco de gres</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
@@ -206,7 +174,7 @@
         <source>Pair of stoneware cups</source>
         <target>Par de tazas de gres</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
@@ -214,7 +182,7 @@
         <source>Linocut</source>
         <target>Linograbado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">30</context>
         </context-group>
       </trans-unit>
@@ -222,7 +190,7 @@
         <source>Two-color screen print</source>
         <target>Serigrafía a dos tintas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">31</context>
         </context-group>
       </trans-unit>
@@ -230,7 +198,7 @@
         <source>Woodcut</source>
         <target>Xilografía</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
@@ -238,7 +206,7 @@
         <source>Lithograph</source>
         <target>Litografía</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">33</context>
         </context-group>
       </trans-unit>
@@ -246,11 +214,11 @@
         <source>Print on cotton paper</source>
         <target>Lámina en papel de algodón</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">34</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">35</context>
         </context-group>
       </trans-unit>
@@ -258,7 +226,7 @@
         <source>Handwoven wool tapestry</source>
         <target>Tapiz de lana tejido a mano</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
@@ -266,7 +234,7 @@
         <source>Wool blanket</source>
         <target>Manta de lana</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">37</context>
         </context-group>
       </trans-unit>
@@ -274,7 +242,7 @@
         <source>Mirror with a hammered copper frame</source>
         <target>Espejo con marco de cobre martillado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/pieces.ts</context>
+          <context context-type="sourcefile">src/app/core/data/pieces.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
@@ -282,7 +250,7 @@
         <source>Art</source>
         <target>Arte</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">10</context>
         </context-group>
         <context-group purpose="location">
@@ -294,7 +262,7 @@
         <source>Editions</source>
         <target>Ediciones</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">11</context>
         </context-group>
         <context-group purpose="location">
@@ -306,7 +274,7 @@
         <source>Home</source>
         <target>Hogar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">12</context>
         </context-group>
         <context-group purpose="location">
@@ -318,7 +286,7 @@
         <source>Painting</source>
         <target>Pintura</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">27</context>
         </context-group>
         <context-group purpose="location">
@@ -330,7 +298,7 @@
         <source>Oils, acrylics and watercolors. Each one is an original: there is no other.</source>
         <target>Óleos, acrílicos y acuarelas. Cada una es un original: no hay otra.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">30</context>
         </context-group>
       </trans-unit>
@@ -338,7 +306,7 @@
         <source>Sculpture</source>
         <target>Escultura</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">34</context>
         </context-group>
         <context-group purpose="location">
@@ -354,7 +322,7 @@
         <source>Bronze, wood and stone, as a single piece or in very short editions.</source>
         <target>Bronce, madera y piedra, en pieza única o en ediciones muy cortas.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">37</context>
         </context-group>
       </trans-unit>
@@ -362,7 +330,7 @@
         <source>Photography</source>
         <target>Fotografía</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">41</context>
         </context-group>
         <context-group purpose="location">
@@ -374,7 +342,7 @@
         <source>Pigment prints in limited editions, framed and ready to hang.</source>
         <target>Impresiones de pigmento en ediciones limitadas, enmarcadas y listas para colgar.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
@@ -382,7 +350,7 @@
         <source>Prints</source>
         <target>Grabado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">48</context>
         </context-group>
         <context-group purpose="location">
@@ -394,7 +362,7 @@
         <source>Linocuts, screen prints, woodcuts and lithographs in numbered editions.</source>
         <target>Linograbados, serigrafías, xilografías y litografías en ediciones numeradas.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">51</context>
         </context-group>
       </trans-unit>
@@ -402,7 +370,7 @@
         <source>Illustration</source>
         <target>Ilustración</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">55</context>
         </context-group>
         <context-group purpose="location">
@@ -418,7 +386,7 @@
         <source>Illustrated prints on cotton paper: an easy way to start a wall.</source>
         <target>Láminas ilustradas en papel de algodón: una forma fácil de empezar una pared.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">58</context>
         </context-group>
       </trans-unit>
@@ -426,7 +394,7 @@
         <source>Ceramics</source>
         <target>Cerámica</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">62</context>
         </context-group>
         <context-group purpose="location">
@@ -438,7 +406,7 @@
         <source>Clay and stoneware shaped by hand, each piece slightly different.</source>
         <target>Barro y gres trabajados a mano; cada pieza es un poco distinta.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">65</context>
         </context-group>
       </trans-unit>
@@ -446,7 +414,7 @@
         <source>Home &amp; design</source>
         <target>Hogar y diseño</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">69</context>
         </context-group>
         <context-group purpose="location">
@@ -462,7 +430,7 @@
         <source>Textiles and mirrors made by hand, to live with every day.</source>
         <target>Textiles y espejos hechos a mano, para vivir con ellos todos los días.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">72</context>
         </context-group>
       </trans-unit>
@@ -470,7 +438,7 @@
         <source>One of a kind</source>
         <target>Piezas únicas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">88</context>
         </context-group>
       </trans-unit>
@@ -478,7 +446,7 @@
         <source>Originals: there is only one of each. When it sells, it is gone.</source>
         <target>Originales: hay uno solo de cada uno. Cuando se vende, ya no hay más.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">89</context>
         </context-group>
       </trans-unit>
@@ -486,7 +454,7 @@
         <source>Gifts up to USD 150</source>
         <target>Regalos hasta USD 150</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">93</context>
         </context-group>
         <context-group purpose="location">
@@ -506,15 +474,431 @@
         <source>Pieces that are easy to give, all of them made by hand or in small runs.</source>
         <target>Piezas fáciles de regalar, hechas a mano o en tirajes pequeños.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/catalog/taxonomy.ts</context>
+          <context context-type="sourcefile">src/app/core/data/taxonomy.ts</context>
           <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="locale.language" datatype="html">
+        <source>Language</source>
+        <target>Idioma</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="common.close" datatype="html">
+        <source>Close</source>
+        <target>Cerrar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="locale.languageIntro" datatype="html">
+        <source>Choose the language you want to browse the site in.</source>
+        <target>Elige el idioma en el que quieres navegar el sitio.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="linenumber">15,17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="locale.languageNote" datatype="html">
+        <source> The page reloads in the language you choose. Your bag and wishlist stay as they are. Prices are always in US dollars. </source>
+        <target>La página se recarga en el idioma que elijas. Tu bolsa y tus favoritos no cambian. Los precios siempre están en dólares estadounidenses.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="linenumber">34,38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="catalog.failed.title" datatype="html">
+        <source>We can&apos;t show the pieces right now</source>
+        <target>Ahora no podemos mostrar las piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="linenumber">5,6</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="catalog.failed.text" datatype="html">
+        <source>Musa isn&apos;t answering. Your bag and wishlist are safe.</source>
+        <target>Musa no responde. Tu bolsa y tus favoritos están a salvo.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="catalog.failed.retry" datatype="html">
+        <source>Try again</source>
+        <target>Intentar de nuevo</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="linenumber">7,14</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="linenumber">62,67</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="linenumber">73,76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.label" datatype="html">
+        <source>About this store</source>
+        <target>Sobre esta tienda</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.guest" datatype="html">
+        <source>Buy as a guest</source>
+        <target>Compra como invitado</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.guestText" datatype="html">
+        <source>No account and no password</source>
+        <target>Sin cuenta ni contraseña</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.demo" datatype="html">
+        <source>This is a demonstration</source>
+        <target>Es una demostración</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.demoText" datatype="html">
+        <source>Pieces, artists and photos are invented. Nothing is charged or shipped</source>
+        <target>Las piezas, los artistas y las fotos son inventados. No se cobra ni se envía nada</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.track" datatype="html">
+        <source>Follow your order</source>
+        <target>Sigue tu pedido</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="service.trackText" datatype="html">
+        <source>You get a private link when you buy</source>
+        <target>Al comprar recibes un enlace privado</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="footer.demo" datatype="html">
+        <source> Demonstration store. The pieces, the artists and the photos are invented; the photos were made with artificial intelligence. Nothing is charged or shipped. </source>
+        <target>Tienda de demostración. Las piezas, los artistas y las fotos son inventados; las fotos se hicieron con inteligencia artificial. No se cobra ni se envía nada.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">21,23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="footer.data" datatype="html">
+        <source>Please don&apos;t enter real personal data.</source>
+        <target>No escribas datos personales reales.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">23,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="footer.currency" datatype="html">
+        <source>Prices in USD</source>
+        <target>Precios en USD</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">35,40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="theme.dark" datatype="html">
+        <source>Dark theme</source>
+        <target>Tema oscuro</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">41,43</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">36,39</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">117,118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="theme.title" datatype="html">
+        <source>Theme</source>
+        <target>Tema</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">49,50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="theme.darkShort" datatype="html">
+        <source>Dark</source>
+        <target>Oscuro</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">50,51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="theme.light" datatype="html">
+        <source>Light</source>
+        <target>Claro</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="linenumber">50,53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="footer.localeButton" datatype="html">
+        <source>Change language. Now: <x id="language" equiv-text="this.locale.language.name"/></source>
+        <target>Cambiar idioma. Ahora: <x id="language"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.all" datatype="html">
+        <source>All pieces</source>
+        <target>Todas las piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.artists" datatype="html">
+        <source>Artists</source>
+        <target>Artistas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/home/components/brand-strip.component.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="footer.yours" datatype="html">
+        <source>Yours</source>
+        <target>Lo tuyo</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.bag" datatype="html">
+        <source>Shopping bag</source>
+        <target>Bolsa de compras</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="nav.wishlist" datatype="html">
+        <source>Wishlist</source>
+        <target>Favoritos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.promo" datatype="html">
+        <source>Demonstration store · Nothing is charged or shipped</source>
+        <target>Tienda de demostración · No se cobra ni se envía nada</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">1,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.menu" datatype="html">
+        <source>Menu</source>
+        <target>Menú</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">6</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">98,99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.departments" datatype="html">
+        <source>Departments</source>
+        <target>Departamentos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.home" datatype="html">
+        <source>Musa home</source>
+        <target>Inicio de Musa</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">28,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.search" datatype="html">
+        <source>Search</source>
+        <target>Buscar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">59,60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.searchProducts" datatype="html">
+        <source>Search products</source>
+        <target>Buscar productos</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">57,59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="theme.on" datatype="html">
+        <source>On</source>
+        <target>Sí</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">118,119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="theme.off" datatype="html">
+        <source>Off</source>
+        <target>No</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="linenumber">118,124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.localeButton" datatype="html">
+        <source>Language: <x id="language" equiv-text="this.locale.language.name"/>. Prices in US dollars</source>
+        <target>Idioma: <x id="language"/>. Precios en dólares estadounidenses</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.wishlistLink" datatype="html">
+        <source>Wishlist, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())"/></source>
+        <target>Favoritos, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())" /></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.bagLink" datatype="html">
+        <source>Shopping bag, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())"/></source>
+        <target>Bolsa de compras, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())" /></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="header.categories" datatype="html">
+        <source><x id="INTERPOLATION" equiv-text="this.activeInfo().label"/> categories</source>
+        <target>Categorías de <x id="INTERPOLATION" equiv-text="this.activeInfo().label" /></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="kind.original" datatype="html">
+        <source>Original, one of a kind</source>
+        <target>Original, pieza única</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/models/catalog.model.ts</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="kind.edition" datatype="html">
+        <source>Edition of <x id="size" equiv-text="item.editionSize ?? 0"/></source>
+        <target>Edición de <x id="size"/></target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/models/catalog.model.ts</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="kind.print" datatype="html">
+        <source>Open edition print</source>
+        <target>Lámina, edición abierta</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/models/catalog.model.ts</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="kind.handmade" datatype="html">
+        <source>Handmade</source>
+        <target>Hecho a mano</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/core/models/catalog.model.ts</context>
+          <context context-type="linenumber">43</context>
         </context-group>
       </trans-unit>
       <trans-unit id="language.es419" datatype="html">
         <source>Spanish</source>
         <target>Español</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/locale/locale.model.ts</context>
+          <context context-type="sourcefile">src/app/core/models/locale.model.ts</context>
           <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
@@ -522,112 +906,36 @@
         <source>English</source>
         <target>Inglés</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/locale/locale.model.ts</context>
+          <context context-type="sourcefile">src/app/core/models/locale.model.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="checkout.error.required" datatype="html">
-        <source>This is needed to place the order.</source>
-        <target>Hace falta para hacer el pedido.</target>
+      <trans-unit id="sort.featured" datatype="html">
+        <source>Featured</source>
+        <target>Destacadas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">60</context>
+          <context context-type="sourcefile">src/app/core/utils/listing.query.ts</context>
+          <context context-type="linenumber">7</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="checkout.error.long" datatype="html">
-        <source>At most <x id="limit" equiv-text="limit"/> characters.</source>
-        <target>Como máximo <x id="limit"/> caracteres.</target>
+      <trans-unit id="sort.priceAsc" datatype="html">
+        <source>Price: low to high</source>
+        <target>Precio: de menor a mayor</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">71</context>
+          <context context-type="sourcefile">src/app/core/utils/listing.query.ts</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="linenumber">124</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="checkout.error.email" datatype="html">
-        <source>This doesn&apos;t look like an email address.</source>
-        <target>No parece un correo electrónico.</target>
+      <trans-unit id="sort.priceDesc" datatype="html">
+        <source>Price: high to low</source>
+        <target>Precio: de mayor a menor</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">75</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.error.country" datatype="html">
-        <source>Choose a country.</source>
-        <target>Elige un país.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">78</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.error.emailRefused" datatype="html">
-        <source>This email can&apos;t be used. Try another one.</source>
-        <target>Este correo no se puede usar. Prueba con otro.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">99</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.bag" datatype="html">
-        <source>Something in your bag can&apos;t be bought. Check it and try again.</source>
-        <target>Algo de tu bolsa no se puede comprar. Revísala e inténtalo de nuevo.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">105</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.soldOut" datatype="html">
-        <source>Someone got there first: there aren&apos;t enough left of <x id="pieces" equiv-text="titles"/>. Nothing was ordered.</source>
-        <target>Alguien llegó antes: ya no hay suficientes de <x id="pieces"/>. No se hizo ningún pedido.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">111</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.soldOutAny" datatype="html">
-        <source>Someone got there first: a piece in your bag sold out. Nothing was ordered.</source>
-        <target>Alguien llegó antes: una pieza de tu bolsa se agotó. No se hizo ningún pedido.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">111</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.price" datatype="html">
-        <source>The price changed while you were buying. Nothing was ordered: check the new total before you confirm.</source>
-        <target>El precio cambió mientras comprabas. No se hizo ningún pedido: revisa el nuevo total antes de confirmar.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">113</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.unavailable" datatype="html">
-        <source>A piece in your bag is no longer in the store. Nothing was ordered.</source>
-        <target>Una pieza de tu bolsa ya no está en la tienda. No se hizo ningún pedido.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">115</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.cancelled" datatype="html">
-        <source>That order was cancelled. Confirm again to place a new one.</source>
-        <target>Ese pedido se canceló. Confirma otra vez para hacer uno nuevo.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">117</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.access" datatype="html">
-        <source>Your access to the demonstration ended. Reload the page to enter again: your bag is safe.</source>
-        <target>Tu acceso a la demostración terminó. Recarga la página para volver a entrar: tu bolsa está a salvo.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">121</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="checkout.problem.noAnswer" datatype="html">
-        <source>Musa didn&apos;t answer in time. Try again: even if the order was already made, it won&apos;t be made twice.</source>
-        <target>Musa no respondió a tiempo. Inténtalo de nuevo: aunque el pedido ya se haya hecho, no se hará dos veces.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/orders/order.model.ts</context>
-          <context context-type="linenumber">123</context>
+          <context context-type="sourcefile">src/app/core/utils/listing.query.ts</context>
+          <context context-type="linenumber">9</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.soldOutAfter" datatype="html">
@@ -700,22 +1008,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
           <context context-type="linenumber">10,13</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.bag" datatype="html">
-        <source>Shopping bag</source>
-        <target>Bolsa de compras</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
-          <context context-type="linenumber">4,5</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
-          <context context-type="linenumber">29</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.ts</context>
-          <context context-type="linenumber">47</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.count" datatype="html">
@@ -867,7 +1159,7 @@
         <target>No se cobra nada</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">37</context>
+          <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.demoText" datatype="html">
@@ -875,7 +1167,7 @@
         <target>Es una demostración: puedes llegar hasta el final.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">38</context>
+          <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.price" datatype="html">
@@ -883,7 +1175,7 @@
         <target>El precio que ves</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">42</context>
+          <context context-type="linenumber">43</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.priceText" datatype="html">
@@ -891,7 +1183,7 @@
         <target>Si cambia mientras compras, te avisamos antes de hacer el pedido.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">43</context>
+          <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.track" datatype="html">
@@ -899,7 +1191,7 @@
         <target>Síguelo hasta la puerta</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">47</context>
+          <context context-type="linenumber">48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.trackText" datatype="html">
@@ -907,7 +1199,7 @@
         <target>Un enlace privado te muestra cómo va tu pedido.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">48</context>
+          <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.removed" datatype="html">
@@ -915,7 +1207,7 @@
         <target>Quitaste <x id="title"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">89</context>
+          <context context-type="linenumber">90</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.moved" datatype="html">
@@ -923,7 +1215,7 @@
         <target>Pasaste <x id="title"/> a favoritos</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
-          <context context-type="linenumber">98</context>
+          <context context-type="linenumber">99</context>
         </context-group>
       </trans-unit>
       <trans-unit id="artists.intro" datatype="html">
@@ -947,55 +1239,131 @@
         <target>Inicio</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
-          <context context-type="linenumber">32</context>
+          <context context-type="linenumber">34</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
-          <context context-type="linenumber">28</context>
+          <context context-type="linenumber">29</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">50</context>
+          <context context-type="linenumber">53</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">12</context>
+          <context context-type="linenumber">13</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">64</context>
+          <context context-type="linenumber">65</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">33</context>
+          <context context-type="linenumber">34</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="nav.artists" datatype="html">
-        <source>Artists</source>
-        <target>Artistas</target>
+      <trans-unit id="checkout.error.required" datatype="html">
+        <source>This is needed to place the order.</source>
+        <target>Hace falta para hacer el pedido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
-          <context context-type="linenumber">33</context>
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">48</context>
         </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.error.long" datatype="html">
+        <source>At most <x id="limit" equiv-text="limit"/> characters.</source>
+        <target>Como máximo <x id="limit"/> caracteres.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">63</context>
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">60</context>
         </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.error.email" datatype="html">
+        <source>This doesn&apos;t look like an email address.</source>
+        <target>No parece un correo electrónico.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.error.country" datatype="html">
+        <source>Choose a country.</source>
+        <target>Elige un país.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.error.emailRefused" datatype="html">
+        <source>This email can&apos;t be used. Try another one.</source>
+        <target>Este correo no se puede usar. Prueba con otro.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.bag" datatype="html">
+        <source>Something in your bag can&apos;t be bought. Check it and try again.</source>
+        <target>Algo de tu bolsa no se puede comprar. Revísala e inténtalo de nuevo.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.soldOut" datatype="html">
+        <source>Someone got there first: there aren&apos;t enough left of <x id="pieces" equiv-text="titles"/>. Nothing was ordered.</source>
+        <target>Alguien llegó antes: ya no hay suficientes de <x id="pieces"/>. No se hizo ningún pedido.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.soldOutAny" datatype="html">
+        <source>Someone got there first: a piece in your bag sold out. Nothing was ordered.</source>
+        <target>Alguien llegó antes: una pieza de tu bolsa se agotó. No se hizo ningún pedido.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.price" datatype="html">
+        <source>The price changed while you were buying. Nothing was ordered: check the new total before you confirm.</source>
+        <target>El precio cambió mientras comprabas. No se hizo ningún pedido: revisa el nuevo total antes de confirmar.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.unavailable" datatype="html">
+        <source>A piece in your bag is no longer in the store. Nothing was ordered.</source>
+        <target>Una pieza de tu bolsa ya no está en la tienda. No se hizo ningún pedido.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.cancelled" datatype="html">
+        <source>That order was cancelled. Confirm again to place a new one.</source>
+        <target>Ese pedido se canceló. Confirma otra vez para hacer uno nuevo.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.access" datatype="html">
+        <source>Your access to the demonstration ended. Reload the page to enter again: your bag is safe.</source>
+        <target>Tu acceso a la demostración terminó. Recarga la página para volver a entrar: tu bolsa está a salvo.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
           <context context-type="linenumber">110</context>
         </context-group>
+      </trans-unit>
+      <trans-unit id="checkout.problem.noAnswer" datatype="html">
+        <source>Musa didn&apos;t answer in time. Try again: even if the order was already made, it won&apos;t be made twice.</source>
+        <target>Musa no respondió a tiempo. Inténtalo de nuevo: aunque el pedido ya se haya hecho, no se hará dos veces.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.ts</context>
-          <context context-type="linenumber">41</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.ts</context>
-          <context context-type="linenumber">85</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/brand-strip/brand-strip.component.html</context>
-          <context context-type="linenumber">1,2</context>
+          <context context-type="sourcefile">src/app/features/checkout/models/purchase.model.ts</context>
+          <context context-type="linenumber">112</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.nothing" datatype="html">
@@ -1126,22 +1494,6 @@
           <context context-type="linenumber">62</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="catalog.failed.retry" datatype="html">
-        <source>Try again</source>
-        <target>Intentar de nuevo</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
-          <context context-type="linenumber">62,67</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
-          <context context-type="linenumber">73,76</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/public-layout.component.html</context>
-          <context context-type="linenumber">7,14</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="checkout.yourOrder" datatype="html">
         <source>Your order</source>
         <target>Tu pedido</target>
@@ -1199,7 +1551,39 @@
         <target>Tus datos</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
-          <context context-type="linenumber">27</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="section.waysIn" datatype="html">
+        <source>Ways in</source>
+        <target>Por dónde entrar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/components/edit-tiles.component.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="common.exploreMore" datatype="html">
+        <source>Explore more</source>
+        <target>Explorar más</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/components/editorial-story.component.ts</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.ts</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="section.moreToExplore" datatype="html">
+        <source>More to explore</source>
+        <target>Más para explorar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/features/department/components/link-directory.component.ts</context>
+          <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.art.campaign.title" datatype="html">
@@ -1311,7 +1695,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">36</context>
+          <context context-type="linenumber">37</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.onebyone" datatype="html">
@@ -1335,43 +1719,7 @@
         <target>Más para explorar en <x id="department" equiv-text="this.info().label" /></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">47</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="common.exploreMore" datatype="html">
-        <source>Explore more</source>
-        <target>Explorar más</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">51</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/editorial-story/editorial-story.component.ts</context>
-          <context context-type="linenumber">20</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/product-carousel/product-carousel.component.ts</context>
-          <context context-type="linenumber">19</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.all" datatype="html">
-        <source>All pieces</source>
-        <target>Todas las piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">52</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">13</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.ts</context>
-          <context context-type="linenumber">35</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.ts</context>
-          <context context-type="linenumber">79</context>
+          <context context-type="linenumber">50</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.stat.pricesFrom" datatype="html">
@@ -1379,7 +1727,7 @@
         <target>Precios desde</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">64</context>
+          <context context-type="linenumber">67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.stat.pieces" datatype="html">
@@ -1387,7 +1735,7 @@
         <target>Piezas</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">65</context>
+          <context context-type="linenumber">68</context>
         </context-group>
       </trans-unit>
       <trans-unit id="directory.categories" datatype="html">
@@ -1395,7 +1743,7 @@
         <target>Categorías</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">106</context>
+          <context context-type="linenumber">109</context>
         </context-group>
       </trans-unit>
       <trans-unit id="directory.ideas" datatype="html">
@@ -1403,19 +1751,15 @@
         <target>Ideas</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">114</context>
+          <context context-type="linenumber">117</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="sort.priceAsc" datatype="html">
-        <source>Price: low to high</source>
-        <target>Precio: de menor a mayor</target>
+      <trans-unit id="designer.from" datatype="html">
+        <source>From <x id="INTERPOLATION" equiv-text="{{ from() | price }}"/></source>
+        <target>Desde <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
-          <context context-type="linenumber">121</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/listing.query.ts</context>
-          <context context-type="linenumber">8</context>
+          <context context-type="sourcefile">src/app/features/home/components/designer-card.component.html</context>
+          <context context-type="linenumber">8,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.chooseWorld" datatype="html">
@@ -1502,22 +1846,6 @@
           <context context-type="linenumber">57,60</context>
         </context-group>
       </trans-unit>
-      <trans-unit id="sort.featured" datatype="html">
-        <source>Featured</source>
-        <target>Destacadas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/listing.query.ts</context>
-          <context context-type="linenumber">7</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="sort.priceDesc" datatype="html">
-        <source>Price: high to low</source>
-        <target>Precio: de mayor a menor</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/listing.query.ts</context>
-          <context context-type="linenumber">9</context>
-        </context-group>
-      </trans-unit>
       <trans-unit id="listing.filters" datatype="html">
         <source>Filters</source>
         <target>Filtros</target>
@@ -1547,7 +1875,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">13</context>
+          <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.artist" datatype="html">
@@ -1627,7 +1955,7 @@
         <target>Resultados para “<x id="query" equiv-text="this.search()" />”</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">83</context>
+          <context context-type="linenumber">84</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.all" datatype="html">
@@ -1635,7 +1963,7 @@
         <target>La colección completa: arte, ediciones numeradas y piezas para la casa.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">99</context>
+          <context context-type="linenumber">100</context>
         </context-group>
       </trans-unit>
       <trans-unit id="breadcrumb.search" datatype="html">
@@ -1643,7 +1971,7 @@
         <target>Búsqueda</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">106</context>
+          <context context-type="linenumber">107</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.art" datatype="html">
@@ -1651,7 +1979,7 @@
         <target>Pinturas, esculturas y fotografías. Algunas existen una sola vez; otras, en ediciones muy cortas.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">137</context>
+          <context context-type="linenumber">138</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.editions" datatype="html">
@@ -1659,7 +1987,7 @@
         <target>Grabado e ilustración en tirajes numerados: obra gráfica original, al alcance.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">138</context>
+          <context context-type="linenumber">139</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.home" datatype="html">
@@ -1667,7 +1995,7 @@
         <target>Cerámica, textiles y espejos hechos a mano, para usar y para mirar.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
-          <context context-type="linenumber">139</context>
+          <context context-type="linenumber">140</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.eyebrow" datatype="html">
@@ -1951,7 +2279,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">44</context>
+          <context context-type="linenumber">45</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
@@ -1959,10 +2287,10 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">15</context>
+          <context context-type="linenumber">16</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/price-tag/price-tag.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/price-tag.component.html</context>
           <context context-type="linenumber">2,4</context>
         </context-group>
       </trans-unit>
@@ -1998,7 +2326,7 @@
           <context context-type="linenumber">40,46</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/product-card/product-card.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card.component.html</context>
           <context context-type="linenumber">32,35</context>
         </context-group>
       </trans-unit>
@@ -2055,7 +2383,7 @@
         <target>Más de <x id="artist"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">37</context>
+          <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.available" datatype="html">
@@ -2063,7 +2391,7 @@
         <target><x id="pieces"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">44</context>
+          <context context-type="linenumber">45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.whatYouGet" datatype="html">
@@ -2071,7 +2399,7 @@
         <target>Qué recibes</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">92</context>
+          <context context-type="linenumber">93</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.itemId" datatype="html">
@@ -2079,7 +2407,7 @@
         <target>Referencia: <x id="id"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">92</context>
+          <context context-type="linenumber">93</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.about" datatype="html">
@@ -2087,7 +2415,7 @@
         <target>Sobre esta pieza</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">94</context>
+          <context context-type="linenumber">95</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.about.invented" datatype="html">
@@ -2095,7 +2423,7 @@
         <target>La pieza y su artista son inventados para esta demostración, y la foto se hizo con inteligencia artificial.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">96</context>
+          <context context-type="linenumber">97</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.howToBuy" datatype="html">
@@ -2103,7 +2431,7 @@
         <target>Cómo se compra</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">100</context>
+          <context context-type="linenumber">101</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.howToBuy.reserve" datatype="html">
@@ -2111,7 +2439,7 @@
         <target>Al confirmar, Musa aparta tu pieza antes de crear el pedido. Si alguien llegó antes, te avisa y no se hace ningún pedido.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">102</context>
+          <context context-type="linenumber">103</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.howToBuy.track" datatype="html">
@@ -2119,7 +2447,7 @@
         <target>Recibes un enlace privado para seguir tu pedido.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">103</context>
+          <context context-type="linenumber">104</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.original" datatype="html">
@@ -2127,7 +2455,7 @@
         <target>La obra original. Hay una sola, y es esta.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">132</context>
+          <context context-type="linenumber">133</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.edition" datatype="html">
@@ -2135,7 +2463,7 @@
         <target>Una pieza de una edición limitada. No se harán más de las que dice la edición.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">133</context>
+          <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.print" datatype="html">
@@ -2143,7 +2471,7 @@
         <target>Una lámina de la ilustración. No está numerada y pueden hacerse más.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">134</context>
+          <context context-type="linenumber">135</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.handmade" datatype="html">
@@ -2151,7 +2479,7 @@
         <target>Una pieza hecha a mano. La tuya tendrá pequeñas diferencias con la foto.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
-          <context context-type="linenumber">135</context>
+          <context context-type="linenumber">136</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.removeNamed" datatype="html">
@@ -2160,22 +2488,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.ts</context>
           <context context-type="linenumber">21</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="nav.wishlist" datatype="html">
-        <source>Wishlist</source>
-        <target>Favoritos</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
-          <context context-type="linenumber">6,7</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">34</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.ts</context>
-          <context context-type="linenumber">48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.count" datatype="html">
@@ -2239,7 +2551,7 @@
         <target>Disponibles</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">14</context>
+          <context context-type="linenumber">15</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.basedOn" datatype="html">
@@ -2247,366 +2559,14 @@
         <target>Según tus favoritos</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
-          <context context-type="linenumber">35</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="locale.language" datatype="html">
-        <source>Language</source>
-        <target>Idioma</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/locale/locale-picker.component.html</context>
-          <context context-type="linenumber">10,11</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="common.close" datatype="html">
-        <source>Close</source>
-        <target>Cerrar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/locale/locale-picker.component.html</context>
-          <context context-type="linenumber">11,12</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="locale.languageIntro" datatype="html">
-        <source>Choose the language you want to browse the site in.</source>
-        <target>Elige el idioma en el que quieres navegar el sitio.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/locale/locale-picker.component.html</context>
-          <context context-type="linenumber">15,17</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="locale.languageNote" datatype="html">
-        <source> The page reloads in the language you choose. Your bag and wishlist stay as they are. Prices are always in US dollars. </source>
-        <target>La página se recarga en el idioma que elijas. Tu bolsa y tus favoritos no cambian. Los precios siempre están en dólares estadounidenses.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/locale/locale-picker.component.html</context>
-          <context context-type="linenumber">34,38</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="catalog.failed.title" datatype="html">
-        <source>We can&apos;t show the pieces right now</source>
-        <target>Ahora no podemos mostrar las piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/public-layout.component.html</context>
-          <context context-type="linenumber">5,6</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="catalog.failed.text" datatype="html">
-        <source>Musa isn&apos;t answering. Your bag and wishlist are safe.</source>
-        <target>Musa no responde. Tu bolsa y tus favoritos están a salvo.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/public-layout.component.html</context>
-          <context context-type="linenumber">6,7</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.label" datatype="html">
-        <source>About this store</source>
-        <target>Sobre esta tienda</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.html</context>
-          <context context-type="linenumber">1,2</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.guest" datatype="html">
-        <source>Buy as a guest</source>
-        <target>Compra como invitado</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.ts</context>
-          <context context-type="linenumber">17</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.guestText" datatype="html">
-        <source>No account and no password</source>
-        <target>Sin cuenta ni contraseña</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.ts</context>
-          <context context-type="linenumber">17</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.demo" datatype="html">
-        <source>This is a demonstration</source>
-        <target>Es una demostración</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.ts</context>
-          <context context-type="linenumber">18</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.demoText" datatype="html">
-        <source>Pieces, artists and photos are invented. Nothing is charged or shipped</source>
-        <target>Las piezas, los artistas y las fotos son inventados. No se cobra ni se envía nada</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.ts</context>
-          <context context-type="linenumber">18</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.track" datatype="html">
-        <source>Follow your order</source>
-        <target>Sigue tu pedido</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.ts</context>
-          <context context-type="linenumber">19</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="service.trackText" datatype="html">
-        <source>You get a private link when you buy</source>
-        <target>Al comprar recibes un enlace privado</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/service-links.component.ts</context>
-          <context context-type="linenumber">19</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="footer.demo" datatype="html">
-        <source> Demonstration store. The pieces, the artists and the photos are invented; the photos were made with artificial intelligence. Nothing is charged or shipped. </source>
-        <target>Tienda de demostración. Las piezas, los artistas y las fotos son inventados; las fotos se hicieron con inteligencia artificial. No se cobra ni se envía nada.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">21,23</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="footer.data" datatype="html">
-        <source>Please don&apos;t enter real personal data.</source>
-        <target>No escribas datos personales reales.</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">23,27</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="footer.currency" datatype="html">
-        <source>Prices in USD</source>
-        <target>Precios en USD</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">35,40</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="theme.dark" datatype="html">
-        <source>Dark theme</source>
-        <target>Tema oscuro</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">41,43</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">36,39</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">117,118</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="theme.title" datatype="html">
-        <source>Theme</source>
-        <target>Tema</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">49,50</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="theme.darkShort" datatype="html">
-        <source>Dark</source>
-        <target>Oscuro</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">50,51</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="theme.light" datatype="html">
-        <source>Light</source>
-        <target>Claro</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.html</context>
-          <context context-type="linenumber">50,53</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="footer.localeButton" datatype="html">
-        <source>Change language. Now: <x id="language" equiv-text="this.locale.language.name"/></source>
-        <target>Cambiar idioma. Ahora: <x id="language"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.ts</context>
-          <context context-type="linenumber">29</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="footer.yours" datatype="html">
-        <source>Yours</source>
-        <target>Lo tuyo</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-footer.component.ts</context>
-          <context context-type="linenumber">45</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.promo" datatype="html">
-        <source>Demonstration store · Nothing is charged or shipped</source>
-        <target>Tienda de demostración · No se cobra ni se envía nada</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">1,4</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.menu" datatype="html">
-        <source>Menu</source>
-        <target>Menú</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">6</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">98,99</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.departments" datatype="html">
-        <source>Departments</source>
-        <target>Departamentos</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">15,16</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.home" datatype="html">
-        <source>Musa home</source>
-        <target>Inicio de Musa</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">28,30</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.search" datatype="html">
-        <source>Search</source>
-        <target>Buscar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">57</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">59,60</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.searchProducts" datatype="html">
-        <source>Search products</source>
-        <target>Buscar productos</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">57,59</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="theme.on" datatype="html">
-        <source>On</source>
-        <target>Sí</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">118,119</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="theme.off" datatype="html">
-        <source>Off</source>
-        <target>No</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.html</context>
-          <context context-type="linenumber">118,124</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.localeButton" datatype="html">
-        <source>Language: <x id="language" equiv-text="this.locale.language.name"/>. Prices in US dollars</source>
-        <target>Idioma: <x id="language"/>. Precios en dólares estadounidenses</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.ts</context>
-          <context context-type="linenumber">39</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.wishlistLink" datatype="html">
-        <source>Wishlist, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())"/></source>
-        <target>Favoritos, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())" /></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.ts</context>
-          <context context-type="linenumber">40</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.bagLink" datatype="html">
-        <source>Shopping bag, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())"/></source>
-        <target>Bolsa de compras, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())" /></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.ts</context>
-          <context context-type="linenumber">41</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="header.categories" datatype="html">
-        <source><x id="INTERPOLATION" equiv-text="this.activeInfo().label"/> categories</source>
-        <target>Categorías de <x id="INTERPOLATION" equiv-text="this.activeInfo().label" /></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/layouts/public-layout/site-header.component.ts</context>
-          <context context-type="linenumber">42</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.item.one" datatype="html">
-        <source><x id="count" equiv-text="count"/> item</source>
-        <target><x id="count" equiv-text="count" /> pieza</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">12</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.item.few" datatype="html">
-        <source><x id="count" equiv-text="count"/> items</source>
-        <target><x id="count" equiv-text="count" /> piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">14</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.item.many" datatype="html">
-        <source><x id="count" equiv-text="count"/> items</source>
-        <target><x id="count" equiv-text="count" /> piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">16</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.item.other" datatype="html">
-        <source><x id="count" equiv-text="count"/> items</source>
-        <target><x id="count" equiv-text="count" /> piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">18</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.piece.one" datatype="html">
-        <source><x id="count" equiv-text="count"/> piece</source>
-        <target><x id="count" equiv-text="count" /> pieza</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">26</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.piece.few" datatype="html">
-        <source><x id="count" equiv-text="count"/> pieces</source>
-        <target><x id="count" equiv-text="count" /> piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">28</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.piece.many" datatype="html">
-        <source><x id="count" equiv-text="count"/> pieces</source>
-        <target><x id="count" equiv-text="count" /> piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">30</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="plural.piece.other" datatype="html">
-        <source><x id="count" equiv-text="count"/> pieces</source>
-        <target><x id="count" equiv-text="count" /> piezas</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/i18n/plurals.ts</context>
-          <context context-type="linenumber">32</context>
+          <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.featuredArtists" datatype="html">
         <source>Featured artists</source>
         <target>Artistas destacados</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/brand-tiles/brand-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/brand-tiles.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -2614,7 +2574,7 @@
         <source>All artists</source>
         <target>Todos los artistas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/brand-tiles/brand-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/brand-tiles.component.ts</context>
           <context context-type="linenumber">21</context>
         </context-group>
       </trans-unit>
@@ -2622,39 +2582,15 @@
         <source>Breadcrumb</source>
         <target>Ruta de navegación</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/breadcrumb/breadcrumb.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/breadcrumb.component.html</context>
           <context context-type="linenumber">1,2</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="designer.from" datatype="html">
-        <source>From <x id="INTERPOLATION" equiv-text="{{ from() | price }}"/></source>
-        <target>Desde <x id="INTERPOLATION"/></target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/designer-card/designer-card.component.html</context>
-          <context context-type="linenumber">8,10</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="section.waysIn" datatype="html">
-        <source>Ways in</source>
-        <target>Por dónde entrar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/edit-tiles/edit-tiles.component.ts</context>
-          <context context-type="linenumber">20</context>
-        </context-group>
-      </trans-unit>
-      <trans-unit id="section.moreToExplore" datatype="html">
-        <source>More to explore</source>
-        <target>Más para explorar</target>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/link-directory/link-directory.component.ts</context>
-          <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="badge.unique" datatype="html">
         <source>One of a kind piece</source>
         <target>Pieza única</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/product-card/product-card.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -2662,7 +2598,7 @@
         <source>Add <x id="INTERPOLATION" equiv-text="this.item().title"/> to bag</source>
         <target>Agregar <x id="INTERPOLATION"/> a la bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/product-card/product-card.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card.component.ts</context>
           <context context-type="linenumber">26</context>
         </context-group>
       </trans-unit>
@@ -2670,7 +2606,7 @@
         <source>Previous products</source>
         <target>Productos anteriores</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/product-carousel/product-carousel.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
@@ -2678,7 +2614,7 @@
         <source>Next products</source>
         <target>Productos siguientes</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/product-carousel/product-carousel.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.html</context>
           <context context-type="linenumber">14,15</context>
         </context-group>
       </trans-unit>
@@ -2686,7 +2622,7 @@
         <source>this item</source>
         <target>esta pieza</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/wishlist-button/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
@@ -2694,7 +2630,7 @@
         <source>Save <x id="item" equiv-text="this.label()"/> to wishlist</source>
         <target>Guardar <x id="item" equiv-text="this.label()" /> en favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/wishlist-button/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -2702,8 +2638,72 @@
         <source>Remove <x id="item" equiv-text="this.label()"/> from wishlist</source>
         <target>Quitar <x id="item" equiv-text="this.label()" /> de favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/ui/wishlist-button/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
           <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.item.one" datatype="html">
+        <source><x id="count" equiv-text="count"/> item</source>
+        <target><x id="count" equiv-text="count" /> pieza</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.item.few" datatype="html">
+        <source><x id="count" equiv-text="count"/> items</source>
+        <target><x id="count" equiv-text="count" /> piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.item.many" datatype="html">
+        <source><x id="count" equiv-text="count"/> items</source>
+        <target><x id="count" equiv-text="count" /> piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.item.other" datatype="html">
+        <source><x id="count" equiv-text="count"/> items</source>
+        <target><x id="count" equiv-text="count" /> piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.piece.one" datatype="html">
+        <source><x id="count" equiv-text="count"/> piece</source>
+        <target><x id="count" equiv-text="count" /> pieza</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.piece.few" datatype="html">
+        <source><x id="count" equiv-text="count"/> pieces</source>
+        <target><x id="count" equiv-text="count" /> piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.piece.many" datatype="html">
+        <source><x id="count" equiv-text="count"/> pieces</source>
+        <target><x id="count" equiv-text="count" /> piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="plural.piece.other" datatype="html">
+        <source><x id="count" equiv-text="count"/> pieces</source>
+        <target><x id="count" equiv-text="count" /> piezas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/shared/utils/plurals.ts</context>
+          <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
     </body>

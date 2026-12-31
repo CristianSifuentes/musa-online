@@ -1,16 +1,17 @@
 import { ChangeDetectionStrategy, Component, computed, effect, inject, input, linkedSignal, untracked } from '@angular/core';
 import { Title } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
-import { CatalogItem, PieceKind, categoryLabel, departmentInfo, kindLabel } from '../../../core/catalog';
-import { BagService } from '../../../core/bag/bag.service';
-import { RecentlyViewedService } from '../../../core/services/recently-viewed.service';
+import { categoryLabel, departmentInfo } from '../../../core/data/taxonomy';
+import { CatalogItem, kindLabel, PieceKind } from '../../../core/models/catalog.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
+import { RecentlyViewedService } from '../../../core/services/recently-viewed.service';
 import { WishlistService } from '../../../core/services/wishlist.service';
-import { pieceCount } from '../../../shared/i18n/plurals';
-import { PriceTagComponent } from '../../../shared/ui/price-tag/price-tag.component';
-import { BreadcrumbComponent, Crumb } from '../../../shared/ui/breadcrumb/breadcrumb.component';
-import { ProductCardComponent } from '../../../shared/ui/product-card/product-card.component';
-import { SectionHeaderComponent } from '../../../shared/ui/section-header/section-header.component';
+import { BreadcrumbComponent, Crumb } from '../../../shared/components/breadcrumb.component';
+import { PriceTagComponent } from '../../../shared/components/price-tag.component';
+import { ProductCardComponent } from '../../../shared/components/product-card.component';
+import { SectionHeaderComponent } from '../../../shared/components/section-header.component';
+import { pieceCount } from '../../../shared/utils/plurals';
 
 const RELATED_COUNT = 4;
 

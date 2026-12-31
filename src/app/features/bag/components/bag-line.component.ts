@@ -1,8 +1,8 @@
 import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { BagEntry, MAX_QUANTITY, clampQuantity } from '../../../core/bag/bag.model';
+import { BagEntry, clampQuantity, MAX_QUANTITY } from '../../../core/models/bag.model';
+import { PriceTagComponent } from '../../../shared/components/price-tag.component';
 import { PricePipe } from '../../../shared/pipes/price.pipe';
-import { PriceTagComponent } from '../../../shared/ui/price-tag/price-tag.component';
 
 // One piece in the bag: photo, artist, title, technique and price, with the
 // quantity in place, "Move to wishlist" and a remove button. Sold-out pieces

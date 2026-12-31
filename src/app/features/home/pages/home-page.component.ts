@@ -1,13 +1,16 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { DEPARTMENTS, Department, MISSING_PHOTO, ProductCategory, categoryLabel, featureDesigner } from '../../../core/catalog';
+import { categoryLabel, DEPARTMENTS } from '../../../core/data/taxonomy';
+import { Department, ProductCategory } from '../../../core/models/catalog.model';
 import { CatalogStore } from '../../../core/services/catalog.store';
-import { artistsIn } from '../../listing/listing.query';
-import { pieceCount } from '../../../shared/i18n/plurals';
-import { BrandStripComponent } from '../../../shared/ui/brand-strip/brand-strip.component';
-import { DesignerCardComponent } from '../../../shared/ui/designer-card/designer-card.component';
-import { ProductCardComponent } from '../../../shared/ui/product-card/product-card.component';
-import { SectionHeaderComponent } from '../../../shared/ui/section-header/section-header.component';
+import { MISSING_PHOTO } from '../../../core/utils/assemble';
+import { featureDesigner } from '../../../core/utils/designers';
+import { artistsIn } from '../../../core/utils/listing.query';
+import { ProductCardComponent } from '../../../shared/components/product-card.component';
+import { SectionHeaderComponent } from '../../../shared/components/section-header.component';
+import { pieceCount } from '../../../shared/utils/plurals';
+import { BrandStripComponent } from '../components/brand-strip.component';
+import { DesignerCardComponent } from '../components/designer-card.component';
 
 // The piece that pictures each department, and the editorial one.
 const DEPARTMENT_PIECES: Record<Department, string> = { art: 'PINT-101', editions: 'GRAB-101', home: 'CER-101' };

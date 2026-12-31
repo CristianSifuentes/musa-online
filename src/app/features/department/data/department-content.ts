@@ -1,5 +1,5 @@
 import { Params } from '@angular/router';
-import { Department } from '../../../core/catalog/catalog.model';
+import { Department } from '../../../core/models/catalog.model';
 
 export interface DepartmentFeature {
   readonly eyebrow: string;

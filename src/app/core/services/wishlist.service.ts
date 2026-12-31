@@ -1,5 +1,5 @@
-import { Injectable, computed, signal } from '@angular/core';
-import { readList, writeList } from './stored-list';
+import { computed, Injectable, signal } from '@angular/core';
+import { readList, writeList } from '../utils/stored-list';
 
 const STORAGE_KEY = 'musa-online.wishlist.v1';
 const isId = (value: unknown): value is string => typeof value === 'string';

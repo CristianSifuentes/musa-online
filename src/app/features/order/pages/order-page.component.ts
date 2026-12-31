@@ -1,11 +1,11 @@
-import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, input, linkedSignal, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { HttpErrorResponse, httpResource } from '@angular/common/http';
+import { ChangeDetectionStrategy, Component, computed, DestroyRef, inject, input, linkedSignal, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { OrderStatus, TrackedOrder } from '../../../core/orders';
 import { CatalogStore } from '../../../core/services/catalog.store';
-import { MISSING_PHOTO } from '../../../core/catalog';
+import { MISSING_PHOTO } from '../../../core/utils/assemble';
 import { PricePipe } from '../../../shared/pipes/price.pipe';
+import { OrderStatus, TrackedOrder } from '../models/tracked-order.model';
 
 const STEPS: ReadonlyArray<{ readonly status: OrderStatus; readonly label: string; readonly text: string }> = [
   { status: 'Created', label: $localize`:@@order.step.created:Confirmed`, text: $localize`:@@order.step.createdText:Your pieces are set aside.` },

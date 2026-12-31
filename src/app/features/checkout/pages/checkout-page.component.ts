@@ -1,12 +1,13 @@
-import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, Injector, computed, inject, signal } from '@angular/core';
+import { afterNextRender, ChangeDetectionStrategy, Component, computed, ElementRef, inject, Injector, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
-import { summarizeBag } from '../../../core/bag/bag.model';
-import { BagService } from '../../../core/bag/bag.service';
-import { Buyer, BuyerField, EMPTY_BUYER, OrdersService, Problem, purchaseOf, validateBuyer } from '../../../core/orders';
+import { summarizeBag } from '../../../core/models/bag.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
+import { BreadcrumbComponent } from '../../../shared/components/breadcrumb.component';
+import { TextFieldComponent } from '../../../shared/components/text-field.component';
 import { PricePipe } from '../../../shared/pipes/price.pipe';
-import { BreadcrumbComponent } from '../../../shared/ui/breadcrumb/breadcrumb.component';
-import { TextFieldComponent } from '../../../shared/ui/text-field/text-field.component';
+import { Buyer, BuyerField, EMPTY_BUYER, Problem, purchaseOf, validateBuyer } from '../models/purchase.model';
+import { OrdersService } from '../services/orders.service';
 
 // Buying as a guest, on one page: who and where on the left, what and how
 // much on the right. Nothing the buyer writes is kept in the browser.
