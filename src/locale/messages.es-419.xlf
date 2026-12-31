@@ -325,10 +325,6 @@
           <context context-type="sourcefile">src/app/features/department/data/department-content.ts</context>
           <context context-type="linenumber">39</context>
         </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">17</context>
-        </context-group>
       </trans-unit>
       <trans-unit id="category.painting.description" datatype="html">
         <source>Oils, acrylics and watercolors. Each one is an original: there is no other.</source>
@@ -353,10 +349,6 @@
           <context context-type="sourcefile">src/app/features/department/data/department-content.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">18</context>
-        </context-group>
       </trans-unit>
       <trans-unit id="category.sculpture.description" datatype="html">
         <source>Bronze, wood and stone, as a single piece or in very short editions.</source>
@@ -376,10 +368,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/data/department-content.ts</context>
           <context context-type="linenumber">41</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="category.photography.description" datatype="html">
@@ -444,10 +432,6 @@
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/department/data/department-content.ts</context>
           <context context-type="linenumber">85</context>
-        </context-group>
-        <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">20</context>
         </context-group>
       </trans-unit>
       <trans-unit id="category.ceramics.description" datatype="html">
@@ -515,7 +499,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">53,56</context>
+          <context context-type="linenumber">54,57</context>
         </context-group>
       </trans-unit>
       <trans-unit id="edit.gifts.description" datatype="html">
@@ -1323,7 +1307,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">81,84</context>
+          <context context-type="linenumber">82,85</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
@@ -1439,7 +1423,7 @@
         <target>Elige tu mundo</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">32,34</context>
+          <context context-type="linenumber">33,35</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.muse" datatype="html">
@@ -1447,7 +1431,7 @@
         <target>Musa</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">47</context>
+          <context context-type="linenumber">48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.editorial.title" datatype="html">
@@ -1455,7 +1439,7 @@
         <target>Arte para vivir con él</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">47,49</context>
+          <context context-type="linenumber">48,50</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.editorial.text" datatype="html">
@@ -1463,7 +1447,7 @@
         <target>Originales, ediciones numeradas y piezas hechas a mano. Cada página te dice qué estás viendo: quién lo hizo, cómo y cuántos hay.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">49,52</context>
+          <context context-type="linenumber">50,53</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.shopUnique" datatype="html">
@@ -1471,7 +1455,7 @@
         <target>Ver los originales</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">52,53</context>
+          <context context-type="linenumber">53,54</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.curatedForYou" datatype="html">
@@ -1479,7 +1463,7 @@
         <target>Seleccionado para ti</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">64</context>
+          <context context-type="linenumber">65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.artists" datatype="html">
@@ -1487,7 +1471,7 @@
         <target>Los artistas</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">64</context>
+          <context context-type="linenumber">65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.viewAll" datatype="html">
@@ -1495,11 +1479,11 @@
         <target>Ver todo</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">64,65</context>
+          <context context-type="linenumber">65,66</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">87,91</context>
+          <context context-type="linenumber">88,92</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.selection" datatype="html">
@@ -1507,7 +1491,7 @@
         <target>Por dónde empezar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">83,85</context>
+          <context context-type="linenumber">84,86</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.selectionText" datatype="html">
@@ -1515,7 +1499,7 @@
         <target>Una pieza de cada rincón de la colección.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/home/pages/home-page.component.ts</context>
-          <context context-type="linenumber">85,88</context>
+          <context context-type="linenumber">86,89</context>
         </context-group>
       </trans-unit>
       <trans-unit id="sort.featured" datatype="html">

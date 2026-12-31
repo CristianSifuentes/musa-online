@@ -1,2 +1,2 @@
 // Written by tools/photos.py: the pieces that have a photo in assets/pieces.
-export const PHOTOS: ReadonlySet<string> = new Set(['PINT-101', 'ESC-101', 'CER-101']);
+export const PHOTOS: ReadonlySet<string> = new Set(['PINT-101', 'PINT-102', 'PINT-103', 'PINT-104', 'ESC-101', 'ESC-102', 'ESC-103', 'FOTO-101', 'FOTO-102', 'FOTO-103', 'FOTO-104', 'CER-101', 'CER-102', 'CER-103', 'CER-104', 'GRAB-101', 'GRAB-102', 'GRAB-103', 'GRAB-104', 'ILUS-101', 'ILUS-102', 'HOG-101', 'HOG-102', 'HOG-103']);

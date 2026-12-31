@@ -2,7 +2,7 @@
 
 La tienda de [Musa](https://github.com/CristianSifuentes/Musa) para el comprador: 24 piezas de arte y diseño, compra como invitado y pago simulado. Nace como copia de [Vestra](https://github.com/CristianSifuentes/vestra) (`ba7ae2e`): mismo diseño, mismos estilos y misma arquitectura.
 
-**Estado:** se puede ver, comprar como invitado y seguir el pedido con su enlace. Faltan fotos. La intención, las decisiones y los resultados están en Musa: `docs/musa-v2/18-tienda.md`.
+**Estado:** completa en local: las 24 piezas con su foto, compra como invitado y seguimiento del pedido. La intención, las decisiones y los resultados están en Musa: `docs/musa-v2/18-tienda.md`.
 
 **Es una demostración.** Las piezas, los artistas y las fotos son inventados; no se cobra ni se envía nada.
 

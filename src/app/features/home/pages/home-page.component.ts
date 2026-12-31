@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { DEPARTMENTS, Department, MISSING_PHOTO, featureDesigner } from '../../../core/catalog';
+import { DEPARTMENTS, Department, MISSING_PHOTO, ProductCategory, categoryLabel, featureDesigner } from '../../../core/catalog';
 import { CatalogStore } from '../../../core/services/catalog.store';
 import { artistsIn } from '../../listing/listing.query';
 import { pieceCount } from '../../../shared/i18n/plurals';
@@ -13,12 +13,13 @@ import { SectionHeaderComponent } from '../../../shared/ui/section-header/sectio
 const DEPARTMENT_PIECES: Record<Department, string> = { art: 'PINT-101', editions: 'GRAB-101', home: 'CER-101' };
 const EDITORIAL_PIECE = 'ESC-101';
 
-const FEATURED_ARTISTS = [
-  { name: 'Inés Arrieta', eyebrow: $localize`:@@category.painting:Painting` },
-  { name: 'Bruno Salcedo', eyebrow: $localize`:@@category.sculpture:Sculpture` },
-  { name: 'Daniel Montero', eyebrow: $localize`:@@category.photography:Photography` },
-  { name: 'Amara Solís', eyebrow: $localize`:@@category.ceramics:Ceramics` }
-] as const;
+// Each artist with the craft they are pictured by.
+const FEATURED_ARTISTS: ReadonlyArray<{ readonly name: string; readonly category: ProductCategory }> = [
+  { name: 'Inés Arrieta', category: 'painting' },
+  { name: 'Bruno Salcedo', category: 'sculpture' },
+  { name: 'Daniel Montero', category: 'photography' },
+  { name: 'Amara Solís', category: 'ceramics' }
+];
 
 const SELECTION = 8;
 
@@ -127,7 +128,8 @@ export class HomePageComponent {
   protected readonly designers = computed(() =>
     FEATURED_ARTISTS.flatMap((artist) => {
       const feature = featureDesigner(this.catalog.all(), artist.name);
-      return feature ? [{ ...feature, eyebrow: artist.eyebrow }] : [];
+      const piece = this.catalog.all().find((item) => item.artist === artist.name && item.category === artist.category);
+      return feature ? [{ ...feature, image: piece?.image ?? feature.image, eyebrow: categoryLabel(artist.category) }] : [];
     })
   );
 
