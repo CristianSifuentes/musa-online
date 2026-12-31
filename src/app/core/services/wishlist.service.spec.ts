@@ -37,4 +37,14 @@ describe('WishlistService', () => {
     wishlist.toggle('a');
     expect(wishlist.has('a')).toBe(true);
   });
+
+  it('adds to what another tab saved, even if the notice never came', () => {
+    const [here, there] = [new WishlistService(), new WishlistService()];
+    here.toggle('a');
+    there.toggle('b'); // it still thinks the list is empty
+    expect(new WishlistService().items()).toEqual(['b', 'a']);
+    expect(there.items()).toEqual(['b', 'a']);
+    here.remove('a'); // and this one doesn't know about b
+    expect(new WishlistService().items()).toEqual(['b']);
+  });
 });

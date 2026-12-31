@@ -6,7 +6,7 @@ Las decisiones D36 a D40 y la spec están en Musa: `docs/musa-v2/04-decisiones.m
 
 - No vende de verdad: el pago es simulado.
 - No decide precios, unidades ni pedidos: eso es de Musa.
-- No tiene cuentas. La bolsa y los favoritos viven en el navegador.
+- No tiene cuentas. La bolsa, los favoritos y lo visto viven en el navegador, y sus pestañas los comparten.
 - No llega al panel de Musa: solo conoce `/api/shop`.
 
 ## De dónde sale cada cosa

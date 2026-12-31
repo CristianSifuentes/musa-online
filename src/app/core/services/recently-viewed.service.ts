@@ -1,34 +1,25 @@
 import { Injectable, signal } from '@angular/core';
+import { latestList, onListChange, readList, writeList } from '../utils/stored-list';
 
 const STORAGE_KEY = 'musa-online.recent.v1';
 const LIMIT = 12;
+const isId = (value: unknown): value is string => typeof value === 'string';
 
 // The product pages you opened, newest first ("Recently viewed", in the bag).
 @Injectable({ providedIn: 'root' })
 export class RecentlyViewedService {
-  private readonly state = signal<readonly string[]>(readStored());
+  private readonly state = signal<readonly string[]>(readList(STORAGE_KEY, isId).slice(0, LIMIT));
 
   readonly ids = this.state.asReadonly();
 
-  add(id: string): void {
-    const next = [id, ...this.state().filter((seen) => seen !== id)].slice(0, LIMIT);
-    this.state.set(next);
-    try {
-      if (typeof localStorage !== 'undefined') {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
-      }
-    } catch {
-      // Blocked storage: remembered for this visit only.
-    }
+  constructor() {
+    onListChange(STORAGE_KEY, isId, (ids) => this.state.set(ids.slice(0, LIMIT)));
   }
-}
 
-function readStored(): string[] {
-  try {
-    const raw = typeof localStorage === 'undefined' ? null : localStorage.getItem(STORAGE_KEY);
-    const parsed: unknown = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === 'string').slice(0, LIMIT) : [];
-  } catch {
-    return [];
+  add(id: string): void {
+    const seen = latestList(STORAGE_KEY, isId, this.state());
+    const next = [id, ...seen.filter((other) => other !== id)].slice(0, LIMIT);
+    this.state.set(next);
+    writeList(STORAGE_KEY, next);
   }
 }
