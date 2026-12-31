@@ -11,7 +11,7 @@ import { RouterLink } from '@angular/router';
       <p class="mt-3 text-sm text-muted" i18n="@@notFound.text">The link may be broken, or the page may have moved.</p>
       <div class="mt-8 flex flex-wrap justify-center gap-3">
         <a routerLink="/" class="btn btn-primary" i18n="@@notFound.home">Back to home</a>
-        <a routerLink="/search" class="btn btn-secondary" i18n="@@notFound.shopAll">Shop all products</a>
+        <a routerLink="/search" class="btn btn-secondary" i18n="@@notFound.shopAll">See all pieces</a>
       </div>
     </div>
   `,

@@ -19,7 +19,7 @@
   --color-canvas: #ffffff;
   --color-surface: #f5f5f5;
   --color-line: #e5e5e5;
-  --color-muted: #767676;
+  --color-muted: #6e6e6e;
   --color-error: #ba1a1a;
 
   /* Sharp by design: no radius scale and no shadow scale exist, so

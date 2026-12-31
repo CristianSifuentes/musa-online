@@ -1,107 +1,99 @@
 import { Params } from '@angular/router';
-import { Department, ProductEdit } from '../../../core/catalog/catalog.model';
+import { Department } from '../../../core/catalog/catalog.model';
 
 export interface DepartmentFeature {
   readonly eyebrow: string;
   readonly title: string;
   readonly text: string;
-  readonly image: string;
-  readonly alt: string;
-  // The edit the feature leads to (and whose pieces it shows).
-  readonly edit: ProductEdit;
+  // The piece whose photo pictures it.
+  readonly piece: string;
+  // The listing it leads to (and whose pieces it shows).
+  readonly queryParams: Params;
 }
 
 export interface TrendTile {
   readonly label: string;
-  // Listing filters; the tile is pictured by the newest matching piece.
+  // Listing filters; the tile is pictured by the first matching piece.
   readonly queryParams: Params;
 }
 
-// The editorial voice of each department, in the order of Farfetch's
-// department hub: a seasonal campaign, the trending edits, one editorial
-// story and the trending houses. Structure is shared (one template renders
-// all three); products, counts and tile images come from the catalog.
+// The editorial voice of each department. Structure is shared (one template
+// renders all three); pieces, counts and photos come from the catalog.
 export interface DepartmentContent {
   readonly campaign: DepartmentFeature;
-  readonly trends: readonly [TrendTile, TrendTile, TrendTile, TrendTile];
+  readonly trends: ReadonlyArray<TrendTile>;
   readonly editorial: DepartmentFeature;
-  readonly brands: readonly [string, string, string];
+  readonly artists: readonly [string, string, string];
 }
 
 export const DEPARTMENT_CONTENT: Record<Department, DepartmentContent> = {
-  womenswear: {
+  art: {
     campaign: {
-      eyebrow: $localize`:@@dept.partySeason:The Party Season`,
-      title: $localize`:@@dept.women.campaign.title:Dressed for the occasion`,
-      text: $localize`:@@dept.women.campaign.text:Liquid silk gowns, sculpted heels and jewelry that catches the light, from Valentino, Saint Laurent, Messika and more.`,
-      image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDjaLgmMaSJovV9Ieb50yQtDYIOY2HMVUWIvsFa5O-9RMpCllP9crxEAsRLkXY-lI_TbDIeoT4p_e_FHTnFiQp3DcaPlOk0z6YL8VB2vsgMVvfla0-lIG1vHBHj8gKWm-cNs0knGbPLW2GiGZNe1m8LkFHEHk5ePMsYrXUBFEjFARs6I1ESjj66-Xq0tZJW4WgJA_RxZYYcrraVFjy0orhjkb0fnDHyrhAYpxQ5bkzUhZSVQdZdO9ljeIojmkJ7jgjQltiZtVYEu64o',
-      alt: $localize`:@@dept.women.campaign.alt:Editorial portrait of a woman in a pleated couture gown`,
-      edit: 'party'
+      eyebrow: $localize`:@@dept.art:Art`,
+      title: $localize`:@@dept.art.campaign.title:There is only one`,
+      text: $localize`:@@dept.art.campaign.text:Oils, watercolors and carved wood that exist a single time. When one finds its wall, there is no other.`,
+      piece: 'PINT-101',
+      queryParams: { edit: 'unique' }
     },
     trends: [
-      { label: $localize`:@@dept.women.trend1:Special Gifts`, queryParams: { edit: 'gifts' } },
-      { label: $localize`:@@dept.women.trend2:Little Luxuries`, queryParams: { edit: 'gifts', sort: 'price-asc', category: 'accessories' } },
-      { label: $localize`:@@dept.women.trend3:Statement Shoes`, queryParams: { category: 'shoes' } },
-      { label: 'Valentino', queryParams: { designer: 'Valentino' } }
+      { label: $localize`:@@category.painting:Painting`, queryParams: { category: 'painting' } },
+      { label: $localize`:@@category.sculpture:Sculpture`, queryParams: { category: 'sculpture' } },
+      { label: $localize`:@@category.photography:Photography`, queryParams: { category: 'photography' } },
+      { label: 'Inés Arrieta', queryParams: { artist: 'Inés Arrieta' } }
     ],
     editorial: {
-      eyebrow: $localize`:@@edit.winter:The Winter Edit`,
-      title: $localize`:@@dept.women.editorial.title:Soft power`,
-      text: $localize`:@@dept.women.editorial.text:Double-faced cashmere, heritage gabardine and boots built for the city: the coats and layers that carry the season.`,
-      image: 'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=1400&q=80',
-      alt: $localize`:@@dept.women.editorial.alt:A woman in a long check wool coat on a city street`,
-      edit: 'winter'
+      eyebrow: $localize`:@@category.sculpture:Sculpture`,
+      title: $localize`:@@dept.art.editorial.title:Quiet forms`,
+      text: $localize`:@@dept.art.editorial.text:Bronze, mesquite and volcanic stone, reduced to what is needed. Pieces to walk around, not just to look at.`,
+      piece: 'ESC-101',
+      queryParams: { category: 'sculpture' }
     },
-    brands: ['Bottega Veneta', 'Saint Laurent', 'Chloé']
+    artists: ['Inés Arrieta', 'Bruno Salcedo', 'Daniel Montero']
   },
-  menswear: {
+  editions: {
     campaign: {
-      eyebrow: $localize`:@@dept.winterSeason:The Winter Season`,
-      title: $localize`:@@dept.men.campaign.title:Built for the cold`,
-      text: $localize`:@@dept.men.campaign.text:Overcoats, technical parkas, fine knitwear and lace-up boots from Saint Laurent, Stone Island, Brunello Cucinelli and more.`,
-      image: 'https://images.unsplash.com/photo-1488161628813-04466f872be2?auto=format&fit=crop&w=1200&q=80',
-      alt: $localize`:@@dept.men.campaign.alt:A man in a tailored overcoat in the city`,
-      edit: 'winter'
+      eyebrow: $localize`:@@dept.editions:Editions`,
+      title: $localize`:@@dept.editions.campaign.title:Numbered, and few`,
+      text: $localize`:@@dept.editions.campaign.text:Linocuts, screen prints, woodcuts and lithographs pulled one by one. Original work, at a price to begin with.`,
+      piece: 'GRAB-101',
+      queryParams: { category: 'prints' }
     },
     trends: [
-      { label: $localize`:@@dept.men.trend1:Gifts for Him`, queryParams: { edit: 'gifts' } },
-      { label: $localize`:@@dept.men.trend2:Evening Tailoring`, queryParams: { edit: 'party', category: 'clothing' } },
-      { label: $localize`:@@dept.men.trend3:Boots & Brogues`, queryParams: { category: 'shoes' } },
-      { label: 'Saint Laurent', queryParams: { designer: 'Saint Laurent' } }
+      { label: $localize`:@@category.prints:Prints`, queryParams: { category: 'prints' } },
+      { label: $localize`:@@category.illustration:Illustration`, queryParams: { category: 'illustration' } },
+      { label: $localize`:@@edit.gifts:Gifts up to USD 150`, queryParams: { edit: 'gifts', sort: 'price-asc' } },
+      { label: 'Tomás Quiroga', queryParams: { artist: 'Tomás Quiroga' } }
     ],
     editorial: {
-      eyebrow: $localize`:@@edit.heritage:Modern Heritage`,
-      title: $localize`:@@dept.men.editorial.title:The classics, reconsidered`,
-      text: $localize`:@@dept.men.editorial.text:Windowpane check, hand-finished brogues and leather that ages well: the pieces menswear keeps coming back to.`,
-      image: 'https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1600&q=80',
-      alt: $localize`:@@dept.men.editorial.alt:Menswear lookbook: clean monochrome layering`,
-      edit: 'heritage'
+      eyebrow: $localize`:@@category.illustration:Illustration`,
+      title: $localize`:@@dept.editions.editorial.title:For a first wall`,
+      text: $localize`:@@dept.editions.editorial.text:Illustrated prints on cotton paper. Light, colorful and easy to give.`,
+      piece: 'ILUS-101',
+      queryParams: { category: 'illustration' }
     },
-    brands: ['Saint Laurent', 'Prada', 'Ermenegildo Zegna']
+    artists: ['Tomás Quiroga', 'Renata Olvera', 'Inés Arrieta']
   },
-  kids: {
+  home: {
     campaign: {
-      eyebrow: $localize`:@@dept.winterSeason:The Winter Season`,
-      title: $localize`:@@dept.kids.campaign.title:Snow days, sorted`,
-      text: $localize`:@@dept.kids.campaign.text:Rain jackets, teddy knits and cosy cardigans from Moncler Enfant, Bonpoint, Burberry Kids and more.`,
-      image: 'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1600&q=80',
-      alt: $localize`:@@dept.kids.campaign.alt:A child in a navy cardigan and bright blue shorts`,
-      edit: 'winter'
+      eyebrow: $localize`:@@dept.home:Home`,
+      title: $localize`:@@dept.home.campaign.title:Made by hand, used every day`,
+      text: $localize`:@@dept.home.campaign.text:Clay, stoneware, wool and copper. Pieces with the small differences that only hands leave.`,
+      piece: 'CER-101',
+      queryParams: { category: 'ceramics' }
     },
     trends: [
-      { label: $localize`:@@dept.kids.trend1:Gifts for Kids`, queryParams: { edit: 'gifts' } },
-      { label: $localize`:@@dept.kids.trend2:Baby Essentials`, queryParams: { age: 'baby' } },
-      { label: $localize`:@@dept.kids.trend3:Sneaker Season`, queryParams: { category: 'shoes' } },
-      { label: 'Moncler Enfant', queryParams: { designer: 'Moncler Enfant' } }
+      { label: $localize`:@@category.ceramics:Ceramics`, queryParams: { category: 'ceramics' } },
+      { label: $localize`:@@category.homeware:Home & design`, queryParams: { category: 'homeware' } },
+      { label: $localize`:@@edit.gifts:Gifts up to USD 150`, queryParams: { edit: 'gifts', sort: 'price-asc' } },
+      { label: 'Amara Solís', queryParams: { artist: 'Amara Solís' } }
     ],
     editorial: {
-      eyebrow: $localize`:@@edit.party:Party Looks`,
-      title: $localize`:@@dept.kids.editorial.title:Ready to celebrate`,
-      text: $localize`:@@dept.kids.editorial.text:Twirly dresses, crisp polos and gingham shirts for birthdays, weddings and every party in between.`,
-      image: 'https://images.unsplash.com/photo-1514090458221-65bb69cf63e6?auto=format&fit=crop&w=1200&q=80',
-      alt: $localize`:@@dept.kids.editorial.alt:Two children laughing in costume at a party`,
-      edit: 'party'
+      eyebrow: $localize`:@@category.homeware:Home & design`,
+      title: $localize`:@@dept.home.editorial.title:Texture at home`,
+      text: $localize`:@@dept.home.editorial.text:A handwoven tapestry, a wool blanket, a hammered copper mirror: three materials that change a room.`,
+      piece: 'HOG-101',
+      queryParams: { category: 'homeware' }
     },
-    brands: ['Moncler Enfant', 'Stella McCartney Kids', 'Bonpoint']
+    artists: ['Amara Solís', 'Lucía Berumen', 'Bruno Salcedo']
   }
 };

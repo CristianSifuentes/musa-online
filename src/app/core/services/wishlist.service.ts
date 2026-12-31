@@ -1,42 +1,16 @@
-import { Injectable, computed, inject, linkedSignal } from '@angular/core';
-import { AuthService } from '../auth/auth.service';
+import { Injectable, computed, signal } from '@angular/core';
+import { readList, writeList } from './stored-list';
 
-const STORAGE_KEY = 'vestra.wishlist.v1';
+const STORAGE_KEY = 'musa-online.wishlist.v1';
+const isId = (value: unknown): value is string => typeof value === 'string';
 
-// Where a wishlist lives: one per account, plus the guest's.
-export function wishlistKey(email: string | null): string {
-  return email ? `${STORAGE_KEY}:${email}` : STORAGE_KEY;
-}
-
-// Signing in keeps what you saved as a guest: the account's pieces, then the
-// guest's new ones, in the order they were saved.
-export function mergeWishlists(account: readonly string[], guest: readonly string[]): string[] {
-  return [...new Set([...account, ...guest])];
-}
-
-// App-wide wishlist: every heart reads and writes here, so the same product
-// is saved on every page and the header count stays in sync. It follows the
-// session: signed in, it is that account's list (kept per account in this
-// browser); signed out, the guest's.
+// App-wide wishlist: every heart reads and writes here, so the same piece is
+// saved on every page and the header count stays in sync. There are no
+// accounts: it belongs to this browser.
 @Injectable({ providedIn: 'root' })
 export class WishlistService {
-  private readonly auth = inject(AuthService);
-
-  // Ordered, oldest first. Re-read whenever the account changes; on
-  // sign-in the guest list is folded into the account's and cleared.
-  private readonly ids = linkedSignal<string | null, readonly string[]>({
-    source: () => this.auth.account()?.email ?? null,
-    computation: (email, previous) => {
-      if (email && previous && previous.source === null) {
-        const merged = mergeWishlists(readStored(wishlistKey(email)), previous.value);
-        persist(wishlistKey(email), merged);
-        persist(wishlistKey(null), []);
-        return merged;
-      }
-      return readStored(wishlistKey(email));
-    }
-  });
-
+  // Ordered, oldest first.
+  private readonly ids = signal<readonly string[]>([...new Set(readList(STORAGE_KEY, isId))]);
   private readonly set = computed(() => new Set(this.ids()));
 
   readonly count = computed(() => this.ids().length);
@@ -71,26 +45,6 @@ export class WishlistService {
 
   private save(ids: readonly string[]): void {
     this.ids.set(ids);
-    persist(wishlistKey(this.auth.account()?.email ?? null), ids);
-  }
-}
-
-function readStored(key: string): string[] {
-  try {
-    const raw = typeof localStorage === 'undefined' ? null : localStorage.getItem(key);
-    const parsed: unknown = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? [...new Set(parsed.filter((id): id is string => typeof id === 'string'))] : [];
-  } catch {
-    return [];
-  }
-}
-
-function persist(key: string, ids: readonly string[]): void {
-  try {
-    if (typeof localStorage !== 'undefined') {
-      localStorage.setItem(key, JSON.stringify(ids));
-    }
-  } catch {
-    // Private mode or blocked storage: the wishlist still works for this visit.
+    writeList(STORAGE_KEY, ids);
   }
 }

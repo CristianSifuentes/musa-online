@@ -1,9 +1,9 @@
 import { Injectable, signal } from '@angular/core';
 
-const STORAGE_KEY = 'vestra.recent.v1';
+const STORAGE_KEY = 'musa-online.recent.v1';
 const LIMIT = 12;
 
-// The product pages you opened, newest first (Farfetch's "Recently viewed").
+// The product pages you opened, newest first ("Recently viewed", in the bag).
 @Injectable({ providedIn: 'root' })
 export class RecentlyViewedService {
   private readonly state = signal<readonly string[]>(readStored());

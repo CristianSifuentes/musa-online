@@ -6,7 +6,7 @@
 (function () {
   var theme = null;
   try {
-    theme = localStorage.getItem('vestra.theme.v1');
+    theme = localStorage.getItem('musa-online.theme.v1');
   } catch (e) {
     // Blocked storage: fall back to the system theme.
   }

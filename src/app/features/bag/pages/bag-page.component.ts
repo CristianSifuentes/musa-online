@@ -1,81 +1,27 @@
 import { ChangeDetectionStrategy, Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { AuthDialogService, AuthService } from '../../../core/auth';
-import { BagEntry, BagLine, BagSummary, DELIVERY_OPTIONS, DeliveryOption, summarizeBag } from '../../../core/bag/bag.model';
+import { BagEntry, BagLine, summarizeBag } from '../../../core/bag/bag.model';
 import { BagService } from '../../../core/bag/bag.service';
-import { DEPARTMENTS, sizedImage, sizesFor } from '../../../core/catalog';
-import { LocaleService } from '../../../core/locale';
+import { CatalogItem, DEPARTMENTS } from '../../../core/catalog';
 import { CatalogStore } from '../../../core/services/catalog.store';
 import { RecentlyViewedService } from '../../../core/services/recently-viewed.service';
 import { WishlistService } from '../../../core/services/wishlist.service';
-import { PricePipe } from '../../../shared/pipes/price.pipe';
 import { ProductCardComponent } from '../../../shared/ui/product-card/product-card.component';
 import { ProductCarouselComponent } from '../../../shared/ui/product-carousel/product-carousel.component';
 import { BagLineComponent } from '../components/bag-line.component';
 import { BagSummaryComponent } from '../components/bag-summary.component';
-import { pieceCount } from '../../../shared/i18n/plurals';
 
 const UNDO_MS = 6000;
-const PLACING_MS = 1400;
 const WISHLIST_PREVIEW = 5;
 const RECOMMENDED_COUNT = 12;
 
-interface PlacedOrder {
-  readonly number: string;
-  readonly email: string;
-  readonly entries: readonly BagEntry[];
-  readonly summary: BagSummary;
-  readonly eta: string;
-}
-
-// Farfetch's basket (/checkout/basket.aspx): the pieces with size and
-// quantity editable in place, a summary with delivery and Continue, then
-// the reassurances, your wishlist, recommendations and recently viewed.
-// Continue asks guests to sign in and places a simulated order (no payment).
+// The bag: the pieces with their quantity editable in place and a summary,
+// then how buying works, your wishlist, recommendations and recently viewed.
 @Component({
   selector: 'app-bag-page',
-  imports: [RouterLink, PricePipe, BagLineComponent, BagSummaryComponent, ProductCardComponent, ProductCarouselComponent],
+  imports: [RouterLink, BagLineComponent, BagSummaryComponent, ProductCardComponent, ProductCarouselComponent],
   template: `
-    <p class="border-b border-line py-3 text-center text-xs">
-      <span class="font-semibold" i18n="@@bag.freeReturns">Free returns for 30 days</span> <span class="text-muted">· <ng-container i18n="@@bag.weCollect">We collect from your home</ng-container></span>
-    </p>
-
     <div class="page-container">
-      @if (order(); as placed) {
-        <section class="mx-auto max-w-2xl py-16 text-center motion-safe:animate-fade-in" aria-labelledby="order-heading" role="status">
-          <svg class="mx-auto h-16 w-16 -rotate-90" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true">
-            <circle cx="26" cy="26" r="25" pathLength="1" class="[stroke-dasharray:1] motion-safe:animate-draw motion-safe:[stroke-dashoffset:1]" />
-            <path d="m16 27 7 7 13-15" transform="rotate(90 26 26)" pathLength="1" class="[stroke-dasharray:1] motion-safe:animate-draw motion-safe:[animation-delay:0.45s] motion-safe:[stroke-dashoffset:1]" />
-          </svg>
-          <p class="label-caps mt-8 text-muted" i18n="@@order.number">Order {{ placed.number }}</p>
-          <h1 id="order-heading" class="text-headline mt-3" i18n="@@order.thanks">Thank you, your order is placed</h1>
-          <p class="mt-3 text-sm text-muted" i18n="@@order.confirmation">A confirmation is on its way to {{ placed.email }}. Estimated delivery: {{ placed.eta }}.</p>
-
-          <ul class="mt-10 divide-y divide-line border-y border-line text-left">
-            @for (entry of placed.entries; track entry.index) {
-              <li class="flex items-center gap-4 py-4">
-                <img [src]="thumb(entry.item.image)" alt="" class="h-20 w-16 object-cover" />
-                <div class="min-w-0 flex-1">
-                  <p class="label-caps">{{ entry.item.brand }}</p>
-                  <p class="truncate text-sm text-muted">{{ entry.item.title }}</p>
-                  <p class="text-xs text-muted">{{ entry.line.size ?? oneSize }} · <ng-container i18n="@@order.qty">Qty {{ entry.line.quantity }}</ng-container></p>
-                </div>
-                <p class="text-sm">{{ entry.lineTotal | price }}</p>
-              </li>
-            }
-          </ul>
-          <dl class="mt-6 space-y-2 text-sm">
-            <div class="flex justify-between"><dt class="text-muted" i18n="@@summary.subtotal">Subtotal</dt><dd>{{ placed.summary.subtotal | price }}</dd></div>
-            <div class="flex justify-between"><dt class="text-muted" i18n="@@summary.delivery">Delivery</dt><dd>{{ placed.summary.delivery ? (placed.summary.delivery | price) : free }}</dd></div>
-            <div class="flex justify-between border-t border-line pt-3 text-base"><dt i18n="@@summary.total">Total</dt><dd><span class="mr-1 text-xs text-muted">{{ locale.region().currency }}</span>{{ placed.summary.total | price }}</dd></div>
-          </dl>
-          <p class="mt-6 bg-surface px-4 py-3 text-xs text-muted" i18n="@@order.demo">Demo store: no payment was taken and nothing will ship.</p>
-          <div class="mt-10 flex flex-wrap justify-center gap-3">
-            <a routerLink="/" class="btn btn-primary" i18n="@@common.continueShopping">Continue shopping</a>
-            <a routerLink="/wishlist" class="btn btn-secondary" i18n="@@common.goToWishlist">Go to wishlist</a>
-          </div>
-        </section>
-      } @else {
         <header class="flex flex-wrap items-end justify-between gap-4 pb-6 pt-10">
           <div>
             <h1 class="text-headline" i18n="@@nav.bag">Shopping bag</h1>
@@ -97,12 +43,10 @@ interface PlacedOrder {
           <div class="grid gap-10 lg:grid-cols-12 lg:gap-16">
             <div class="lg:col-span-8">
               <ul class="divide-y divide-line border-y border-line">
-                @for (entry of summary().available; track entry.line.id + entry.line.size) {
+                @for (entry of summary().available; track entry.line.id) {
                   <li class="motion-safe:animate-fade-in">
                     <app-bag-line
                       [entry]="entry"
-                      [flagMissing]="tried()"
-                      (size)="bag.setSize(entry.index, $event)"
                       (quantity)="bag.setQuantity(entry.index, $event)"
                       (moveToWishlist)="moveToWishlist(entry)"
                       (remove)="remove(entry)"
@@ -118,7 +62,7 @@ interface PlacedOrder {
                     <svg class="h-4 w-4 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
                   </summary>
                   <ul class="divide-y divide-line border-t border-line">
-                    @for (entry of summary().unavailable; track entry.line.id + entry.line.size) {
+                    @for (entry of summary().unavailable; track entry.line.id) {
                       <li>
                         <app-bag-line [entry]="entry" (moveToWishlist)="moveToWishlist(entry)" (remove)="remove(entry)" />
                       </li>
@@ -127,19 +71,11 @@ interface PlacedOrder {
                 </details>
               }
 
-              <p class="mt-6 text-xs text-muted" i18n="@@bag.duties">Import duties are included in every price.</p>
             </div>
 
             <div class="lg:col-span-4">
               <div class="lg:sticky lg:top-40">
-                <app-bag-summary
-                  [summary]="summary()"
-                  [delivery]="delivery()"
-                  [placing]="placing()"
-                  [problem]="problem()"
-                  (deliveryChange)="delivery.set($event)"
-                  (checkout)="checkout()"
-                />
+                <app-bag-summary [summary]="summary()" />
               </div>
             </div>
           </div>
@@ -149,24 +85,22 @@ interface PlacedOrder {
               <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><path d="M3 6h18M16 10a4 4 0 0 1-8 0" />
             </svg>
             <h2 id="empty-heading" class="text-headline mt-8" i18n="@@bag.empty.title">Your shopping bag is empty</h2>
-            <p class="mt-3 max-w-sm text-sm leading-relaxed text-muted" i18n="@@bag.empty.text">Pieces you add to your bag will appear here. Start with the newest arrivals.</p>
+            <p class="mt-3 max-w-sm text-sm leading-relaxed text-muted" i18n="@@bag.empty.text">The pieces you add will appear here.</p>
             <div class="mt-10 flex flex-wrap justify-center gap-3">
               @for (department of departments; track department.id) {
-                <a class="btn btn-secondary" [routerLink]="department.path + '/items'" [queryParams]="{ sort: 'newest' }" i18n="@@bag.shopDepartment">Shop {{ department.label }}</a>
+                <a class="btn btn-secondary" [routerLink]="department.path + '/items'">{{ department.label }}</a>
               }
             </div>
           </section>
         }
-      }
 
       <section class="section-y grid gap-10 border-b border-line lg:grid-cols-2 lg:items-center" aria-labelledby="returns-heading">
         <div>
-          <p class="label-caps text-muted" i18n="@@bag.freeReturns">Free returns for 30 days</p>
-          <h2 id="returns-heading" class="text-display mt-4" i18n="@@bag.returns.title">Buy now, decide at your pace</h2>
-          <p class="mt-6 max-w-md text-sm leading-relaxed text-muted" i18n="@@bag.returns.text">
-            The perfect fit is one try-on away. Enjoy 30 days of free international returns, and we'll collect them from your home.
+          <p class="label-caps text-muted" i18n="@@bag.how">How it works</p>
+          <h2 id="returns-heading" class="text-display mt-4" i18n="@@bag.how.title">What you confirm is yours</h2>
+          <p class="mt-6 max-w-md text-sm leading-relaxed text-muted" i18n="@@bag.how.text">
+            Pieces are not set aside while they are in the bag. When you confirm, Musa checks that they are still there and reserves them all, or none.
           </p>
-          <a href="#" class="link-cta mt-8" i18n="@@common.learnMore">Learn more</a>
         </div>
         <ul class="grid gap-px bg-line sm:grid-cols-3 lg:grid-cols-1">
           @for (benefit of benefits; track benefit.title) {
@@ -206,7 +140,7 @@ interface PlacedOrder {
 
       @if (recommended().length) {
         <div class="section-y">
-          <app-product-carousel eyebrow="Recommendations" i18n-eyebrow="@@section.recommendations" title="You may also like" i18n-title="@@product.mayAlsoLike" [items]="recommended()" actionLink="/search" [actionQuery]="{ sort: 'newest' }" />
+          <app-product-carousel eyebrow="Recommendations" i18n-eyebrow="@@section.recommendations" title="You may also like" i18n-title="@@product.mayAlsoLike" [items]="recommended()" actionLink="/search" />
         </div>
       }
 
@@ -222,40 +156,29 @@ interface PlacedOrder {
 export class BagPageComponent {
   protected readonly catalog = inject(CatalogStore);
   protected readonly bag = inject(BagService);
-  protected readonly locale = inject(LocaleService);
   private readonly wishlist = inject(WishlistService);
   private readonly recentlyViewed = inject(RecentlyViewedService);
-  private readonly auth = inject(AuthService);
-  private readonly authDialog = inject(AuthDialogService);
 
   protected readonly departments = DEPARTMENTS;
-  protected readonly oneSize = $localize`:@@product.oneSize:One size`;
-  protected readonly free = $localize`:@@summary.free:Free`;
 
   protected readonly benefits = [
     {
       icon: 'returns',
-      title: $localize`:@@bag.benefit.returns:30 days of free returns`,
-      text: $localize`:@@bag.benefit.returnsText:More time to decide, and we collect from your door.`
+      title: $localize`:@@bag.benefit.demo:Nothing is charged`,
+      text: $localize`:@@bag.benefit.demoText:This is a demonstration: you can go all the way to the end.`
     },
     {
       icon: 'access',
-      title: $localize`:@@bag.benefit.access:Grow your Access benefits`,
-      text: $localize`:@@bag.benefit.accessText:Every order brings you closer to exclusive rewards.`
+      title: $localize`:@@bag.benefit.price:The price you see`,
+      text: $localize`:@@bag.benefit.priceText:If it changes while you buy, you are told before anything is ordered.`
     },
     {
       icon: 'delivery',
-      title: $localize`:@@bag.benefit.delivery:Fast delivery`,
-      text: $localize`:@@bag.benefit.deliveryText:Express in 1–2 business days, straight to your door.`
+      title: $localize`:@@bag.benefit.track:Follow it to the door`,
+      text: $localize`:@@bag.benefit.trackText:A private link shows how your order is going.`
     }
   ] as const;
 
-  protected readonly delivery = signal<DeliveryOption>('standard');
-  // Continue was tried: flag the pieces still missing a size.
-  protected readonly tried = signal(false);
-  protected readonly placing = signal(false);
-  protected readonly problem = signal('');
-  protected readonly order = signal<PlacedOrder | null>(null);
   protected readonly removed = signal<{
     readonly line: BagLine;
     readonly index: number;
@@ -264,51 +187,36 @@ export class BagPageComponent {
     readonly wishlisted: string | null;
   } | null>(null);
 
-  protected readonly summary = computed(() =>
-    summarizeBag(this.bag.lines(), (id) => this.catalog.find(id), sizesFor, this.delivery())
-  );
-
+  protected readonly summary = computed(() => summarizeBag(this.bag.lines(), (id) => this.catalog.find(id)));
   private readonly inBag = computed(() => new Set(this.bag.lines().map((line) => line.id)));
 
   protected readonly fromWishlist = computed(() =>
-    this.wishlist
-      .items()
-      .flatMap((id) => {
-        const item = this.catalog.find(id);
-        return item && !this.inBag().has(id) ? [item] : [];
-      })
+    this.pieces(this.wishlist.items())
+      .filter((item) => !this.inBag().has(item.id))
       .slice(0, WISHLIST_PREVIEW)
   );
 
-  // Newest in-stock pieces from the departments in the bag.
+  // What can be bought, from the departments in the bag.
   protected readonly recommended = computed(() => {
     const departments = new Set(this.summary().available.map((entry) => entry.item.department));
     return this.catalog
-      .newest()
+      .all()
       .filter((item) => !this.inBag().has(item.id) && !item.soldOut && (!departments.size || departments.has(item.department)))
       .slice(0, RECOMMENDED_COUNT);
   });
 
-  protected readonly recent = computed(() =>
-    this.recentlyViewed.ids().flatMap((id) => {
-      const item = this.catalog.find(id);
-      return item ? [item] : [];
-    })
-  );
+  protected readonly recent = computed(() => this.pieces(this.recentlyViewed.ids()));
 
   private undoTimer?: ReturnType<typeof setTimeout>;
-  private placeTimer?: ReturnType<typeof setTimeout>;
 
   constructor() {
-    inject(DestroyRef).onDestroy(() => {
-      clearTimeout(this.undoTimer);
-      clearTimeout(this.placeTimer);
-    });
+    this.catalog.reload(); // units and prices may have changed since the visit began
+    inject(DestroyRef).onDestroy(() => clearTimeout(this.undoTimer));
   }
 
   protected remove(entry: BagEntry): void {
     this.bag.remove(entry.index);
-    this.offerUndo(entry, $localize`:@@bag.removed:Removed ${entry.item.brand}:brand: ${entry.item.title}:title:`);
+    this.offerUndo(entry, $localize`:@@bag.removed:Removed ${entry.item.title}:title:`);
   }
 
   protected moveToWishlist(entry: BagEntry): void {
@@ -317,7 +225,7 @@ export class BagPageComponent {
       this.wishlist.toggle(entry.item.id);
     }
     this.bag.remove(entry.index);
-    this.offerUndo(entry, $localize`:@@bag.moved:Moved ${entry.item.brand}:brand: ${entry.item.title}:title: to your wishlist`, added ? entry.item.id : null);
+    this.offerUndo(entry, $localize`:@@bag.moved:Moved ${entry.item.title}:title: to your wishlist`, added ? entry.item.id : null);
   }
 
   protected undo(): void {
@@ -331,37 +239,8 @@ export class BagPageComponent {
     }
   }
 
-  protected checkout(): void {
-    this.tried.set(true);
-    const summary = this.summary();
-    if (summary.missingSizes) {
-      this.problem.set($localize`:@@bag.chooseSizes:Choose a size for ${pieceCount(summary.missingSizes)}:pieces: to continue.`);
-      return;
-    }
-    const account = this.auth.account();
-    if (!account) {
-      this.problem.set($localize`:@@bag.signInToCheckout:Sign in or register to check out. Your bag comes with you.`);
-      this.authDialog.open('sign-in');
-      return;
-    }
-    this.problem.set('');
-    this.placing.set(true);
-    this.placeTimer = setTimeout(() => {
-      const eta = DELIVERY_OPTIONS.find((option) => option.id === this.delivery())?.eta ?? '';
-      this.order.set({ number: orderNumber(), email: account.email, entries: summary.available, summary, eta });
-      // What can't be bought (sold out) stays in the bag.
-      summary.available
-        .map((entry) => entry.index)
-        .sort((a, b) => b - a)
-        .forEach((index) => this.bag.remove(index));
-      this.placing.set(false);
-      this.tried.set(false);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }, PLACING_MS);
-  }
-
-  protected thumb(url: string): string {
-    return sizedImage(url, 200);
+  private pieces(ids: readonly string[]): CatalogItem[] {
+    return ids.flatMap((id) => this.catalog.find(id) ?? []);
   }
 
   private offerUndo(entry: BagEntry, message: string, wishlisted: string | null = null): void {
@@ -370,8 +249,3 @@ export class BagPageComponent {
     this.undoTimer = setTimeout(() => this.removed.set(null), UNDO_MS);
   }
 }
-
-function orderNumber(): string {
-  return `VS-${String(crypto.getRandomValues(new Uint32Array(1))[0] % 100_000_000).padStart(8, '0')}`;
-}
-

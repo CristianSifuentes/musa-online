@@ -1,4 +1,4 @@
-import { ChangeDetectionStrategy, Component, ElementRef, afterNextRender, input, signal, viewChild } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, afterRenderEffect, input, signal, viewChild } from '@angular/core';
 import { Params, RouterLink } from '@angular/router';
 import { CatalogItem } from '../../../core/catalog/catalog.model';
 import { ProductCardComponent } from '../product-card/product-card.component';
@@ -61,7 +61,11 @@ export class ProductCarouselComponent {
   protected readonly canNext = signal(true);
 
   constructor() {
-    afterNextRender(() => this.measure());
+    // Again when the pieces arrive: before that there is nothing to scroll.
+    afterRenderEffect(() => {
+      this.items();
+      this.measure();
+    });
   }
 
   protected measure(): void {

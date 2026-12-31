@@ -1,10 +1,8 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { AuthDialogService } from '../../core/auth';
 import { LocaleService } from '../../core/locale';
-import { AuthDialogComponent } from './auth/auth-dialog.component';
+import { CatalogStore } from '../../core/services/catalog.store';
 import { LocalePickerComponent } from './locale/locale-picker.component';
-import { NewsletterBandComponent } from './newsletter-band.component';
 import { ServiceLinksComponent } from './service-links.component';
 import { SiteFooterComponent } from './site-footer.component';
 import { SiteHeaderComponent } from './site-header.component';
@@ -13,22 +11,25 @@ import { SiteHeaderComponent } from './site-header.component';
 // full-bleed sections and framed content can mix.
 @Component({
   selector: 'app-public-layout',
-  imports: [RouterOutlet, SiteHeaderComponent, ServiceLinksComponent, NewsletterBandComponent, SiteFooterComponent, AuthDialogComponent, LocalePickerComponent],
+  imports: [RouterOutlet, SiteHeaderComponent, ServiceLinksComponent, SiteFooterComponent, LocalePickerComponent],
   template: `
     <app-site-header />
     <main id="main">
-      <router-outlet />
+      @if (catalog.failed()) {
+        <section class="page-container py-24 text-center" role="alert">
+          <h1 class="text-headline" i18n="@@catalog.failed.title">We can't show the pieces right now</h1>
+          <p class="mt-3 text-sm text-muted" i18n="@@catalog.failed.text">Musa isn't answering. Your bag and wishlist are safe.</p>
+          <button type="button" class="btn btn-primary mt-8" (click)="catalog.reload()" i18n="@@catalog.failed.retry">Try again</button>
+        </section>
+      } @else {
+        <router-outlet />
+      }
     </main>
     <div class="mt-24">
       <app-service-links />
-      <app-newsletter-band />
       <app-site-footer />
     </div>
-    <!-- The sign-in dialog ships in its own chunk: fetched when the browser
-         is idle, created the first time someone opens it. -->
-    @defer (when authDialog.view(); prefetch on idle) {
-      <app-auth-dialog />
-    }
+    <!-- Ships in its own chunk: fetched when the browser is idle. -->
     @defer (when locale.pickerOpen(); prefetch on idle) {
       <app-locale-picker />
     }
@@ -36,6 +37,6 @@ import { SiteHeaderComponent } from './site-header.component';
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class PublicLayoutComponent {
-  protected readonly authDialog = inject(AuthDialogService);
+  protected readonly catalog = inject(CatalogStore);
   protected readonly locale = inject(LocaleService);
 }

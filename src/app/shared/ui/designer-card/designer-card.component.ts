@@ -15,7 +15,7 @@ import { PricePipe } from '../../pipes/price.pipe';
         <p class="label-caps mb-2 opacity-80">{{ eyebrow() }}</p>
         <p class="text-title">{{ name() }}</p>
         @if (from() !== null) {
-          <p class="mt-1 text-xs opacity-80">From {{ from() | price }}</p>
+          <p class="mt-1 text-xs opacity-80" i18n="@@designer.from">From {{ from() | price }}</p>
         }
       </div>
     </a>

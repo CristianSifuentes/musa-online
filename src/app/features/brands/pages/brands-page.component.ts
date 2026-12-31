@@ -12,8 +12,8 @@ interface BrandEntry {
   readonly count: number;
 }
 
-// Farfetch's "Brands": the trending houses as tiles, then every designer in
-// the department from A to Z, each leading to its listing.
+// Vestra's "Brands", with artists: the ones with most pieces as tiles, then
+// everyone in the department from A to Z, each leading to their listing.
 @Component({
   selector: 'app-brands-page',
   imports: [RouterLink, BreadcrumbComponent, BrandTilesComponent],
@@ -23,14 +23,14 @@ interface BrandEntry {
 
       <header class="max-w-2xl pb-12">
         <h1 class="text-headline">{{ title() }}</h1>
-        <p class="mt-4 text-sm leading-relaxed text-muted" i18n="@@brands.intro">{brands().length, plural, one {{{ brands().length }} designer, from heritage houses to the names defining what comes next.} few {{{ brands().length }} designers, from heritage houses to the names defining what comes next.} many {{{ brands().length }} designers, from heritage houses to the names defining what comes next.} other {{{ brands().length }} designers, from heritage houses to the names defining what comes next.}}</p>
+        <p class="mt-4 text-sm leading-relaxed text-muted" i18n="@@artists.intro">Everyone with a piece in {{ info().label }}. The artists are invented, like their work.</p>
       </header>
 
       @if (trending().length) {
         <app-brand-tiles [brands]="trending()" />
       }
 
-      <nav class="sticky top-[7.5rem] z-10 -mx-5 mt-16 border-y border-line bg-canvas px-5 lg:top-[9.25rem] lg:mx-0 lg:px-0" aria-label="Brands A to Z" i18n-aria-label="@@brands.az">
+      <nav class="sticky top-[7.5rem] z-10 -mx-5 mt-16 border-y border-line bg-canvas px-5 lg:top-[9.25rem] lg:mx-0 lg:px-0" aria-label="Artists A to Z" i18n-aria-label="@@artists.az">
         <ul class="no-scrollbar flex gap-1 overflow-x-auto py-3 lg:justify-between">
           @for (letter of letters; track letter) {
             <li>
@@ -51,7 +51,7 @@ interface BrandEntry {
             <ul class="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
               @for (brand of group.brands; track brand.name) {
                 <li>
-                  <a class="group flex items-baseline justify-between gap-4 text-sm" [routerLink]="info().path + '/items'" [queryParams]="{ designer: brand.name }">
+                  <a class="group flex items-baseline justify-between gap-4 text-sm" [routerLink]="info().path + '/items'" [queryParams]="{ artist: brand.name }">
                     <span class="border-b border-transparent transition-colors group-hover:border-ink">{{ brand.name }}</span>
                     <span class="text-xs text-muted">{{ brand.count }}</span>
                   </a>
@@ -73,20 +73,20 @@ export class BrandsPageComponent {
 
   protected readonly letters = LETTERS;
   protected readonly info = computed(() => departmentInfo(this.department()));
-  protected readonly title = computed(() => $localize`:@@listing.title.department:${this.info().possessive}:department: ${this.brandsLabel}:subject:`);
+  protected readonly title = computed(() => `${this.brandsLabel} · ${this.info().label}`);
   protected readonly homeLabel = $localize`:@@breadcrumb.home:Home`;
-  protected readonly brandsLabel = $localize`:@@nav.brands:Brands`;
+  protected readonly brandsLabel = $localize`:@@nav.artists:Artists`;
   private readonly items = computed(() => this.catalog.byDepartment(this.department()));
 
   protected readonly brands = computed<BrandEntry[]>(() => {
     const counts = new Map<string, number>();
     for (const item of this.items()) {
-      counts.set(item.brand, (counts.get(item.brand) ?? 0) + 1);
+      counts.set(item.artist, (counts.get(item.artist) ?? 0) + 1);
     }
     return [...counts].map(([name, count]) => ({ name, count })).sort((a, b) => a.name.localeCompare(b.name));
   });
 
-  // The houses with the most pieces, pictured by their signature piece.
+  // Those with the most pieces, pictured by their signature piece.
   protected readonly trending = computed<BrandTile[]>(() =>
     [...this.brands()]
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name))
@@ -94,7 +94,7 @@ export class BrandsPageComponent {
       .flatMap((brand) => {
         const feature = featureDesigner(this.items(), brand.name);
         return feature
-          ? [{ name: brand.name, image: feature.image, link: `${this.info().path}/items`, queryParams: { designer: brand.name } }]
+          ? [{ name: brand.name, image: feature.image, link: `${this.info().path}/items`, queryParams: { artist: brand.name } }]
           : [];
       })
   );

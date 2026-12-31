@@ -1,94 +1,45 @@
 import { describe, expect, it } from 'vitest';
-import { CatalogItem } from '../../core/catalog/catalog.model';
-import { designersIn, queryCatalog } from './listing.query';
-
-const item = (overrides: Partial<CatalogItem>): CatalogItem => ({
-  id: 'x',
-  title: 'Item',
-  brand: 'Brand',
-  price: 100,
-  image: '',
-  department: 'womenswear',
-  category: 'clothing',
-  description: '',
-  addedAt: '2024-01-01',
-  edits: [],
-  ...overrides
-});
+import { piece } from '../../core/catalog/testing';
+import { EVERYTHING, artistsIn, isListingSort, queryCatalog } from './listing.query';
 
 const items = [
-  item({ id: 'a', brand: 'Prada', title: 'Leather tote', category: 'bags', price: 2950, addedAt: '2024-03-01' }),
-  item({ id: 'b', brand: 'Gucci', title: 'Silk dress', price: 3400, addedAt: '2024-03-05' }),
-  item({ id: 'c', brand: 'Prada', title: 'Wool trousers', department: 'menswear', price: 760, addedAt: '2024-02-01' }),
-  item({ id: 'd', brand: 'Chloé', title: 'Cotton dress', department: 'kids', price: 295, addedAt: '2024-01-15' })
+  piece({ id: 'PINT-101', title: 'Lluvia sobre Coyoacán', price: 1450, rank: 0, edits: ['unique'] }),
+  piece({ id: 'GRAB-101', title: 'Colibrí negro', artist: 'Tomás Quiroga', technique: 'Linocut', price: 120, rank: 1, department: 'editions', category: 'prints', edits: ['gifts'] }),
+  piece({ id: 'CER-103', title: 'Arena', artist: 'Lucía Berumen', price: 75, rank: 2, department: 'home', category: 'ceramics', edits: ['gifts'] })
 ];
-
-const base = { department: null, category: null, designer: null, edit: null, age: null, sale: false, search: '', sort: 'newest' } as const;
+const ids = (query: Partial<typeof EVERYTHING>) => queryCatalog(items, { ...EVERYTHING, ...query }).map((item) => item.id);
 
 describe('queryCatalog', () => {
-  it('returns everything, newest first, without filters', () => {
-    expect(queryCatalog(items, base).map((i) => i.id)).toEqual(['b', 'a', 'c', 'd']);
+  it('keeps Musa’s order unless asked for a price order', () => {
+    expect(ids({})).toEqual(['PINT-101', 'GRAB-101', 'CER-103']);
+    expect(ids({ sort: 'price-asc' })).toEqual(['CER-103', 'GRAB-101', 'PINT-101']);
+    expect(ids({ sort: 'price-desc' })[0]).toBe('PINT-101');
   });
 
-  it('narrows by department, category and designer together', () => {
-    expect(queryCatalog(items, { ...base, department: 'womenswear' }).map((i) => i.id)).toEqual(['b', 'a']);
-    expect(queryCatalog(items, { ...base, department: 'womenswear', category: 'bags' }).map((i) => i.id)).toEqual(['a']);
-    expect(queryCatalog(items, { ...base, designer: 'Prada' }).map((i) => i.id)).toEqual(['a', 'c']);
+  it('filters by department, category, artist and edit', () => {
+    expect(ids({ department: 'home' })).toEqual(['CER-103']);
+    expect(ids({ category: 'prints' })).toEqual(['GRAB-101']);
+    expect(ids({ artist: 'Lucía Berumen' })).toEqual(['CER-103']);
+    expect(ids({ edit: 'gifts' })).toEqual(['GRAB-101', 'CER-103']);
   });
 
-  it('searches brand, title and category, ignoring case and accents', () => {
-    expect(queryCatalog(items, { ...base, search: 'DRESS' }).map((i) => i.id)).toEqual(['b', 'd']);
-    expect(queryCatalog(items, { ...base, search: 'chloe' }).map((i) => i.id)).toEqual(['d']);
-    expect(queryCatalog(items, { ...base, search: 'bags' }).map((i) => i.id)).toEqual(['a']);
+  it('searches title, artist, technique, category and code, without accents and in any order', () => {
+    expect(ids({ search: 'coyoacan' })).toEqual(['PINT-101']);
+    expect(ids({ search: 'tomas linocut' })).toEqual(['GRAB-101']);
+    expect(ids({ search: 'negro colibri' })).toEqual(['GRAB-101']);
+    expect(ids({ search: 'ceramics' })).toEqual(['CER-103']);
+    expect(ids({ search: 'cer-103' })).toEqual(['CER-103']);
+    expect(ids({ search: 'reloj' })).toEqual([]);
   });
 
-  it('sorts by price both ways', () => {
-    expect(queryCatalog(items, { ...base, sort: 'price-asc' }).map((i) => i.id)).toEqual(['d', 'c', 'a', 'b']);
-    expect(queryCatalog(items, { ...base, sort: 'price-desc' }).map((i) => i.id)).toEqual(['b', 'a', 'c', 'd']);
+  it('doesn’t change the catalog, and lists artists once and in order', () => {
+    const before = items.map((item) => item.id);
+    ids({ sort: 'price-asc' });
+    expect(items.map((item) => item.id)).toEqual(before);
+    expect(artistsIn([...items, items[0]])).toEqual(['Inés Arrieta', 'Lucía Berumen', 'Tomás Quiroga']);
   });
 
-  it('does not mutate its input', () => {
-    const copy = [...items];
-    queryCatalog(items, { ...base, sort: 'price-asc' });
-    expect(items).toEqual(copy);
-  });
-});
-
-describe('queryCatalog: edits and sale', () => {
-  const pool = [
-    item({ id: 'gift', edits: ['gifts'], price: 500, salePrice: 250, addedAt: '2024-03-01' }),
-    item({ id: 'party', edits: ['party', 'gifts'], price: 400, addedAt: '2024-02-01' }),
-    item({ id: 'plain', price: 300, addedAt: '2024-01-01' })
-  ];
-
-  it('filters by edit', () => {
-    expect(queryCatalog(pool, { ...base, edit: 'gifts' }).map((i) => i.id)).toEqual(['gift', 'party']);
-  });
-
-  it('keeps only discounted pieces on sale', () => {
-    expect(queryCatalog(pool, { ...base, sale: true }).map((i) => i.id)).toEqual(['gift']);
-  });
-
-  it('sorts by the price actually paid', () => {
-    expect(queryCatalog(pool, { ...base, sort: 'price-asc' }).map((i) => i.id)).toEqual(['gift', 'plain', 'party']);
-  });
-});
-
-describe('queryCatalog: age groups', () => {
-  const pool = [
-    item({ id: 'bodysuit', department: 'kids', ageGroup: 'baby' }),
-    item({ id: 'sneakers', department: 'kids', ageGroup: 'teens' }),
-    item({ id: 'dress', department: 'womenswear' })
-  ];
-
-  it('narrows kidswear to one age group', () => {
-    expect(queryCatalog(pool, { ...base, age: 'baby' }).map((i) => i.id)).toEqual(['bodysuit']);
-    expect(queryCatalog(pool, { ...base, age: 'teens' }).map((i) => i.id)).toEqual(['sneakers']);
-  });
-});
-
-describe('designersIn', () => {
-  it('lists each designer once, alphabetically', () => {
-    expect(designersIn(items)).toEqual(['Chloé', 'Gucci', 'Prada']);
+  it('ignores a sort it doesn’t know', () => {
+    expect(isListingSort('newest')).toBe(false);
   });
 });

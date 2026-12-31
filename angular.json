@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "vestra": {
+    "musa-online": {
       "projectType": "application",
       "root": "",
       "sourceRoot": "src",
@@ -11,23 +11,12 @@
       "i18n": {
         "sourceLocale": {
           "code": "en-US",
-          "subPath": ""
+          "subPath": "en"
         },
         "locales": {
           "es-419": {
-            "translation": "src/locale/messages.es-419.xlf"
-          },
-          "de": {
-            "translation": "src/locale/messages.de.xlf"
-          },
-          "fr": {
-            "translation": "src/locale/messages.fr.xlf"
-          },
-          "ru": {
-            "translation": "src/locale/messages.ru.xlf"
-          },
-          "zh-Hans": {
-            "translation": "src/locale/messages.zh-Hans.xlf"
+            "translation": "src/locale/messages.es-419.xlf",
+            "subPath": ""
           }
         }
       },
@@ -35,51 +24,49 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist/vestra",
+            "outputPath": "dist/musa-online",
             "index": "src/index.html",
             "browser": "src/main.ts",
-            "polyfills": ["@angular/localize/init"],
+            "polyfills": [
+              "@angular/localize/init"
+            ],
             "tsConfig": "tsconfig.app.json",
-            "assets": ["src/assets"],
-            "styles": ["src/styles.css"],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "security": {
-              "allowedHosts": ["localhost", "127.0.0.1"]
-            },
-            "ssr": {
-              "entry": "src/server.ts"
-            },
+            "assets": [
+              "src/assets"
+            ],
+            "styles": [
+              "src/styles.css"
+            ],
             "i18nMissingTranslation": "error"
           },
           "configurations": {
             "production": {
               "optimization": {
                 "scripts": true,
-                "styles": { "minify": true, "inlineCritical": false },
+                "styles": {
+                  "minify": true,
+                  "inlineCritical": false
+                },
                 "fonts": true
               },
               "outputHashing": "all",
-              "localize": true
+              "localize": true,
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "700kB"
+                }
+              ]
             },
             "development": {
               "optimization": false,
               "sourceMap": true
             },
             "es-419": {
-              "localize": ["es-419"]
-            },
-            "de": {
-              "localize": ["de"]
-            },
-            "fr": {
-              "localize": ["fr"]
-            },
-            "ru": {
-              "localize": ["ru"]
-            },
-            "zh-Hans": {
-              "localize": ["zh-Hans"]
+              "localize": [
+                "es-419"
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -87,40 +74,26 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "configurations": {
-            "production": {
-              "buildTarget": "vestra:build:production"
-            },
             "development": {
-              "buildTarget": "vestra:build:development"
+              "buildTarget": "musa-online:build:development"
             },
             "es-419": {
-              "buildTarget": "vestra:build:development,es-419"
-            },
-            "de": {
-              "buildTarget": "vestra:build:development,de"
-            },
-            "fr": {
-              "buildTarget": "vestra:build:development,fr"
-            },
-            "ru": {
-              "buildTarget": "vestra:build:development,ru"
-            },
-            "zh-Hans": {
-              "buildTarget": "vestra:build:development,zh-Hans"
+              "buildTarget": "musa-online:build:development,es-419"
             }
           },
-          "defaultConfiguration": "development"
+          "defaultConfiguration": "development",
+          "options": {
+            "port": 4300,
+            "proxyConfig": "proxy.conf.json"
+          }
         },
         "extract-i18n": {
           "builder": "@angular/build:extract-i18n",
           "options": {
-            "buildTarget": "vestra:build"
+            "buildTarget": "musa-online:build"
           }
         }
       }
     }
-  },
-  "cli": {
-    "analytics": "40bb9d6f-4f01-4e55-9553-3bcbabc465ee"
   }
 }

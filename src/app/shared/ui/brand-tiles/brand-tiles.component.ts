@@ -37,8 +37,8 @@ export interface BrandTile {
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class BrandTilesComponent {
-  readonly title = input($localize`:@@section.trendingBrands:Trending brands`);
+  readonly title = input($localize`:@@section.featuredArtists:Featured artists`);
   readonly brands = input.required<ReadonlyArray<BrandTile>>();
-  readonly actionLabel = input($localize`:@@section.allBrands:All brands`);
+  readonly actionLabel = input($localize`:@@section.allArtists:All artists`);
   readonly actionLink = input<string | null>(null);
 }

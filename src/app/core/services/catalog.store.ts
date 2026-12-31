@@ -1,26 +1,21 @@
-import { HttpClient } from '@angular/common/http';
-import { Injectable, computed, inject } from '@angular/core';
-import { toSignal } from '@angular/core/rxjs-interop';
-import { catchError, of } from 'rxjs';
+import { httpResource } from '@angular/common/http';
+import { Injectable, computed, isDevMode } from '@angular/core';
+import { ShopProduct, assemble } from '../catalog/assemble';
 import { CatalogItem, Department } from '../catalog/catalog.model';
-import { environment } from '../../../environments/environment';
+import { PHOTOS } from '../catalog/photos';
 
-// The one source of products for every feature. Loaded once; pages derive
-// their views from it with computed() instead of keeping their own copies.
+// The one source of pieces for every feature: Musa's shop API. Loaded once;
+// pages derive their views from it with computed(). If Musa doesn't answer,
+// the layout says so and offers to try again.
 @Injectable({ providedIn: 'root' })
 export class CatalogStore {
-  private readonly items = toSignal(
-    inject(HttpClient)
-      .get<CatalogItem[]>(`${environment.apiUrl}/catalog.json`)
-      .pipe(catchError(() => of([] as CatalogItem[]))),
-    { initialValue: null }
+  private readonly products = httpResource<ShopProduct[]>(() => '/api/shop/products');
+
+  readonly failed = computed(() => this.products.error() !== undefined);
+  readonly loading = computed(() => this.products.isLoading() && !this.products.hasValue());
+  readonly all = computed<readonly CatalogItem[]>(() =>
+    this.products.hasValue() ? assemble(this.products.value(), PHOTOS, isDevMode()) : []
   );
-
-  readonly loading = computed(() => this.items() === null);
-  readonly all = computed(() => this.items() ?? []);
-
-  // Newest first across the whole catalog.
-  readonly newest = computed(() => [...this.all()].sort(byNewest));
 
   byDepartment(department: Department): CatalogItem[] {
     return this.all().filter((item) => item.department === department);
@@ -29,8 +24,9 @@ export class CatalogStore {
   find(id: string): CatalogItem | undefined {
     return this.all().find((item) => item.id === id);
   }
-}
 
-export function byNewest(a: CatalogItem, b: CatalogItem): number {
-  return b.addedAt.localeCompare(a.addedAt);
+  // Prices and units change as people buy: the bag asks again.
+  reload(): void {
+    this.products.reload();
+  }
 }

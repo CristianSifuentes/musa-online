@@ -1,0 +1,27 @@
+name: CI
+
+# What can be checked without Musa. The browser tests need it running: they
+# are run locally with `npm run e2e`.
+on:
+  push:
+    branches: [main, 'features/**']
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npm audit --omit=dev
+      - run: npm test
+      - run: npm run extract-i18n && python3 tools/translate.py && git diff --exit-code -- src/locale
+      - run: npm run build

@@ -6,15 +6,15 @@ interface ServiceLink {
   readonly icon: 'bag' | 'question' | 'chat';
 }
 
-// "How to shop / FAQs / Need help?": the three reassurances above the footer.
+// The three things a buyer needs to know here, above the footer.
 @Component({
   selector: 'app-service-links',
   template: `
-    <section class="border-t border-line" aria-label="Customer service" i18n-aria-label="@@service.label">
+    <section class="border-t border-line" aria-label="About this store" i18n-aria-label="@@service.label">
       <ul class="page-container grid gap-px py-10 sm:grid-cols-3">
         @for (link of links; track link.title) {
           <li>
-            <a href="#" class="group flex items-start gap-4 p-4 transition-colors hover:bg-surface">
+            <div class="flex items-start gap-4 p-4">
               <svg class="mt-0.5 h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 @switch (link.icon) {
                   @case ('bag') { <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><path d="M3 6h18M16 10a4 4 0 0 1-8 0" /> }
@@ -26,7 +26,7 @@ interface ServiceLink {
                 <span class="label-caps block">{{ link.title }}</span>
                 <span class="mt-1 block text-sm text-muted">{{ link.text }}</span>
               </span>
-            </a>
+            </div>
           </li>
         }
       </ul>
@@ -36,8 +36,8 @@ interface ServiceLink {
 })
 export class ServiceLinksComponent {
   protected readonly links: ReadonlyArray<ServiceLink> = [
-    { title: $localize`:@@service.howToShop:How to shop`, text: $localize`:@@service.howToShopText:Your guide to placing an order`, icon: 'bag' },
-    { title: $localize`:@@footer.service.faqs:FAQs`, text: $localize`:@@service.faqsText:We have the answers to your questions`, icon: 'question' },
-    { title: $localize`:@@service.help:Need help?`, text: $localize`:@@service.helpText:Contact our Customer Service team`, icon: 'chat' }
+    { title: $localize`:@@service.guest:Buy as a guest`, text: $localize`:@@service.guestText:No account and no password`, icon: 'bag' },
+    { title: $localize`:@@service.demo:This is a demonstration`, text: $localize`:@@service.demoText:Pieces, artists and photos are invented. Nothing is charged or shipped`, icon: 'question' },
+    { title: $localize`:@@service.track:Follow your order`, text: $localize`:@@service.trackText:You get a private link when you buy`, icon: 'chat' }
   ];
 }

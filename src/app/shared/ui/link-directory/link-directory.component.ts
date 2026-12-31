@@ -12,8 +12,8 @@ export interface DirectoryColumn {
   readonly links: ReadonlyArray<DirectoryLink>;
 }
 
-// The quiet lists of links at the end of a Farfetch department page
-// (Gifts, Party season, Holiday styles…): every one a filtered listing.
+// The quiet lists of links at the end of a department page
+// (categories, artists, ideas): every one a filtered listing.
 @Component({
   selector: 'app-link-directory',
   imports: [RouterLink],

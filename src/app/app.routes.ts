@@ -1,5 +1,5 @@
 import { Routes } from '@angular/router';
-import { Department } from './core/catalog/catalog.model';
+import { DEPARTMENTS, DepartmentInfo } from './core/catalog/taxonomy';
 import { PublicLayoutComponent } from './layouts/public-layout/public-layout.component';
 
 const department = () =>
@@ -8,23 +8,15 @@ const brands = () => import('./features/brands/pages/brands-page.component').the
 const listing = () =>
   import('./features/listing/pages/product-listing-page.component').then((m) => m.ProductListingPageComponent);
 
-// Each department has the same three pages (hub, listing, brands A–Z),
-// so their routes are generated from one shape (Farfetch: /women, /women/items).
-function departmentRoutes(path: string, id: Department): Routes {
+// Each department has the same three pages (hub, listing, artists A–Z), so
+// their routes are generated from one shape.
+function departmentRoutes({ id, label, path }: DepartmentInfo): Routes {
+  const root = path.slice(1);
   return [
-    { path, loadComponent: department, data: { department: id }, title: titleFor(id) },
-    { path: `${path}/items`, loadComponent: listing, data: { department: id }, title: $localize`:@@title.departmentItems:${titleFor(id)}:department: · Shop all` },
-    { path: `${path}/brands`, loadComponent: brands, data: { department: id }, title: $localize`:@@title.departmentBrands:${titleFor(id)}:department: · Brands` }
+    { path: root, loadComponent: department, data: { department: id }, title: `${label} | Musa` },
+    { path: `${root}/items`, loadComponent: listing, data: { department: id }, title: $localize`:@@title.departmentItems:${label}:department: · All pieces | Musa` },
+    { path: `${root}/artists`, loadComponent: brands, data: { department: id }, title: $localize`:@@title.departmentArtists:${label}:department: · Artists | Musa` }
   ];
-}
-
-function titleFor(id: Department): string {
-  const names: Record<Department, string> = {
-    womenswear: $localize`:@@title.womenswear:Womenswear`,
-    menswear: $localize`:@@title.menswear:Menswear`,
-    kids: $localize`:@@title.kidswear:Kidswear`
-  };
-  return `${names[id]} | VESTRA`;
 }
 
 export const routes: Routes = [
@@ -34,31 +26,30 @@ export const routes: Routes = [
     children: [
       {
         path: '',
-        title: $localize`:@@title.home:VESTRA | Luxury Fashion`,
+        title: $localize`:@@title.home:Musa | Art and design`,
         loadComponent: () => import('./features/home/pages/home-page.component').then((m) => m.HomePageComponent)
       },
-      ...departmentRoutes('womenswear', 'womenswear'),
-      ...departmentRoutes('menswear', 'menswear'),
-      ...departmentRoutes('kids', 'kids'),
-      { path: 'search', loadComponent: listing, data: { department: null }, title: $localize`:@@title.search:Shop all | VESTRA` },
+      ...DEPARTMENTS.flatMap(departmentRoutes),
+      { path: 'search', loadComponent: listing, data: { department: null }, title: $localize`:@@title.search:All pieces | Musa` },
       {
         path: 'bag',
-        title: $localize`:@@title.bag:Shopping bag | VESTRA`,
+        title: $localize`:@@title.bag:Shopping bag | Musa`,
         loadComponent: () => import('./features/bag/pages/bag-page.component').then((m) => m.BagPageComponent)
       },
       {
         path: 'wishlist',
-        title: $localize`:@@title.wishlist:Wishlist | VESTRA`,
+        title: $localize`:@@title.wishlist:Wishlist | Musa`,
         loadComponent: () => import('./features/wishlist/pages/wishlist-page.component').then((m) => m.WishlistPageComponent)
       },
       {
+        // The page titles itself once the piece is in.
         path: 'product/:id',
-        title: $localize`:@@title.product:Product | VESTRA`,
+        title: 'Musa',
         loadComponent: () => import('./features/product/pages/product-page.component').then((m) => m.ProductPageComponent)
       },
       {
         path: '**',
-        title: $localize`:@@title.notFound:Page not found | VESTRA`,
+        title: $localize`:@@title.notFound:Page not found | Musa`,
         loadComponent: () => import('./features/not-found/pages/not-found-page.component').then((m) => m.NotFoundPageComponent)
       }
     ]
