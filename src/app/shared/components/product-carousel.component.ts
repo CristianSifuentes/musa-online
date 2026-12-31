@@ -1,4 +1,4 @@
-import { afterRenderEffect, ChangeDetectionStrategy, Component, ElementRef, input, signal, viewChild } from '@angular/core';
+import { afterRenderEffect, ChangeDetectionStrategy, Component, ElementRef, input, output, signal, viewChild } from '@angular/core';
 import { Params, RouterLink } from '@angular/router';
 import type { CatalogItem } from '../../core/models/catalog.model';
 import { ProductCardComponent } from './product-card.component';
@@ -15,6 +15,10 @@ import { ProductCardComponent } from './product-card.component';
 export class ProductCarouselComponent {
   readonly title = input.required<string>();
   readonly items = input.required<ReadonlyArray<CatalogItem>>();
+  // The ids in the wishlist, and what its cards ask for.
+  readonly saved = input.required<ReadonlySet<string>>();
+  readonly add = output<string>();
+  readonly toggleSaved = output<string>();
   readonly eyebrow = input('');
   readonly actionLabel = input($localize`:@@common.exploreMore:Explore more`);
   readonly actionLink = input<string | null>(null);

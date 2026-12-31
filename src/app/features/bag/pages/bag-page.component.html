@@ -109,7 +109,7 @@
       </div>
       <div class="grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 lg:grid-cols-5 lg:gap-x-6">
         @for (item of fromWishlist(); track item.id) {
-          <app-product-card [item]="item" />
+          <app-product-card [item]="item" [saved]="wishlist.has(item.id)" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)" />
         }
       </div>
     </section>
@@ -117,13 +117,13 @@
 
   @if (recommended().length) {
     <div class="section-y">
-      <app-product-carousel eyebrow="Recommendations" i18n-eyebrow="@@section.recommendations" title="You may also like" i18n-title="@@product.mayAlsoLike" [items]="recommended()" actionLink="/search" />
+      <app-product-carousel eyebrow="Recommendations" i18n-eyebrow="@@section.recommendations" title="You may also like" i18n-title="@@product.mayAlsoLike" [items]="recommended()" [saved]="wishlist.saved()" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)" actionLink="/search" />
     </div>
   }
 
   @if (recent().length) {
     <div class="pb-16 md:pb-24">
-      <app-product-carousel eyebrow="Recently viewed" i18n-eyebrow="@@section.recentlyViewed" title="Pick up where you left off" i18n-title="@@section.pickUp" [items]="recent()" />
+      <app-product-carousel eyebrow="Recently viewed" i18n-eyebrow="@@section.recentlyViewed" title="Pick up where you left off" i18n-title="@@section.pickUp" [items]="recent()" [saved]="wishlist.saved()" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)" />
     </div>
   }
 </div>

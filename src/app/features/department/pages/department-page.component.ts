@@ -2,7 +2,9 @@ import { ChangeDetectionStrategy, Component, computed, inject, input } from '@an
 import { Params, RouterLink } from '@angular/router';
 import { CATEGORIES, departmentInfo, EDITS, isCategory, isEdit } from '../../../core/data/taxonomy';
 import { CatalogItem, Department } from '../../../core/models/catalog.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
+import { WishlistService } from '../../../core/services/wishlist.service';
 import { MISSING_PHOTO } from '../../../core/utils/assemble';
 import { featureDesigner } from '../../../core/utils/designers';
 import { artistsIn, EVERYTHING, isListingSort, queryCatalog } from '../../../core/utils/listing.query';
@@ -40,6 +42,8 @@ const CATEGORY_COLUMNS: Record<number, string> = { 1: 'md:grid-cols-1', 2: 'md:g
 })
 export class DepartmentPageComponent {
   private readonly catalog = inject(CatalogStore);
+  protected readonly bag = inject(BagService);
+  protected readonly wishlist = inject(WishlistService);
 
   // From the route's data (withComponentInputBinding).
   readonly department = input.required<Department>();

@@ -3,7 +3,9 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router } from '@angular/router';
 import { CATEGORIES, categoryInfo, categoryLabel, departmentInfo, editInfo, isCategory, isEdit } from '../../../core/data/taxonomy';
 import { Department, ProductCategory, ProductEdit } from '../../../core/models/catalog.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
+import { WishlistService } from '../../../core/services/wishlist.service';
 import { artistsIn, EVERYTHING, isListingSort, LISTING_SORTS, ListingSort, queryCatalog } from '../../../core/utils/listing.query';
 import { BreadcrumbComponent, Crumb } from '../../../shared/components/breadcrumb.component';
 import { ProductCardComponent } from '../../../shared/components/product-card.component';
@@ -24,6 +26,8 @@ const ALL = $localize`:@@nav.all:All pieces`;
 })
 export class ProductListingPageComponent {
   protected readonly catalog = inject(CatalogStore);
+  protected readonly bag = inject(BagService);
+  protected readonly wishlist = inject(WishlistService);
   private readonly router = inject(Router);
   private readonly route = inject(ActivatedRoute);
 

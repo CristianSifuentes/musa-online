@@ -1,6 +1,6 @@
 # Musa Online
 
-La tienda de [Musa](https://github.com/CristianSifuentes/Musa) para el comprador: 24 piezas de arte y diseño, compra como invitado y pago simulado. Nace como copia de [Vestra](https://github.com/CristianSifuentes/vestra) (`ba7ae2e`): mismo diseño, mismos estilos y misma arquitectura.
+La tienda de [Musa](https://github.com/CristianSifuentes/Musa) para el comprador: 24 piezas de arte y diseño, compra como invitado y pago simulado. Nace como copia de [Vestra](https://github.com/CristianSifuentes/vestra) (`ba7ae2e`): mismo diseño y mismos estilos. La estructura del código es ya la suya, por funcionalidades.
 
 **Estado:** completa en local: las 24 piezas con su foto, compra como invitado y seguimiento del pedido. La intención, las decisiones y los resultados están en Musa: `docs/musa-v2/18-tienda.md`.
 

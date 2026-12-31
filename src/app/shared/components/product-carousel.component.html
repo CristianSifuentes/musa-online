@@ -28,7 +28,7 @@
   >
     @for (item of items(); track item.id) {
       <li class="w-[46%] shrink-0 snap-start sm:w-[31%] lg:w-[calc((100%-4.5rem)/4.4)]">
-        <app-product-card [item]="item" />
+        <app-product-card [item]="item" [saved]="saved().has(item.id)" (add)="add.emit($event)" (toggleSaved)="toggleSaved.emit($event)" />
       </li>
     }
   </ul>

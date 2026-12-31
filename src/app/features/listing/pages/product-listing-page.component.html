@@ -51,7 +51,7 @@
   } @else if (results().length) {
     <div class="product-grid">
       @for (item of visible(); track item.id; let i = $index) {
-        <app-product-card [item]="item" [eager]="i < 4" />
+        <app-product-card [item]="item" [eager]="i < 4" [saved]="wishlist.has(item.id)" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)" />
       }
     </div>
 

@@ -19,6 +19,7 @@
       title="All the pieces, one by one"
       i18n-title="@@dept.onebyone"
       [items]="items()"
+      [saved]="wishlist.saved()" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)"
       [actionLink]="listingPath()"
     />
   </div>
@@ -39,6 +40,7 @@
         <app-product-carousel
           [title]="content().editorial.eyebrow"
           [items]="editorialItems()"
+          [saved]="wishlist.saved()" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)"
           [actionLink]="listingPath()"
           [actionQuery]="content().editorial.queryParams"
         />

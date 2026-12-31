@@ -22,7 +22,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm audit --omit=dev
-      - run: npm run templates
+      - run: npm run boundaries
       - run: npm test
       - run: npm run extract-i18n && python3 tools/translate.py && git diff --exit-code -- src/locale
       - run: npm run build

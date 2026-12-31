@@ -11,14 +11,14 @@ const isId = (value: unknown): value is string => typeof value === 'string';
 export class WishlistService {
   // Ordered, oldest first.
   private readonly ids = signal<readonly string[]>([...new Set(readList(STORAGE_KEY, isId))]);
-  private readonly set = computed(() => new Set(this.ids()));
+  readonly saved = computed<ReadonlySet<string>>(() => new Set(this.ids()));
 
   readonly count = computed(() => this.ids().length);
   // Most recently saved first, as the wishlist page shows them.
   readonly items = computed(() => [...this.ids()].reverse());
 
   has(id: string): boolean {
-    return this.set().has(id);
+    return this.saved().has(id);
   }
 
   toggle(id: string): void {

@@ -42,7 +42,7 @@
   } @else if (visible().length) {
     <div class="product-grid">
       @for (item of visible(); track item.id) {
-        <app-wishlist-card [item]="item" (remove)="remove(item)" />
+        <app-wishlist-card [item]="item" (add)="bag.add(item.id)" (remove)="remove(item)" />
       }
     </div>
   } @else if (saved().length) {
@@ -69,6 +69,7 @@
         title="You may also like"
         i18n-title="@@product.mayAlsoLike"
         [items]="recommended()"
+        [saved]="wishlist.saved()" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)"
         actionLink="/search"
       />
     </div>

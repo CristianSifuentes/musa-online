@@ -75,7 +75,7 @@
         />
         <div class="product-grid">
           @for (suggestion of related(); track suggestion.id) {
-            <app-product-card [item]="suggestion" />
+            <app-product-card [item]="suggestion" [saved]="wishlist.has(suggestion.id)" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)" />
           }
         </div>
       </section>

@@ -14,19 +14,31 @@ Las decisiones D36 a D40 y la spec están en Musa: `docs/musa-v2/04-decisiones.m
 | Dato | Dónde vive |
 |---|---|
 | Nombre, categoría, precio y unidades | Musa, `GET /api/shop/products` |
-| Artista, técnica, medidas y tipo | `core/catalog/pieces.ts`, por código de producto |
-| Foto | `assets/pieces/<código>.webp`; cuáles hay, en `core/catalog/photos.ts` (lo escribe `tools/photos.py`) |
+| Artista, técnica, medidas y tipo | `core/data/pieces.ts`, por código de producto |
+| Foto | `assets/pieces/<código>.webp`; cuáles hay, en `core/data/photos.ts` (lo escribe `tools/photos.py`) |
 | Compra y seguimiento | Musa, `POST /api/shop/orders` y `GET /api/shop/orders/{id}/{firma}` |
 | Datos del comprador | Solo en el formulario. No se guardan en el navegador |
 | Estado de un listado | La dirección: filtros, orden, búsqueda y cuántas se ven |
 
-`core/catalog/assemble.ts` los une. Una pieza sin ficha, sin foto o de una categoría desconocida no se muestra.
+`core/utils/assemble.ts` los une. Una pieza sin ficha, sin foto o de una categoría desconocida no se muestra.
 
 ## Carpetas
 
-Las de Vestra: `core` (datos y estado), `shared` (componentes), `layouts` (cabecera y pie) y `features` (una por página). Los componentes conservan su nombre de Vestra, también `designer-card` y `brand-tiles`, que aquí enseñan artistas: así se pueden comparar.
+Arquitectura por funcionalidades (D47 a D49 de Musa), la misma de Musa Web.
 
-Cada componente tiene su HTML en un `.html` junto a su `.ts` (D46 de Musa); `npm run templates` falla si alguno lo lleva dentro. En esto se separa de Vestra, que lo escribe dentro del `.ts`: para traer un componente de allí hay que sacar su HTML.
+| Carpeta | Contiene | Puede importar |
+|---|---|---|
+| `core` | Lo que existe una sola vez o usan varias: cabecera y pie (`layout`), bolsa, favoritos y catálogo (`services`), tipos (`models`), las fichas (`data`) y `utils` | `shared` |
+| `shared` | Piezas que solo se ven (`components`, `pipes`) y funciones sin estado (`utils`) | Nada, salvo tipos de `core/models` |
+| `features/<nombre>` | `pages`, `components`, `services`, `models` y sus rutas | `core`, `shared`. **Nunca otra funcionalidad** |
+
+- **Lo que usa una sola funcionalidad vive en ella**: todo lo de comprar está en `features/checkout`. En cuanto lo necesita otra, sube a `core`.
+- **Una página se conecta a los servicios; un componente solo recibe y emite.** Quien enseña piezas atiende `(add)` y `(toggleSaved)`; `e2e/pieces.spec.ts` lo prueba desde cada página.
+- `app.routes.ts` tiene una línea por dirección, y cada funcionalidad se carga al entrar en ella. El departamento va después de su listado y sus artistas, porque su dirección es el principio de las otras.
+
+`npm run boundaries` lo comprueba, y también que cada componente tenga su HTML en un `.html` junto a su `.ts` (D46). En todo esto se separa de Vestra: para traer una página de allí hay que recolocarla.
+
+Los componentes conservan su nombre de Vestra, también `designer-card` y `brand-tiles`, que aquí enseñan artistas.
 
 ## Lo que cambia frente a Vestra, y por qué
 
@@ -44,9 +56,9 @@ Cada componente tiene su HTML en un `.html` junto a su `.ts` (D46 de Musa); `npm
 
 ## La compra
 
-- **Reintentar es seguro.** `core/orders/purchase-attempt.ts` guarda una huella de la compra con su clave: repetir lo mismo, también después de recargar, devuelve el mismo pedido.
+- **Reintentar es seguro.** `features/checkout/services/purchase-attempt.ts` guarda una huella de la compra con su clave: repetir lo mismo, también después de recargar, devuelve el mismo pedido.
 - **Se compra lo que se vio.** Se envía el total de la pantalla; si Musa tiene otro, no hay pedido y se enseña el nuevo.
-- **Cada rechazo dice qué hacer:** un dato mal, la bolsa cambió o conviene reintentar (`problemOf`, en `core/orders/order.model.ts`).
+- **Cada rechazo dice qué hacer:** un dato mal, la bolsa cambió o conviene reintentar (`problemOf`, en `features/checkout/models/purchase.model.ts`).
 - **La página del pedido pregunta cada 10 segundos** mientras puede avanzar y está a la vista.
 - **El enlace es privado:** la página no lo revela a otros sitios (`referrer`), y quien lo tenga ve el pedido.
 

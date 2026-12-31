@@ -26,7 +26,7 @@ const RELATED_COUNT = 4;
 export class ProductPageComponent {
   protected readonly catalog = inject(CatalogStore);
   protected readonly wishlist = inject(WishlistService);
-  private readonly bag = inject(BagService);
+  protected readonly bag = inject(BagService);
   private readonly recentlyViewed = inject(RecentlyViewedService);
   private readonly pageTitle = inject(Title);
 

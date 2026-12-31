@@ -27,7 +27,7 @@ const RECOMMENDED_COUNT = 12;
 export class BagPageComponent {
   protected readonly catalog = inject(CatalogStore);
   protected readonly bag = inject(BagService);
-  private readonly wishlist = inject(WishlistService);
+  protected readonly wishlist = inject(WishlistService);
   private readonly recentlyViewed = inject(RecentlyViewedService);
 
   protected readonly departments = DEPARTMENTS;

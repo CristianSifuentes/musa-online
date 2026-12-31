@@ -62,7 +62,7 @@
     />
     <div class="product-grid">
       @for (item of selection(); track item.id) {
-        <app-product-card [item]="item" />
+        <app-product-card [item]="item" [saved]="wishlist.has(item.id)" (add)="bag.add($event)" (toggleSaved)="wishlist.toggle($event)" />
       } @empty {
         @for (n of skeletons; track n) {
           <div aria-hidden="true"><div class="aspect-[3/4] animate-pulse bg-surface"></div></div>

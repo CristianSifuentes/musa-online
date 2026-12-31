@@ -2,7 +2,9 @@ import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/c
 import { RouterLink } from '@angular/router';
 import { categoryLabel, DEPARTMENTS } from '../../../core/data/taxonomy';
 import { Department, ProductCategory } from '../../../core/models/catalog.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
+import { WishlistService } from '../../../core/services/wishlist.service';
 import { MISSING_PHOTO } from '../../../core/utils/assemble';
 import { featureDesigner } from '../../../core/utils/designers';
 import { artistsIn } from '../../../core/utils/listing.query';
@@ -34,6 +36,8 @@ const SELECTION = 8;
 })
 export class HomePageComponent {
   private readonly catalog = inject(CatalogStore);
+  protected readonly bag = inject(BagService);
+  protected readonly wishlist = inject(WishlistService);
 
   protected readonly departments = DEPARTMENTS;
   protected readonly pieces = DEPARTMENT_PIECES;

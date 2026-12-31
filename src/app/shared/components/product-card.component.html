@@ -20,14 +20,14 @@
     </div>
   </a>
 
-  <app-wishlist-button class="absolute right-3 top-3" [productId]="item().id" [label]="item().title + ', ' + item().artist" />
+  <app-wishlist-button class="absolute right-3 top-3" [saved]="saved()" (pressed)="toggleSaved.emit(item().id)" [label]="item().title + ', ' + item().artist" />
 
   @if (!item().soldOut) {
     <button
       type="button"
       class="quick-add link-cta mt-3"
       [attr.aria-label]="addLabel()"
-      (click)="bag.add(item().id)"
+      (click)="add.emit(item().id)"
       i18n="@@product.addToBag"
     >Add to bag</button>
   }

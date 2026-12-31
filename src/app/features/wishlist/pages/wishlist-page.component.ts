@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, DestroyRef, inject, signa
 import { RouterLink } from '@angular/router';
 import { DEPARTMENTS } from '../../../core/data/taxonomy';
 import { CatalogItem } from '../../../core/models/catalog.model';
+import { BagService } from '../../../core/services/bag.service';
 import { CatalogStore } from '../../../core/services/catalog.store';
 import { WishlistService } from '../../../core/services/wishlist.service';
 import { BreadcrumbComponent } from '../../../shared/components/breadcrumb.component';
@@ -29,7 +30,8 @@ const RECOMMENDED_COUNT = 12;
 })
 export class WishlistPageComponent {
   protected readonly catalog = inject(CatalogStore);
-  private readonly wishlist = inject(WishlistService);
+  protected readonly bag = inject(BagService);
+  protected readonly wishlist = inject(WishlistService);
 
   protected readonly homeLabel = $localize`:@@breadcrumb.home:Home`;
   protected readonly wishlistLabel = $localize`:@@nav.wishlist:Wishlist`;

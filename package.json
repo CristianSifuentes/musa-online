@@ -12,7 +12,7 @@
     "test:watch": "vitest",
     "e2e": "playwright test",
     "photos": "python3 tools/photos.py",
-    "templates": "node tools/templates.mjs"
+    "boundaries": "node tools/boundaries.mjs"
   },
   "dependencies": {
     "@angular/common": "^21.2.22",
