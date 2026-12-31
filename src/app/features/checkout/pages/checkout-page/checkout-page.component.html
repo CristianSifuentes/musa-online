@@ -48,18 +48,19 @@
                 [class.border-line]="!errors().countryId"
                 [class.border-error]="errors().countryId"
                 [attr.aria-invalid]="errors().countryId ? true : null"
-                [attr.aria-describedby]="errors().countryId ? 'country-error' : null"
+                [attr.aria-describedby]="errors().countryId || countries.error() ? 'country-error' : null"
                 [formField]="form.countryId"
               >
                 <option value="" i18n="@@checkout.choose">Choose</option>
-                @for (country of countries.value(); track country.id) {
+                @for (country of countryList(); track country.id) {
                   <option [value]="country.id">{{ country.name }}</option>
                 }
               </select>
-              @if (errors().countryId) {
+              <!-- First what keeps the buyer from choosing: "choose a country" would hide the way out. -->
+              @if (countries.error()) {
+                <p id="country-error" class="mt-2 text-xs text-error" role="alert"><ng-container i18n="@@checkout.countries.failed">The countries didn't load.</ng-container>&ngsp;<button type="button" class="underline underline-offset-4" (click)="countries.reload()" i18n="@@catalog.failed.retry">Try again</button></p>
+              } @else if (errors().countryId) {
                 <p id="country-error" class="mt-2 text-xs text-error">{{ errors().countryId }}</p>
-              } @else if (countries.error()) {
-                <p class="mt-2 text-xs text-error" role="alert"><ng-container i18n="@@checkout.countries.failed">The countries didn't load.</ng-container>&ngsp;<button type="button" class="underline underline-offset-4" (click)="countries.reload()" i18n="@@catalog.failed.retry">Try again</button></p>
               }
             </div>
           </div>

@@ -535,7 +535,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">62,67</context>
+          <context context-type="linenumber">61,63</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
@@ -987,7 +987,7 @@
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">89,91</context>
+          <context context-type="linenumber">90,92</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
@@ -1491,7 +1491,7 @@
         <target>No se cargaron los países.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">62</context>
+          <context context-type="linenumber">61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.yourOrder" datatype="html">
@@ -1499,7 +1499,7 @@
         <target>Tu pedido</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">72,74</context>
+          <context context-type="linenumber">73,75</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.edit" datatype="html">
@@ -1507,7 +1507,7 @@
         <target>Cambiar</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">73,75</context>
+          <context context-type="linenumber">74,76</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.qty" datatype="html">
@@ -1515,7 +1515,7 @@
         <target>Cantidad: <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">82,83</context>
+          <context context-type="linenumber">83,84</context>
         </context-group>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
@@ -1527,7 +1527,7 @@
         <target>Haciendo tu pedido</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">98,100</context>
+          <context context-type="linenumber">99,101</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.confirm" datatype="html">
@@ -1535,7 +1535,7 @@
         <target>Confirmar pedido</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">100,103</context>
+          <context context-type="linenumber">101,104</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.noCharge" datatype="html">
@@ -1543,7 +1543,7 @@
         <target>No se te cobrará, y no se enviará nada.</target>
         <context-group purpose="location">
           <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
-          <context context-type="linenumber">103,109</context>
+          <context context-type="linenumber">104,110</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.title" datatype="html">

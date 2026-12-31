@@ -32,6 +32,8 @@ export class CheckoutPageComponent {
   protected readonly bagLabel = $localize`:@@nav.bag:Shopping bag`;
 
   protected readonly countries = this.orders.countries();
+  // value() throws while the request is in error, and would take the page with it.
+  protected readonly countryList = computed(() => (this.countries.hasValue() ? this.countries.value() : []));
   protected readonly summary = computed(() => summarizeBag(this.bag.lines(), (id) => this.catalog.find(id)));
 
   private readonly buyer = signal<BuyerForm>(EMPTY_BUYER);
@@ -61,7 +63,7 @@ export class CheckoutPageComponent {
 
   // Nobody has to give real data to try the store.
   protected fillExample(): void {
-    const mexico = this.countries.value()?.find((country) => country.name === 'México') ?? this.countries.value()?.[0];
+    const mexico = this.countryList().find((country) => country.name === 'México') ?? this.countryList().at(0);
     this.buyer.set({
       firstName: 'Andrea',
       lastName: 'Ejemplo',
