@@ -28,17 +28,17 @@
         <fieldset class="mt-10">
           <legend class="label-caps" i18n="@@checkout.who">Who is it for?</legend>
           <div class="mt-4 grid gap-x-8 gap-y-6 sm:grid-cols-2">
-            <app-text-field label="First name" i18n-label="@@checkout.firstName" autocomplete="given-name" [value]="buyer().firstName" (valueChange)="set('firstName', $event)" [error]="errors().firstName ?? ''" />
-            <app-text-field label="Last name" i18n-label="@@checkout.lastName" autocomplete="family-name" [value]="buyer().lastName" (valueChange)="set('lastName', $event)" [error]="errors().lastName ?? ''" />
-            <app-text-field class="sm:col-span-2" label="Email" i18n-label="@@checkout.email" type="email" autocomplete="email" [value]="buyer().email" (valueChange)="set('email', $event)" [error]="errors().email ?? ''" />
+            <app-text-field label="First name" i18n-label="@@checkout.firstName" autocomplete="given-name" [formField]="form.firstName" [error]="errors().firstName ?? ''" />
+            <app-text-field label="Last name" i18n-label="@@checkout.lastName" autocomplete="family-name" [formField]="form.lastName" [error]="errors().lastName ?? ''" />
+            <app-text-field class="sm:col-span-2" label="Email" i18n-label="@@checkout.email" type="email" autocomplete="email" [formField]="form.email" [error]="errors().email ?? ''" />
           </div>
         </fieldset>
 
         <fieldset class="mt-12">
           <legend class="label-caps" i18n="@@checkout.where">Where does it go?</legend>
           <div class="mt-4 grid gap-x-8 gap-y-6 sm:grid-cols-2">
-            <app-text-field class="sm:col-span-2" label="Street and number" i18n-label="@@checkout.street" autocomplete="street-address" [value]="buyer().street" (valueChange)="set('street', $event)" [error]="errors().street ?? ''" />
-            <app-text-field label="City" i18n-label="@@checkout.city" autocomplete="address-level2" [value]="buyer().city" (valueChange)="set('city', $event)" [error]="errors().city ?? ''" />
+            <app-text-field class="sm:col-span-2" label="Street and number" i18n-label="@@checkout.street" autocomplete="street-address" [formField]="form.street" [error]="errors().street ?? ''" />
+            <app-text-field label="City" i18n-label="@@checkout.city" autocomplete="address-level2" [formField]="form.city" [error]="errors().city ?? ''" />
             <div>
               <label for="country" class="label-caps block pt-1 text-muted" i18n="@@checkout.country">Country</label>
               <select
@@ -49,11 +49,11 @@
                 [class.border-error]="errors().countryId"
                 [attr.aria-invalid]="errors().countryId ? true : null"
                 [attr.aria-describedby]="errors().countryId ? 'country-error' : null"
-                (change)="set('countryId', +$any($event.target).value)"
+                [formField]="form.countryId"
               >
-                <option value="0" [selected]="!buyer().countryId" i18n="@@checkout.choose">Choose</option>
+                <option value="" i18n="@@checkout.choose">Choose</option>
                 @for (country of countries.value(); track country.id) {
-                  <option [value]="country.id" [selected]="buyer().countryId === country.id">{{ country.name }}</option>
+                  <option [value]="country.id">{{ country.name }}</option>
                 }
               </select>
               @if (errors().countryId) {

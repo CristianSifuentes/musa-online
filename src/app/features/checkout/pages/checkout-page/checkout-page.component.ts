@@ -1,4 +1,5 @@
 import { afterNextRender, ChangeDetectionStrategy, Component, computed, ElementRef, inject, Injector, signal } from '@angular/core';
+import { form, FormField, submit } from '@angular/forms/signals';
 import { Router, RouterLink } from '@angular/router';
 import { summarizeBag } from '../../../../core/models/bag.model';
 import { BagService } from '../../../../core/services/bag.service';
@@ -6,14 +7,15 @@ import { CatalogStore } from '../../../../core/services/catalog.store';
 import { BreadcrumbComponent } from '../../../../shared/components/breadcrumb/breadcrumb.component';
 import { TextFieldComponent } from '../../../../shared/components/text-field/text-field.component';
 import { PricePipe } from '../../../../shared/pipes/price.pipe';
-import { Buyer, BuyerField, EMPTY_BUYER, Problem, purchaseOf, validateBuyer } from '../../models/purchase.model';
+import { buyerRules } from '../../models/buyer-rules';
+import { BuyerField, BuyerForm, buyerOf, EMPTY_BUYER, Problem, purchaseOf } from '../../models/purchase.model';
 import { OrdersService } from '../../services/orders.service';
 
 // Buying as a guest, on one page: who and where on the left, what and how
 // much on the right. Nothing the buyer writes is kept in the browser.
 @Component({
   selector: 'app-checkout-page',
-  imports: [RouterLink, BreadcrumbComponent, TextFieldComponent, PricePipe],
+  imports: [FormField, RouterLink, BreadcrumbComponent, TextFieldComponent, PricePipe],
   templateUrl: './checkout-page.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush
 })
@@ -32,28 +34,30 @@ export class CheckoutPageComponent {
   protected readonly countries = this.orders.countries();
   protected readonly summary = computed(() => summarizeBag(this.bag.lines(), (id) => this.catalog.find(id)));
 
-  protected readonly buyer = signal<Buyer>(EMPTY_BUYER);
-  protected readonly placing = signal(false);
+  private readonly buyer = signal<BuyerForm>(EMPTY_BUYER);
+  protected readonly form = form(this.buyer, buyerRules);
+  protected readonly placing = computed(() => this.form().submitting());
   private readonly tried = signal(false);
   private readonly problem = signal<Problem | null>(null);
+  // What the buyer had written when Musa refused it.
+  private readonly refused = signal<BuyerForm>(EMPTY_BUYER);
 
   // After the first try, what is still wrong; and what Musa refused, until
-  // that field changes.
+  // that field changes. The refusal isn't given to Angular: it would keep the
+  // form from being sent again until something is edited (angular#67882).
   protected readonly errors = computed<Partial<Record<BuyerField, string>>>(() => {
     const problem = this.problem();
-    return { ...(problem?.kind === 'fields' ? problem.fields : {}), ...(this.tried() ? validateBuyer(this.buyer()) : {}) };
+    const errors: Partial<Record<BuyerField, string>> = {};
+    for (const field of Object.keys(EMPTY_BUYER) as BuyerField[]) {
+      const refusal = problem?.kind === 'fields' && this.refused()[field] === this.buyer()[field] ? problem.fields[field] : undefined;
+      errors[field] = (this.tried() ? this.form[field]().errors()[0]?.message : undefined) ?? refusal;
+    }
+    return errors;
   });
   protected readonly message = computed(() => {
     const problem = this.problem();
     return problem && problem.kind !== 'fields' ? problem.message : '';
   });
-
-  protected set<F extends BuyerField>(field: F, value: Buyer[F]): void {
-    this.buyer.update((buyer) => ({ ...buyer, [field]: value }));
-    this.problem.update((problem) =>
-      problem?.kind === 'fields' ? { kind: 'fields', fields: { ...problem.fields, [field]: undefined } } : problem
-    );
-  }
 
   // Nobody has to give real data to try the store.
   protected fillExample(): void {
@@ -64,7 +68,7 @@ export class CheckoutPageComponent {
       email: `andrea-${crypto.randomUUID().slice(0, 8)}@ejemplo.com`,
       street: 'Calle Inventada 123',
       city: 'Puebla',
-      countryId: mexico?.id ?? 0
+      countryId: String(mexico?.id ?? '')
     });
     this.problem.set(null);
   }
@@ -76,23 +80,26 @@ export class CheckoutPageComponent {
     }
     this.tried.set(true);
     this.problem.set(null);
-    if (Object.keys(validateBuyer(this.buyer())).length) {
+    if (this.form().invalid()) {
       this.focusFirstError();
       return;
     }
+    // The bag may change while Musa answers: this is what was confirmed.
     const { available, total } = this.summary();
-    this.placing.set(true);
-    const result = await this.orders.buy(purchaseOf(this.buyer(), available, total));
-    this.placing.set(false);
-    if (result.ok) {
-      this.bag.removeAll(available.map((entry) => entry.item.id));
-      void this.router.navigate(['/orders', result.order.orderId, result.order.signature], { replaceUrl: true, state: { justPlaced: true } });
-      return;
-    }
-    this.problem.set(result.problem);
-    if (result.problem.kind === 'fields') {
-      this.focusFirstError();
-    }
+    const buyer = this.buyer();
+    await submit(this.form, async () => {
+      const result = await this.orders.buy(purchaseOf(buyerOf(buyer), available, total));
+      if (result.ok) {
+        this.bag.removeAll(available.map((entry) => entry.item.id));
+        void this.router.navigate(['/orders', result.order.orderId, result.order.signature], { replaceUrl: true, state: { justPlaced: true } });
+        return;
+      }
+      this.refused.set(buyer);
+      this.problem.set(result.problem);
+      if (result.problem.kind === 'fields') {
+        this.focusFirstError();
+      }
+    });
   }
 
   private focusFirstError(): void {

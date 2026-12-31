@@ -17,7 +17,12 @@ export interface Buyer {
 
 export type BuyerField = keyof Buyer;
 
-export const EMPTY_BUYER: Buyer = { firstName: '', lastName: '', email: '', street: '', city: '', countryId: 0 };
+// The buyer as the form has it: a native select only gives text.
+export type BuyerForm = Omit<Buyer, 'countryId'> & { readonly countryId: string };
+
+export const EMPTY_BUYER: BuyerForm = { firstName: '', lastName: '', email: '', street: '', city: '', countryId: '' };
+
+export const buyerOf = (form: BuyerForm): Buyer => ({ ...form, countryId: Number(form.countryId) });
 
 // What POST /api/shop/orders takes. expectedTotal is what the buyer saw: if
 // Musa's total is another one, there is no order.
