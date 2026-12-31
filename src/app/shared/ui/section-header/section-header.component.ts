@@ -6,22 +6,7 @@ import { Params, RouterLink } from '@angular/router';
 @Component({
   selector: 'app-section-header',
   imports: [RouterLink],
-  template: `
-    <div class="mb-10 flex items-end justify-between gap-6 border-b border-line pb-5" [class.flex-col]="align() === 'center'" [class.items-center]="align() === 'center'" [class.text-center]="align() === 'center'">
-      <div>
-        @if (eyebrow()) {
-          <p class="label-caps mb-2 text-muted">{{ eyebrow() }}</p>
-        }
-        <h2 class="text-headline">{{ title() }}</h2>
-        @if (description()) {
-          <p class="mt-2 max-w-xl text-sm text-muted">{{ description() }}</p>
-        }
-      </div>
-      @if (actionLabel() && actionLink()) {
-        <a class="link-cta shrink-0" [routerLink]="actionLink()" [queryParams]="actionQuery()">{{ actionLabel() }}</a>
-      }
-    </div>
-  `,
+  templateUrl: './section-header.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class SectionHeaderComponent {

@@ -26,6 +26,8 @@ Las decisiones D36 a D40 y la spec están en Musa: `docs/musa-v2/04-decisiones.m
 
 Las de Vestra: `core` (datos y estado), `shared` (componentes), `layouts` (cabecera y pie) y `features` (una por página). Los componentes conservan su nombre de Vestra, también `designer-card` y `brand-tiles`, que aquí enseñan artistas: así se pueden comparar.
 
+Cada componente tiene su HTML en un `.html` junto a su `.ts` (D46 de Musa); `npm run templates` falla si alguno lo lleva dentro. En esto se separa de Vestra, que lo escribe dentro del `.ts`: para traer un componente de allí hay que sacar su HTML.
+
 ## Lo que cambia frente a Vestra, y por qué
 
 | Cambio | Por qué |

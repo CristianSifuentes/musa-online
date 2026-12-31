@@ -1,0 +1,5 @@
+@if (item().soldOut) {
+  <p class="text-muted" [class.text-sm]="size() === 'sm'" [class.text-xl]="size() === 'lg'" i18n="@@product.soldOut">Sold out</p>
+} @else {
+  <p [class.text-sm]="size() === 'sm'" [class.text-xl]="size() === 'lg'">{{ item().price | price }}</p>
+}

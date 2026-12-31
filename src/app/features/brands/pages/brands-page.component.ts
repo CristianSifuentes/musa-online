@@ -17,52 +17,7 @@ interface BrandEntry {
 @Component({
   selector: 'app-brands-page',
   imports: [RouterLink, BreadcrumbComponent, BrandTilesComponent],
-  template: `
-    <div class="page-container">
-      <app-breadcrumb [items]="[{ label: homeLabel, link: '/' }, { label: info().label, link: info().path }, { label: brandsLabel }]" />
-
-      <header class="max-w-2xl pb-12">
-        <h1 class="text-headline">{{ title() }}</h1>
-        <p class="mt-4 text-sm leading-relaxed text-muted" i18n="@@artists.intro">Everyone with a piece in {{ info().label }}. The artists are invented, like their work.</p>
-      </header>
-
-      @if (trending().length) {
-        <app-brand-tiles [brands]="trending()" />
-      }
-
-      <nav class="sticky top-[7.5rem] z-10 -mx-5 mt-16 border-y border-line bg-canvas px-5 lg:top-[9.25rem] lg:mx-0 lg:px-0" aria-label="Artists A to Z" i18n-aria-label="@@artists.az">
-        <ul class="no-scrollbar flex gap-1 overflow-x-auto py-3 lg:justify-between">
-          @for (letter of letters; track letter) {
-            <li>
-              @if (groups().has(letter)) {
-                <a [routerLink]="[]" [fragment]="'brands-' + letter" class="label-caps flex h-8 w-8 items-center justify-center transition-colors hover:bg-ink hover:text-canvas">{{ letter }}</a>
-              } @else {
-                <span class="label-caps flex h-8 w-8 items-center justify-center text-line" aria-hidden="true">{{ letter }}</span>
-              }
-            </li>
-          }
-        </ul>
-      </nav>
-
-      <div class="divide-y divide-line">
-        @for (group of groupList(); track group.letter) {
-          <section [id]="'brands-' + group.letter" class="grid scroll-mt-56 gap-6 py-10 md:grid-cols-[6rem_1fr]" [attr.aria-label]="group.letter">
-            <h2 class="text-headline">{{ group.letter }}</h2>
-            <ul class="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
-              @for (brand of group.brands; track brand.name) {
-                <li>
-                  <a class="group flex items-baseline justify-between gap-4 text-sm" [routerLink]="info().path + '/items'" [queryParams]="{ artist: brand.name }">
-                    <span class="border-b border-transparent transition-colors group-hover:border-ink">{{ brand.name }}</span>
-                    <span class="text-xs text-muted">{{ brand.count }}</span>
-                  </a>
-                </li>
-              }
-            </ul>
-          </section>
-        }
-      </div>
-    </div>
-  `,
+  templateUrl: './brands-page.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class BrandsPageComponent {

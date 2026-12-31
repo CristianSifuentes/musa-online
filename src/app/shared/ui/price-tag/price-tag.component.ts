@@ -6,13 +6,7 @@ import { PricePipe } from '../../pipes/price.pipe';
 @Component({
   selector: 'app-price-tag',
   imports: [PricePipe],
-  template: `
-    @if (item().soldOut) {
-      <p class="text-muted" [class.text-sm]="size() === 'sm'" [class.text-xl]="size() === 'lg'" i18n="@@product.soldOut">Sold out</p>
-    } @else {
-      <p [class.text-sm]="size() === 'sm'" [class.text-xl]="size() === 'lg'">{{ item().price | price }}</p>
-    }
-  `,
+  templateUrl: './price-tag.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class PriceTagComponent {
