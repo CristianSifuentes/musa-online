@@ -418,7 +418,7 @@
           <context context-type="linenumber">87</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">25,28</context>
         </context-group>
       </trans-unit>
@@ -432,345 +432,345 @@
       <trans-unit id="locale.language" datatype="html">
         <source>Language</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">10,11</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.close" datatype="html">
         <source>Close</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="locale.languageIntro" datatype="html">
         <source>Choose the language you want to browse the site in.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">15,17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="locale.languageNote" datatype="html">
         <source> The page reloads in the language you choose. Your bag and wishlist stay as they are. Prices are always in US dollars. </source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">34,38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="catalog.failed.title" datatype="html">
         <source>We can&apos;t show the pieces right now</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/public-layout/public-layout.component.html</context>
           <context context-type="linenumber">5,6</context>
         </context-group>
       </trans-unit>
       <trans-unit id="catalog.failed.text" datatype="html">
         <source>Musa isn&apos;t answering. Your bag and wishlist are safe.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/public-layout/public-layout.component.html</context>
           <context context-type="linenumber">6,7</context>
         </context-group>
       </trans-unit>
       <trans-unit id="catalog.failed.retry" datatype="html">
         <source>Try again</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/public-layout/public-layout.component.html</context>
           <context context-type="linenumber">7,14</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">62,67</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">73,76</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.label" datatype="html">
         <source>About this store</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.html</context>
           <context context-type="linenumber">1,2</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.guest" datatype="html">
         <source>Buy as a guest</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.guestText" datatype="html">
         <source>No account and no password</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.demo" datatype="html">
         <source>This is a demonstration</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.demoText" datatype="html">
         <source>Pieces, artists and photos are invented. Nothing is charged or shipped</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.track" datatype="html">
         <source>Follow your order</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="service.trackText" datatype="html">
         <source>You get a private link when you buy</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="footer.demo" datatype="html">
         <source> Demonstration store. The pieces, the artists and the photos are invented; the photos were made with artificial intelligence. Nothing is charged or shipped. </source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">21,23</context>
         </context-group>
       </trans-unit>
       <trans-unit id="footer.data" datatype="html">
         <source>Please don&apos;t enter real personal data.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">23,27</context>
         </context-group>
       </trans-unit>
       <trans-unit id="footer.currency" datatype="html">
         <source>Prices in USD</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">35,40</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.dark" datatype="html">
         <source>Dark theme</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">41,43</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">36,39</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">117,118</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.title" datatype="html">
         <source>Theme</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">49,50</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.darkShort" datatype="html">
         <source>Dark</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">50,51</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.light" datatype="html">
         <source>Light</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">50,53</context>
         </context-group>
       </trans-unit>
       <trans-unit id="footer.localeButton" datatype="html">
         <source>Change language. Now: <x id="language" equiv-text="this.locale.language.name"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.all" datatype="html">
         <source>All pieces</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">35</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">80</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">59</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.artists" datatype="html">
         <source>Artists</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">41</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">86</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.ts</context>
           <context context-type="linenumber">35</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">70</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">117</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/components/brand-strip.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/components/brand-strip/brand-strip.component.html</context>
           <context context-type="linenumber">1,2</context>
         </context-group>
       </trans-unit>
       <trans-unit id="footer.yours" datatype="html">
         <source>Yours</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.bag" datatype="html">
         <source>Shopping bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">47</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">4,5</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.ts</context>
           <context context-type="linenumber">30</context>
         </context-group>
       </trans-unit>
       <trans-unit id="nav.wishlist" datatype="html">
         <source>Wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">48</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">6,7</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">37</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.promo" datatype="html">
         <source>Demonstration store · Nothing is charged or shipped</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">1,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.menu" datatype="html">
         <source>Menu</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">6</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">98,99</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.departments" datatype="html">
         <source>Departments</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">15,16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.home" datatype="html">
         <source>Musa home</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">28,30</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.search" datatype="html">
         <source>Search</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">57</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">59,60</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.searchProducts" datatype="html">
         <source>Search products</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">57,59</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.on" datatype="html">
         <source>On</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">118,119</context>
         </context-group>
       </trans-unit>
       <trans-unit id="theme.off" datatype="html">
         <source>Off</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">118,124</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.localeButton" datatype="html">
         <source>Language: <x id="language" equiv-text="this.locale.language.name"/>. Prices in US dollars</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">40</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.wishlistLink" datatype="html">
         <source>Wishlist, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">41</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.bagLink" datatype="html">
         <source>Shopping bag, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">42</context>
         </context-group>
       </trans-unit>
       <trans-unit id="header.categories" datatype="html">
         <source><x id="INTERPOLATION" equiv-text="this.activeInfo().label"/> categories</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">43</context>
         </context-group>
       </trans-unit>
@@ -830,7 +830,7 @@
           <context context-type="linenumber">8</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">128</context>
         </context-group>
       </trans-unit>
@@ -844,289 +844,289 @@
       <trans-unit id="bag.soldOutAfter" datatype="html">
         <source>This piece sold out after you added it. It won&apos;t be part of the order.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.html</context>
           <context context-type="linenumber">29,33</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.quantity" datatype="html">
         <source>Quantity</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.html</context>
           <context context-type="linenumber">33,34</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.moveToWishlist" datatype="html">
         <source>Move to wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.html</context>
           <context context-type="linenumber">44,46</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.removeNamed" datatype="html">
         <source>Remove <x id="title" equiv-text="this.entry().item.title"/> from bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.ts</context>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
       <trans-unit id="summary.title" datatype="html">
         <source>Summary</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">2,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="summary.total" datatype="html">
         <source>Total</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">5,8</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">89,91</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">59,60</context>
         </context-group>
       </trans-unit>
       <trans-unit id="summary.demo" datatype="html">
         <source>Demonstration: it won&apos;t be charged</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">8,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="summary.continue" datatype="html">
         <source>Continue</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">10,13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.count" datatype="html">
         <source>{VAR_PLURAL, plural, one {<x id="INTERPOLATION"/> item} few {<x id="INTERPOLATION"/> items} many {<x id="INTERPOLATION"/> items} other {<x id="INTERPOLATION"/> items}}</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">5,7</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.continueShopping" datatype="html">
         <source>Continue shopping</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">7,11</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">61,65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.undo" datatype="html">
         <source>Undo</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">13,18</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">32,37</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.unavailable" datatype="html">
         <source>Unavailable items (<x id="INTERPOLATION" equiv-text="{{ summary().unavailable.length }}"/>)</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">38,39</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.empty.title" datatype="html">
         <source>Your shopping bag is empty</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">64,65</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.empty.text" datatype="html">
         <source>The pieces you add will appear here.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">65,67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.how" datatype="html">
         <source>How it works</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">76,77</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.how.title" datatype="html">
         <source>What you confirm is yours</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">77,78</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.how.text" datatype="html">
         <source> Pieces are not set aside while they are in the bag. When you confirm, Musa checks that they are still there and reserves them all, or none. </source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">79,82</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.fromWishlist" datatype="html">
         <source>From your wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">105,106</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.moreWaiting" datatype="html">
         <source>There&apos;s more waiting for you</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">106,108</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.goToWishlist" datatype="html">
         <source>Go to wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">108,110</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.recommendations" datatype="html">
         <source>Recommendations</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">120</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.mayAlsoLike" datatype="html">
         <source>You may also like</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">120</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">70,73</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">69,72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.recentlyViewed" datatype="html">
         <source>Recently viewed</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.pickUp" datatype="html">
         <source>Pick up where you left off</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.demo" datatype="html">
         <source>Nothing is charged</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.demoText" datatype="html">
         <source>This is a demonstration: you can go all the way to the end.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.price" datatype="html">
         <source>The price you see</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">43</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.priceText" datatype="html">
         <source>If it changes while you buy, you are told before anything is ordered.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.track" datatype="html">
         <source>Follow it to the door</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.benefit.trackText" datatype="html">
         <source>A private link shows how your order is going.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.removed" datatype="html">
         <source>Removed <x id="title" equiv-text="entry.item.title"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">90</context>
         </context-group>
       </trans-unit>
       <trans-unit id="bag.moved" datatype="html">
         <source>Moved <x id="title" equiv-text="entry.item.title"/> to your wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">99</context>
         </context-group>
       </trans-unit>
       <trans-unit id="artists.intro" datatype="html">
         <source>Everyone with a piece in <x id="INTERPOLATION" equiv-text="{{ info().label }}"/>. The artists are invented, like their work.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.html</context>
           <context context-type="linenumber">6,8</context>
         </context-group>
       </trans-unit>
       <trans-unit id="artists.az" datatype="html">
         <source>Artists A to Z</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.html</context>
           <context context-type="linenumber">13,14</context>
         </context-group>
       </trans-unit>
       <trans-unit id="breadcrumb.home" datatype="html">
         <source>Home</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.ts</context>
           <context context-type="linenumber">34</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">57</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">15</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">65</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
@@ -1224,195 +1224,195 @@
       <trans-unit id="checkout.nothing" datatype="html">
         <source>There is nothing to buy in your bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">13,16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.shopAll" datatype="html">
         <source>See all pieces</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">16,17</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">7,10</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">93,97</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.toBag" datatype="html">
         <source>Back to the bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">17,21</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.demo" datatype="html">
         <source>This is a demonstration: please use invented data.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.example" datatype="html">
         <source>Fill in an example</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">25,29</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.who" datatype="html">
         <source>Who is it for?</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">29,31</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.firstName" datatype="html">
         <source>First name</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">31</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.lastName" datatype="html">
         <source>Last name</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.email" datatype="html">
         <source>Email</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">33</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.where" datatype="html">
         <source>Where does it go?</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">38,40</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.street" datatype="html">
         <source>Street and number</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">40</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.city" datatype="html">
         <source>City</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">41</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.country" datatype="html">
         <source>Country</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">43,46</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.choose" datatype="html">
         <source>Choose</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">54,56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.countries.failed" datatype="html">
         <source>The countries didn&apos;t load.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">62</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.yourOrder" datatype="html">
         <source>Your order</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">72,74</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.edit" datatype="html">
         <source>Change</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">73,75</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.qty" datatype="html">
         <source>Qty <x id="INTERPOLATION" equiv-text="{{ entry.line.quantity }}"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">82,83</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">53,54</context>
         </context-group>
       </trans-unit>
       <trans-unit id="summary.placing" datatype="html">
         <source>Placing your order</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">98,100</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.confirm" datatype="html">
         <source>Confirm order</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">100,103</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.noCharge" datatype="html">
         <source>You won&apos;t be charged, and nothing will be shipped.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">103,109</context>
         </context-group>
       </trans-unit>
       <trans-unit id="checkout.title" datatype="html">
         <source>Your details</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.ts</context>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.waysIn" datatype="html">
         <source>Ways in</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/components/edit-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/components/edit-tiles/edit-tiles.component.ts</context>
           <context context-type="linenumber">20</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.exploreMore" datatype="html">
         <source>Explore more</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/components/editorial-story.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/components/editorial-story/editorial-story.component.ts</context>
           <context context-type="linenumber">20</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">58</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel/product-carousel.component.ts</context>
           <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.moreToExplore" datatype="html">
         <source>More to explore</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/components/link-directory.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/components/link-directory/link-directory.component.ts</context>
           <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
@@ -1503,848 +1503,848 @@
       <trans-unit id="section.collection" datatype="html">
         <source>The collection</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.html</context>
           <context context-type="linenumber">17,20</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">53,56</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.onebyone" datatype="html">
         <source>All the pieces, one by one</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.html</context>
           <context context-type="linenumber">19,22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.shopByCategory" datatype="html">
         <source>Browse by category</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.html</context>
           <context context-type="linenumber">52,54</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.moreToExploreIn" datatype="html">
         <source>More to explore in <x id="department" equiv-text="this.info().label"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">54</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.stat.pricesFrom" datatype="html">
         <source>Prices from</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">71</context>
         </context-group>
       </trans-unit>
       <trans-unit id="dept.stat.pieces" datatype="html">
         <source>Pieces</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="directory.categories" datatype="html">
         <source>Categories</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">113</context>
         </context-group>
       </trans-unit>
       <trans-unit id="directory.ideas" datatype="html">
         <source>Ideas</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">121</context>
         </context-group>
       </trans-unit>
       <trans-unit id="designer.from" datatype="html">
         <source>From <x id="INTERPOLATION" equiv-text="{{ from() | price }}"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/components/designer-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/components/designer-card/designer-card.component.html</context>
           <context context-type="linenumber">8,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.chooseWorld" datatype="html">
         <source>Choose your world</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">4,6</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.muse" datatype="html">
         <source>Musa</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.editorial.title" datatype="html">
         <source>Art to live with</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">19,21</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.editorial.text" datatype="html">
         <source> Originals, numbered editions and pieces made by hand. Every page tells you what you are looking at: who made it, how, and how many there are. </source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">21,24</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.shopUnique" datatype="html">
         <source>See the originals</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.curatedForYou" datatype="html">
         <source>Curated for you</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.artists" datatype="html">
         <source>The artists</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
       <trans-unit id="common.viewAll" datatype="html">
         <source>View all</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">36,37</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">59,63</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.selection" datatype="html">
         <source>A place to start</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">55,57</context>
         </context-group>
       </trans-unit>
       <trans-unit id="home.selectionText" datatype="html">
         <source>One piece from each corner of the collection.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">57,60</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.filters" datatype="html">
         <source>Filters</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">9,10</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.category" datatype="html">
         <source>Category</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">12,13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.all" datatype="html">
         <source>All</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">14,16</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">23,25</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">15</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.artist" datatype="html">
         <source>Artist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.clearAll" datatype="html">
         <source>Clear all</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">30,34</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.sortBy" datatype="html">
         <source>Sort by</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">34,35</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.count" datatype="html">
         <source>{VAR_PLURAL, plural, one {<x id="INTERPOLATION"/> item} few {<x id="INTERPOLATION"/> items} many {<x id="INTERPOLATION"/> items} other {<x id="INTERPOLATION"/> items}}</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">43,46</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.viewing" datatype="html">
         <source>Viewing <x id="INTERPOLATION" equiv-text="{{ visible().length }}"/> of <x id="INTERPOLATION_1" equiv-text="{{ results().length }}"/> items</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">60,61</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.loadMore" datatype="html">
         <source>Load more</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">65,71</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.empty.title" datatype="html">
         <source>No pieces match your selection</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">71,72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.empty.text" datatype="html">
         <source>Try another category or artist, or clear your filters.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">72,73</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.empty.clear" datatype="html">
         <source>Clear all filters</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">73,77</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.title.results" datatype="html">
         <source>Results for “<x id="query" equiv-text="this.search()"/>”</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">88</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.all" datatype="html">
         <source>The whole collection: art, numbered editions and pieces for the home.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">104</context>
         </context-group>
       </trans-unit>
       <trans-unit id="breadcrumb.search" datatype="html">
         <source>Search</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">111</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.art" datatype="html">
         <source>Paintings, sculptures and photographs. Some exist only once; others, in very short editions.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">142</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.editions" datatype="html">
         <source>Prints and illustration in numbered runs: original graphic work, within reach.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">143</context>
         </context-group>
       </trans-unit>
       <trans-unit id="listing.description.home" datatype="html">
         <source>Ceramics, textiles and mirrors made by hand, to use and to look at.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">144</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.eyebrow" datatype="html">
         <source>Error 404</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">2,3</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">90,91</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.title" datatype="html">
         <source>We couldn’t find this page</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.text" datatype="html">
         <source>The link may be broken, or the page may have moved.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">4,6</context>
         </context-group>
       </trans-unit>
       <trans-unit id="notFound.home" datatype="html">
         <source>Back to home</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">6,7</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">67,70</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.number" datatype="html">
         <source>Order <x id="INTERPOLATION" equiv-text="{{ order.orderId }}"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.to" datatype="html">
         <source>To <x id="INTERPOLATION" equiv-text="{{ order.city }}"/>, <x id="INTERPOLATION_1" equiv-text="{{ order.country }}"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.keepLink" datatype="html">
         <source>Keep this link: it is the only way back to your order. No email is sent.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">17,18</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.copied" datatype="html">
         <source>Link copied</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">19</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">21,25</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.copy" datatype="html">
         <source>Copy the link</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">19,21</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.stoppedText" datatype="html">
         <source>This order won&apos;t go ahead, and nothing was charged. Its pieces are back in the store.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">25,27</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.progress" datatype="html">
         <source>Progress</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">27,28</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.tracking" datatype="html">
         <source>Tracking number: <x id="INTERPOLATION" equiv-text="{{ order.trackingNumber }}"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">36,37</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.pending" datatype="html">
         <source>Pending</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">39,44</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.demo" datatype="html">
         <source>Demonstration store: nothing is charged or shipped</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">60,61</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">44,48</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.missing.title" datatype="html">
         <source>We can&apos;t find that order</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">65,66</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.missing.text" datatype="html">
         <source>Check that the link is complete.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">66,67</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.failed.title" datatype="html">
         <source>We can&apos;t show your order right now</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">71,72</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.failed.text" datatype="html">
         <source>Your order is safe. Try again in a moment.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">72,73</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.created" datatype="html">
         <source>Confirmed</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">11</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.createdText" datatype="html">
         <source>Your pieces are set aside.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">11</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.paid" datatype="html">
         <source>Paid</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.paidText" datatype="html">
         <source>The payment is simulated: the store marks it.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.dispatched" datatype="html">
         <source>On its way</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.dispatchedText" datatype="html">
         <source>The order left with its tracking number.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.completed" datatype="html">
         <source>Delivered</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.step.completedText" datatype="html">
         <source>That&apos;s all. Thank you.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.stopped" datatype="html">
         <source>Order cancelled</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">53</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.thanks" datatype="html">
         <source>Thank you, your order is placed</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="order.yours" datatype="html">
         <source>How your order is going</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.technique" datatype="html">
         <source>Technique</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.size" datatype="html">
         <source>Size</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">22,23</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.availability" datatype="html">
         <source>Availability</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">23,27</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.soldOut" datatype="html">
         <source>Sold out</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">28,29</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.html</context>
           <context context-type="linenumber">15,19</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/price-tag.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/price-tag/price-tag.component.html</context>
           <context context-type="linenumber">2,4</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.soldOutText" datatype="html">
         <source>This piece is sold out. Save it to your wishlist to keep it close.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">29,31</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.added" datatype="html">
         <source>Added to bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">32</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.html</context>
           <context context-type="linenumber">38,40</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.addToBag" datatype="html">
         <source>Add to bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">32,35</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.html</context>
           <context context-type="linenumber">40,46</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-card.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card/product-card.component.html</context>
           <context context-type="linenumber">32,35</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.viewBag" datatype="html">
         <source>View bag (<x id="INTERPOLATION" equiv-text="{{ bagCount() }}"/>)</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">35,36</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.saved" datatype="html">
         <source>Saved to wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">42</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.addToWishlist" datatype="html">
         <source>Add to wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">42,44</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.goesWith" datatype="html">
         <source>Goes well with</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">68,71</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.gone.title" datatype="html">
         <source>This piece is not in the store</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">91,92</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.gone.text" datatype="html">
         <source>It may have been withdrawn, or the link is not right.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">92,93</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.moreBy" datatype="html">
         <source>More by <x id="artist" equiv-text="this.product()?.artist ?? &apos;&apos;"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.available" datatype="html">
         <source><x id="pieces" equiv-text="pieceCount(item.stock)"/> available</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.whatYouGet" datatype="html">
         <source>What you get</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">93</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.itemId" datatype="html">
         <source>Reference: <x id="id" equiv-text="item.id"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">93</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.about" datatype="html">
         <source>About this piece</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">95</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.about.invented" datatype="html">
         <source>The piece and its artist are invented for this demonstration, and the photo was made with artificial intelligence.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">97</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.howToBuy" datatype="html">
         <source>How buying works</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">101</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.howToBuy.reserve" datatype="html">
         <source>When you confirm, Musa sets your piece aside before creating the order. If someone else got there first, you are told and nothing is ordered.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">103</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.howToBuy.track" datatype="html">
         <source>You get a private link to follow the order.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">104</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.original" datatype="html">
         <source>The original work. There is only one, and it is this one.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">133</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.edition" datatype="html">
         <source>One piece of a limited edition. No more will be made than the edition says.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.print" datatype="html">
         <source>A print of the illustration. It is not numbered, and more may be made.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">135</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.kind.handmade" datatype="html">
         <source>A piece made by hand. Yours will have small differences from the photo.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">136</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.removeNamed" datatype="html">
         <source>Remove <x id="title" equiv-text="this.item().title"/> from wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.count" datatype="html">
         <source>{VAR_PLURAL, plural, one {<x id="INTERPOLATION"/> item} few {<x id="INTERPOLATION"/> items} many {<x id="INTERPOLATION"/> items} other {<x id="INTERPOLATION"/> items}}</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">7,11</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.show" datatype="html">
         <source>Show</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.removed" datatype="html">
         <source>Removed <x id="INTERPOLATION" equiv-text="{{ last.item.title }}"/></source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">31,32</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.nothing" datatype="html">
         <source>Nothing here right now.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.showAll" datatype="html">
         <source>Show all</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">49,51</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.empty.title" datatype="html">
         <source>Your wishlist is empty</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">55,56</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.empty.text" datatype="html">
         <source>Tap the heart on any piece to save it here, and come back to it whenever you like.</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">56,58</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.filter.available" datatype="html">
         <source>Available</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.basedOn" datatype="html">
         <source>Based on your wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.featuredArtists" datatype="html">
         <source>Featured artists</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/brand-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/brand-tiles/brand-tiles.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
       <trans-unit id="section.allArtists" datatype="html">
         <source>All artists</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/brand-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/brand-tiles/brand-tiles.component.ts</context>
           <context context-type="linenumber">21</context>
         </context-group>
       </trans-unit>
       <trans-unit id="breadcrumb" datatype="html">
         <source>Breadcrumb</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/breadcrumb.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/breadcrumb/breadcrumb.component.html</context>
           <context context-type="linenumber">1,2</context>
         </context-group>
       </trans-unit>
       <trans-unit id="badge.unique" datatype="html">
         <source>One of a kind piece</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-card.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card/product-card.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
       <trans-unit id="product.addNamed" datatype="html">
         <source>Add <x id="INTERPOLATION" equiv-text="this.item().title"/> to bag</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-card.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card/product-card.component.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
       <trans-unit id="carousel.previous" datatype="html">
         <source>Previous products</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel/product-carousel.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
       <trans-unit id="carousel.next" datatype="html">
         <source>Next products</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel/product-carousel.component.html</context>
           <context context-type="linenumber">14,15</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.thisItem" datatype="html">
         <source>this item</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button/wishlist-button.component.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.save" datatype="html">
         <source>Save <x id="item" equiv-text="this.label()"/> to wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button/wishlist-button.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
       <trans-unit id="wishlist.remove" datatype="html">
         <source>Remove <x id="item" equiv-text="this.label()"/> from wishlist</source>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button/wishlist-button.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>

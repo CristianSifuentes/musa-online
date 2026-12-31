@@ -33,6 +33,7 @@ Arquitectura por funcionalidades (D47 a D49 de Musa), la misma de Musa Web.
 | `features/<nombre>` | `pages`, `components`, `services`, `models` y sus rutas | `core`, `shared`. **Nunca otra funcionalidad** |
 
 - **Lo que usa una sola funcionalidad vive en ella**: todo lo de comprar está en `features/checkout`. En cuanto lo necesita otra, sube a `core`.
+- **Cada componente tiene su carpeta**, con su nombre y solo con lo suyo: `.ts`, `.html` y, si tiene, estilos (D50). Servicios, tipos y rutas van sueltos.
 - **Una página se conecta a los servicios; un componente solo recibe y emite.** Quien enseña piezas atiende `(add)` y `(toggleSaved)`; `e2e/pieces.spec.ts` lo prueba desde cada página.
 - `app.routes.ts` tiene una línea por dirección, y cada funcionalidad se carga al entrar en ella. El departamento va después de su listado y sus artistas, porque su dirección es el principio de las otras.
 

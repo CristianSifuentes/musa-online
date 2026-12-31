@@ -16,6 +16,21 @@ const layerOf = (file) => file.split('/')[0];
 const featureOf = (file) => file.split('/')[1];
 
 const problems = [];
+
+// A component's files live together and alone, in a folder with its name (D50). The root component stays in src/app.
+const all = readdirSync(root, { recursive: true, withFileTypes: true })
+  .filter((entry) => entry.isFile())
+  .map((entry) => relative(root, join(entry.parentPath, entry.name)));
+const nameOf = (file) => file.split('/').at(-1).split('.')[0];
+for (const file of all.filter((f) => /\.(html|css)$/.test(f) && f.includes('/'))) {
+  const name = nameOf(file);
+  const parts = dirname(file).split('/');
+  const alone = all.every((other) => dirname(other) !== dirname(file) || nameOf(other) === name);
+  if (parts.at(-1) !== name || !alone) {
+    const folder = (parts.at(-1) === name ? parts.slice(0, -1) : parts).join('/');
+    problems.push(`${file}: goes in ${folder}/${name}/, alone with its own files`);
+  }
+}
 for (const file of files) {
   const code = readFileSync(join(root, file), 'utf8');
   const layer = layerOf(file);

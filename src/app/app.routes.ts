@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
-import { DEPARTMENTS, DepartmentInfo } from './core/data/taxonomy';
-import { PublicLayoutComponent } from './core/layout/public-layout.component';
+import { DepartmentInfo, DEPARTMENTS } from './core/data/taxonomy';
+import { PublicLayoutComponent } from './core/layout/public-layout/public-layout.component';
 
 const listing = () => import('./features/listing/listing.routes').then((m) => m.LISTING_ROUTES);
 

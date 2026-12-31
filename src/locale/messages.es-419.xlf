@@ -466,7 +466,7 @@
           <context context-type="linenumber">87</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">25,28</context>
         </context-group>
       </trans-unit>
@@ -482,7 +482,7 @@
         <source>Language</source>
         <target>Idioma</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">10,11</context>
         </context-group>
       </trans-unit>
@@ -490,7 +490,7 @@
         <source>Close</source>
         <target>Cerrar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
@@ -498,7 +498,7 @@
         <source>Choose the language you want to browse the site in.</source>
         <target>Elige el idioma en el que quieres navegar el sitio.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">15,17</context>
         </context-group>
       </trans-unit>
@@ -506,7 +506,7 @@
         <source> The page reloads in the language you choose. Your bag and wishlist stay as they are. Prices are always in US dollars. </source>
         <target>La página se recarga en el idioma que elijas. Tu bolsa y tus favoritos no cambian. Los precios siempre están en dólares estadounidenses.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/locale-picker.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/locale-picker/locale-picker.component.html</context>
           <context context-type="linenumber">34,38</context>
         </context-group>
       </trans-unit>
@@ -514,7 +514,7 @@
         <source>We can&apos;t show the pieces right now</source>
         <target>Ahora no podemos mostrar las piezas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/public-layout/public-layout.component.html</context>
           <context context-type="linenumber">5,6</context>
         </context-group>
       </trans-unit>
@@ -522,7 +522,7 @@
         <source>Musa isn&apos;t answering. Your bag and wishlist are safe.</source>
         <target>Musa no responde. Tu bolsa y tus favoritos están a salvo.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/public-layout/public-layout.component.html</context>
           <context context-type="linenumber">6,7</context>
         </context-group>
       </trans-unit>
@@ -530,15 +530,15 @@
         <source>Try again</source>
         <target>Intentar de nuevo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/public-layout.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/public-layout/public-layout.component.html</context>
           <context context-type="linenumber">7,14</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">62,67</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">73,76</context>
         </context-group>
       </trans-unit>
@@ -546,7 +546,7 @@
         <source>About this store</source>
         <target>Sobre esta tienda</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.html</context>
           <context context-type="linenumber">1,2</context>
         </context-group>
       </trans-unit>
@@ -554,7 +554,7 @@
         <source>Buy as a guest</source>
         <target>Compra como invitado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
@@ -562,7 +562,7 @@
         <source>No account and no password</source>
         <target>Sin cuenta ni contraseña</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
@@ -570,7 +570,7 @@
         <source>This is a demonstration</source>
         <target>Es una demostración</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
@@ -578,7 +578,7 @@
         <source>Pieces, artists and photos are invented. Nothing is charged or shipped</source>
         <target>Las piezas, los artistas y las fotos son inventados. No se cobra ni se envía nada</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">18</context>
         </context-group>
       </trans-unit>
@@ -586,7 +586,7 @@
         <source>Follow your order</source>
         <target>Sigue tu pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -594,7 +594,7 @@
         <source>You get a private link when you buy</source>
         <target>Al comprar recibes un enlace privado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/service-links.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/service-links/service-links.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -602,7 +602,7 @@
         <source> Demonstration store. The pieces, the artists and the photos are invented; the photos were made with artificial intelligence. Nothing is charged or shipped. </source>
         <target>Tienda de demostración. Las piezas, los artistas y las fotos son inventados; las fotos se hicieron con inteligencia artificial. No se cobra ni se envía nada.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">21,23</context>
         </context-group>
       </trans-unit>
@@ -610,7 +610,7 @@
         <source>Please don&apos;t enter real personal data.</source>
         <target>No escribas datos personales reales.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">23,27</context>
         </context-group>
       </trans-unit>
@@ -618,7 +618,7 @@
         <source>Prices in USD</source>
         <target>Precios en USD</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">35,40</context>
         </context-group>
       </trans-unit>
@@ -626,15 +626,15 @@
         <source>Dark theme</source>
         <target>Tema oscuro</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">41,43</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">36,39</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">117,118</context>
         </context-group>
       </trans-unit>
@@ -642,7 +642,7 @@
         <source>Theme</source>
         <target>Tema</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">49,50</context>
         </context-group>
       </trans-unit>
@@ -650,7 +650,7 @@
         <source>Dark</source>
         <target>Oscuro</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">50,51</context>
         </context-group>
       </trans-unit>
@@ -658,7 +658,7 @@
         <source>Light</source>
         <target>Claro</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.html</context>
           <context context-type="linenumber">50,53</context>
         </context-group>
       </trans-unit>
@@ -666,7 +666,7 @@
         <source>Change language. Now: <x id="language" equiv-text="this.locale.language.name"/></source>
         <target>Cambiar idioma. Ahora: <x id="language"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
@@ -674,19 +674,19 @@
         <source>All pieces</source>
         <target>Todas las piezas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">35</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">80</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">59</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
@@ -694,27 +694,27 @@
         <source>Artists</source>
         <target>Artistas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">41</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">86</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.ts</context>
           <context context-type="linenumber">35</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">70</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">117</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/components/brand-strip.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/components/brand-strip/brand-strip.component.html</context>
           <context context-type="linenumber">1,2</context>
         </context-group>
       </trans-unit>
@@ -722,7 +722,7 @@
         <source>Yours</source>
         <target>Lo tuyo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
       </trans-unit>
@@ -730,15 +730,15 @@
         <source>Shopping bag</source>
         <target>Bolsa de compras</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">47</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">4,5</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.ts</context>
           <context context-type="linenumber">30</context>
         </context-group>
       </trans-unit>
@@ -746,15 +746,15 @@
         <source>Wishlist</source>
         <target>Favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-footer.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-footer/site-footer.component.ts</context>
           <context context-type="linenumber">48</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">6,7</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">37</context>
         </context-group>
       </trans-unit>
@@ -762,7 +762,7 @@
         <source>Demonstration store · Nothing is charged or shipped</source>
         <target>Tienda de demostración · No se cobra ni se envía nada</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">1,4</context>
         </context-group>
       </trans-unit>
@@ -770,11 +770,11 @@
         <source>Menu</source>
         <target>Menú</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">6</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">98,99</context>
         </context-group>
       </trans-unit>
@@ -782,7 +782,7 @@
         <source>Departments</source>
         <target>Departamentos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">15,16</context>
         </context-group>
       </trans-unit>
@@ -790,7 +790,7 @@
         <source>Musa home</source>
         <target>Inicio de Musa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">28,30</context>
         </context-group>
       </trans-unit>
@@ -798,11 +798,11 @@
         <source>Search</source>
         <target>Buscar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">57</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">59,60</context>
         </context-group>
       </trans-unit>
@@ -810,7 +810,7 @@
         <source>Search products</source>
         <target>Buscar productos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">57,59</context>
         </context-group>
       </trans-unit>
@@ -818,7 +818,7 @@
         <source>On</source>
         <target>Sí</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">118,119</context>
         </context-group>
       </trans-unit>
@@ -826,7 +826,7 @@
         <source>Off</source>
         <target>No</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.html</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.html</context>
           <context context-type="linenumber">118,124</context>
         </context-group>
       </trans-unit>
@@ -834,7 +834,7 @@
         <source>Language: <x id="language" equiv-text="this.locale.language.name"/>. Prices in US dollars</source>
         <target>Idioma: <x id="language"/>. Precios en dólares estadounidenses</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">40</context>
         </context-group>
       </trans-unit>
@@ -842,7 +842,7 @@
         <source>Wishlist, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())"/></source>
         <target>Favoritos, <x id="INTERPOLATION" equiv-text="itemCount(this.wishlist.count())" /></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">41</context>
         </context-group>
       </trans-unit>
@@ -850,7 +850,7 @@
         <source>Shopping bag, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())"/></source>
         <target>Bolsa de compras, <x id="INTERPOLATION" equiv-text="itemCount(this.bag.count())" /></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">42</context>
         </context-group>
       </trans-unit>
@@ -858,7 +858,7 @@
         <source><x id="INTERPOLATION" equiv-text="this.activeInfo().label"/> categories</source>
         <target>Categorías de <x id="INTERPOLATION" equiv-text="this.activeInfo().label" /></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/core/layout/site-header.component.ts</context>
+          <context context-type="sourcefile">src/app/core/layout/site-header/site-header.component.ts</context>
           <context context-type="linenumber">43</context>
         </context-group>
       </trans-unit>
@@ -926,7 +926,7 @@
           <context context-type="linenumber">8</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">128</context>
         </context-group>
       </trans-unit>
@@ -942,7 +942,7 @@
         <source>This piece sold out after you added it. It won&apos;t be part of the order.</source>
         <target>Esta pieza se agotó después de que la agregaste. No formará parte del pedido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.html</context>
           <context context-type="linenumber">29,33</context>
         </context-group>
       </trans-unit>
@@ -950,7 +950,7 @@
         <source>Quantity</source>
         <target>Cantidad</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.html</context>
           <context context-type="linenumber">33,34</context>
         </context-group>
       </trans-unit>
@@ -958,7 +958,7 @@
         <source>Move to wishlist</source>
         <target>Mover a favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.html</context>
           <context context-type="linenumber">44,46</context>
         </context-group>
       </trans-unit>
@@ -966,7 +966,7 @@
         <source>Remove <x id="title" equiv-text="this.entry().item.title"/> from bag</source>
         <target>Quitar <x id="title"/> de la bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-line.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-line/bag-line.component.ts</context>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
@@ -974,7 +974,7 @@
         <source>Summary</source>
         <target>Resumen</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">2,4</context>
         </context-group>
       </trans-unit>
@@ -982,15 +982,15 @@
         <source>Total</source>
         <target>Total</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">5,8</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">89,91</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">59,60</context>
         </context-group>
       </trans-unit>
@@ -998,7 +998,7 @@
         <source>Demonstration: it won&apos;t be charged</source>
         <target>Demostración: no se cobrará</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">8,10</context>
         </context-group>
       </trans-unit>
@@ -1006,7 +1006,7 @@
         <source>Continue</source>
         <target>Continuar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/components/bag-summary.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/components/bag-summary/bag-summary.component.html</context>
           <context context-type="linenumber">10,13</context>
         </context-group>
       </trans-unit>
@@ -1014,7 +1014,7 @@
         <source>{VAR_PLURAL, plural, one {<x id="INTERPOLATION"/> item} few {<x id="INTERPOLATION"/> items} many {<x id="INTERPOLATION"/> items} other {<x id="INTERPOLATION"/> items}}</source>
         <target>{VAR_PLURAL, plural, one {<x id="INTERPOLATION" /> pieza} other {<x id="INTERPOLATION" /> piezas}}</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">5,7</context>
         </context-group>
       </trans-unit>
@@ -1022,11 +1022,11 @@
         <source>Continue shopping</source>
         <target>Seguir comprando</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">7,11</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">61,65</context>
         </context-group>
       </trans-unit>
@@ -1034,11 +1034,11 @@
         <source>Undo</source>
         <target>Deshacer</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">13,18</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">32,37</context>
         </context-group>
       </trans-unit>
@@ -1046,7 +1046,7 @@
         <source>Unavailable items (<x id="INTERPOLATION" equiv-text="{{ summary().unavailable.length }}"/>)</source>
         <target>Artículos no disponibles (<x id="INTERPOLATION" equiv-text="{{ summary().unavailable.length }}" />)</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">38,39</context>
         </context-group>
       </trans-unit>
@@ -1054,7 +1054,7 @@
         <source>Your shopping bag is empty</source>
         <target>Tu bolsa de compras está vacía</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">64,65</context>
         </context-group>
       </trans-unit>
@@ -1062,7 +1062,7 @@
         <source>The pieces you add will appear here.</source>
         <target>Aquí aparecerán las piezas que agregues.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">65,67</context>
         </context-group>
       </trans-unit>
@@ -1070,7 +1070,7 @@
         <source>How it works</source>
         <target>Cómo funciona</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">76,77</context>
         </context-group>
       </trans-unit>
@@ -1078,7 +1078,7 @@
         <source>What you confirm is yours</source>
         <target>Lo que confirmas es tuyo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">77,78</context>
         </context-group>
       </trans-unit>
@@ -1086,7 +1086,7 @@
         <source> Pieces are not set aside while they are in the bag. When you confirm, Musa checks that they are still there and reserves them all, or none. </source>
         <target>Las piezas no se apartan mientras están en la bolsa. Al confirmar, Musa comprueba que sigan ahí y las reserva todas, o ninguna.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">79,82</context>
         </context-group>
       </trans-unit>
@@ -1094,7 +1094,7 @@
         <source>From your wishlist</source>
         <target>De tus favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">105,106</context>
         </context-group>
       </trans-unit>
@@ -1102,7 +1102,7 @@
         <source>There&apos;s more waiting for you</source>
         <target>Hay más esperándote</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">106,108</context>
         </context-group>
       </trans-unit>
@@ -1110,7 +1110,7 @@
         <source>Go to wishlist</source>
         <target>Ir a favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">108,110</context>
         </context-group>
       </trans-unit>
@@ -1118,7 +1118,7 @@
         <source>Recommendations</source>
         <target>Recomendaciones</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">120</context>
         </context-group>
       </trans-unit>
@@ -1126,15 +1126,15 @@
         <source>You may also like</source>
         <target>También te puede gustar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">120</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">70,73</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">69,72</context>
         </context-group>
       </trans-unit>
@@ -1142,7 +1142,7 @@
         <source>Recently viewed</source>
         <target>Vistos recientemente</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
@@ -1150,7 +1150,7 @@
         <source>Pick up where you left off</source>
         <target>Retoma donde te quedaste</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.html</context>
           <context context-type="linenumber">126</context>
         </context-group>
       </trans-unit>
@@ -1158,7 +1158,7 @@
         <source>Nothing is charged</source>
         <target>No se cobra nada</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
@@ -1166,7 +1166,7 @@
         <source>This is a demonstration: you can go all the way to the end.</source>
         <target>Es una demostración: puedes llegar hasta el final.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
@@ -1174,7 +1174,7 @@
         <source>The price you see</source>
         <target>El precio que ves</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">43</context>
         </context-group>
       </trans-unit>
@@ -1182,7 +1182,7 @@
         <source>If it changes while you buy, you are told before anything is ordered.</source>
         <target>Si cambia mientras compras, te avisamos antes de hacer el pedido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">44</context>
         </context-group>
       </trans-unit>
@@ -1190,7 +1190,7 @@
         <source>Follow it to the door</source>
         <target>Síguelo hasta la puerta</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">48</context>
         </context-group>
       </trans-unit>
@@ -1198,7 +1198,7 @@
         <source>A private link shows how your order is going.</source>
         <target>Un enlace privado te muestra cómo va tu pedido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
@@ -1206,7 +1206,7 @@
         <source>Removed <x id="title" equiv-text="entry.item.title"/></source>
         <target>Quitaste <x id="title"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">90</context>
         </context-group>
       </trans-unit>
@@ -1214,7 +1214,7 @@
         <source>Moved <x id="title" equiv-text="entry.item.title"/> to your wishlist</source>
         <target>Pasaste <x id="title"/> a favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/bag/pages/bag-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/bag/pages/bag-page/bag-page.component.ts</context>
           <context context-type="linenumber">99</context>
         </context-group>
       </trans-unit>
@@ -1222,7 +1222,7 @@
         <source>Everyone with a piece in <x id="INTERPOLATION" equiv-text="{{ info().label }}"/>. The artists are invented, like their work.</source>
         <target>Quienes tienen una pieza en <x id="INTERPOLATION"/>. Los artistas son inventados, igual que su obra.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.html</context>
           <context context-type="linenumber">6,8</context>
         </context-group>
       </trans-unit>
@@ -1230,7 +1230,7 @@
         <source>Artists A to Z</source>
         <target>Artistas de la A a la Z</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.html</context>
           <context context-type="linenumber">13,14</context>
         </context-group>
       </trans-unit>
@@ -1238,27 +1238,27 @@
         <source>Home</source>
         <target>Inicio</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/brands/pages/brands-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/brands/pages/brands-page/brands-page.component.ts</context>
           <context context-type="linenumber">34</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">57</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">15</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">65</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
@@ -1370,7 +1370,7 @@
         <source>There is nothing to buy in your bag</source>
         <target>No hay nada que comprar en tu bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">13,16</context>
         </context-group>
       </trans-unit>
@@ -1378,15 +1378,15 @@
         <source>See all pieces</source>
         <target>Ver todas las piezas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">16,17</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">7,10</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">93,97</context>
         </context-group>
       </trans-unit>
@@ -1394,7 +1394,7 @@
         <source>Back to the bag</source>
         <target>Volver a la bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">17,21</context>
         </context-group>
       </trans-unit>
@@ -1402,7 +1402,7 @@
         <source>This is a demonstration: please use invented data.</source>
         <target>Es una demostración: usa datos inventados, por favor.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
@@ -1410,7 +1410,7 @@
         <source>Fill in an example</source>
         <target>Poner datos de ejemplo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">25,29</context>
         </context-group>
       </trans-unit>
@@ -1418,7 +1418,7 @@
         <source>Who is it for?</source>
         <target>¿Para quién es?</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">29,31</context>
         </context-group>
       </trans-unit>
@@ -1426,7 +1426,7 @@
         <source>First name</source>
         <target>Nombre</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">31</context>
         </context-group>
       </trans-unit>
@@ -1434,7 +1434,7 @@
         <source>Last name</source>
         <target>Apellido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">32</context>
         </context-group>
       </trans-unit>
@@ -1442,7 +1442,7 @@
         <source>Email</source>
         <target>Correo electrónico</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">33</context>
         </context-group>
       </trans-unit>
@@ -1450,7 +1450,7 @@
         <source>Where does it go?</source>
         <target>¿A dónde va?</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">38,40</context>
         </context-group>
       </trans-unit>
@@ -1458,7 +1458,7 @@
         <source>Street and number</source>
         <target>Calle y número</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">40</context>
         </context-group>
       </trans-unit>
@@ -1466,7 +1466,7 @@
         <source>City</source>
         <target>Ciudad</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">41</context>
         </context-group>
       </trans-unit>
@@ -1474,7 +1474,7 @@
         <source>Country</source>
         <target>País</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">43,46</context>
         </context-group>
       </trans-unit>
@@ -1482,7 +1482,7 @@
         <source>Choose</source>
         <target>Elige</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">54,56</context>
         </context-group>
       </trans-unit>
@@ -1490,7 +1490,7 @@
         <source>The countries didn&apos;t load.</source>
         <target>No se cargaron los países.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">62</context>
         </context-group>
       </trans-unit>
@@ -1498,7 +1498,7 @@
         <source>Your order</source>
         <target>Tu pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">72,74</context>
         </context-group>
       </trans-unit>
@@ -1506,7 +1506,7 @@
         <source>Change</source>
         <target>Cambiar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">73,75</context>
         </context-group>
       </trans-unit>
@@ -1514,11 +1514,11 @@
         <source>Qty <x id="INTERPOLATION" equiv-text="{{ entry.line.quantity }}"/></source>
         <target>Cantidad: <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">82,83</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">53,54</context>
         </context-group>
       </trans-unit>
@@ -1526,7 +1526,7 @@
         <source>Placing your order</source>
         <target>Haciendo tu pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">98,100</context>
         </context-group>
       </trans-unit>
@@ -1534,7 +1534,7 @@
         <source>Confirm order</source>
         <target>Confirmar pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">100,103</context>
         </context-group>
       </trans-unit>
@@ -1542,7 +1542,7 @@
         <source>You won&apos;t be charged, and nothing will be shipped.</source>
         <target>No se te cobrará, y no se enviará nada.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.html</context>
           <context context-type="linenumber">103,109</context>
         </context-group>
       </trans-unit>
@@ -1550,7 +1550,7 @@
         <source>Your details</source>
         <target>Tus datos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/checkout/pages/checkout-page/checkout-page.component.ts</context>
           <context context-type="linenumber">28</context>
         </context-group>
       </trans-unit>
@@ -1558,7 +1558,7 @@
         <source>Ways in</source>
         <target>Por dónde entrar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/components/edit-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/components/edit-tiles/edit-tiles.component.ts</context>
           <context context-type="linenumber">20</context>
         </context-group>
       </trans-unit>
@@ -1566,15 +1566,15 @@
         <source>Explore more</source>
         <target>Explorar más</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/components/editorial-story.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/components/editorial-story/editorial-story.component.ts</context>
           <context context-type="linenumber">20</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">58</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel/product-carousel.component.ts</context>
           <context context-type="linenumber">23</context>
         </context-group>
       </trans-unit>
@@ -1582,7 +1582,7 @@
         <source>More to explore</source>
         <target>Más para explorar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/components/link-directory.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/components/link-directory/link-directory.component.ts</context>
           <context context-type="linenumber">25</context>
         </context-group>
       </trans-unit>
@@ -1686,15 +1686,15 @@
         <source>The collection</source>
         <target>La colección</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.html</context>
           <context context-type="linenumber">17,20</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">53,56</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">39</context>
         </context-group>
       </trans-unit>
@@ -1702,7 +1702,7 @@
         <source>All the pieces, one by one</source>
         <target>Todas las piezas, una por una</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.html</context>
           <context context-type="linenumber">19,22</context>
         </context-group>
       </trans-unit>
@@ -1710,7 +1710,7 @@
         <source>Browse by category</source>
         <target>Explora por categoría</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.html</context>
           <context context-type="linenumber">52,54</context>
         </context-group>
       </trans-unit>
@@ -1718,7 +1718,7 @@
         <source>More to explore in <x id="department" equiv-text="this.info().label"/></source>
         <target>Más para explorar en <x id="department" equiv-text="this.info().label" /></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">54</context>
         </context-group>
       </trans-unit>
@@ -1726,7 +1726,7 @@
         <source>Prices from</source>
         <target>Precios desde</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">71</context>
         </context-group>
       </trans-unit>
@@ -1734,7 +1734,7 @@
         <source>Pieces</source>
         <target>Piezas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">72</context>
         </context-group>
       </trans-unit>
@@ -1742,7 +1742,7 @@
         <source>Categories</source>
         <target>Categorías</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">113</context>
         </context-group>
       </trans-unit>
@@ -1750,7 +1750,7 @@
         <source>Ideas</source>
         <target>Ideas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/department/pages/department-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/department/pages/department-page/department-page.component.ts</context>
           <context context-type="linenumber">121</context>
         </context-group>
       </trans-unit>
@@ -1758,7 +1758,7 @@
         <source>From <x id="INTERPOLATION" equiv-text="{{ from() | price }}"/></source>
         <target>Desde <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/components/designer-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/components/designer-card/designer-card.component.html</context>
           <context context-type="linenumber">8,10</context>
         </context-group>
       </trans-unit>
@@ -1766,7 +1766,7 @@
         <source>Choose your world</source>
         <target>Elige tu mundo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">4,6</context>
         </context-group>
       </trans-unit>
@@ -1774,7 +1774,7 @@
         <source>Musa</source>
         <target>Musa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -1782,7 +1782,7 @@
         <source>Art to live with</source>
         <target>Arte para vivir con él</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">19,21</context>
         </context-group>
       </trans-unit>
@@ -1790,7 +1790,7 @@
         <source> Originals, numbered editions and pieces made by hand. Every page tells you what you are looking at: who made it, how, and how many there are. </source>
         <target>Originales, ediciones numeradas y piezas hechas a mano. Cada página te dice qué estás viendo: quién lo hizo, cómo y cuántos hay.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">21,24</context>
         </context-group>
       </trans-unit>
@@ -1798,7 +1798,7 @@
         <source>See the originals</source>
         <target>Ver los originales</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">24,25</context>
         </context-group>
       </trans-unit>
@@ -1806,7 +1806,7 @@
         <source>Curated for you</source>
         <target>Seleccionado para ti</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
@@ -1814,7 +1814,7 @@
         <source>The artists</source>
         <target>Los artistas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">36</context>
         </context-group>
       </trans-unit>
@@ -1822,11 +1822,11 @@
         <source>View all</source>
         <target>Ver todo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">36,37</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">59,63</context>
         </context-group>
       </trans-unit>
@@ -1834,7 +1834,7 @@
         <source>A place to start</source>
         <target>Por dónde empezar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">55,57</context>
         </context-group>
       </trans-unit>
@@ -1842,7 +1842,7 @@
         <source>One piece from each corner of the collection.</source>
         <target>Una pieza de cada rincón de la colección.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/home/pages/home-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/home/pages/home-page/home-page.component.html</context>
           <context context-type="linenumber">57,60</context>
         </context-group>
       </trans-unit>
@@ -1850,7 +1850,7 @@
         <source>Filters</source>
         <target>Filtros</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">9,10</context>
         </context-group>
       </trans-unit>
@@ -1858,7 +1858,7 @@
         <source>Category</source>
         <target>Categoría</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">12,13</context>
         </context-group>
       </trans-unit>
@@ -1866,15 +1866,15 @@
         <source>All</source>
         <target>Todo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">14,16</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">23,25</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">15</context>
         </context-group>
       </trans-unit>
@@ -1882,7 +1882,7 @@
         <source>Artist</source>
         <target>Artista</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
@@ -1890,7 +1890,7 @@
         <source>Clear all</source>
         <target>Borrar todo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">30,34</context>
         </context-group>
       </trans-unit>
@@ -1898,7 +1898,7 @@
         <source>Sort by</source>
         <target>Ordenar por</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">34,35</context>
         </context-group>
       </trans-unit>
@@ -1906,7 +1906,7 @@
         <source>{VAR_PLURAL, plural, one {<x id="INTERPOLATION"/> item} few {<x id="INTERPOLATION"/> items} many {<x id="INTERPOLATION"/> items} other {<x id="INTERPOLATION"/> items}}</source>
         <target>{VAR_PLURAL, plural, one {<x id="INTERPOLATION" /> pieza} other {<x id="INTERPOLATION" /> piezas}}</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">43,46</context>
         </context-group>
       </trans-unit>
@@ -1914,7 +1914,7 @@
         <source>Viewing <x id="INTERPOLATION" equiv-text="{{ visible().length }}"/> of <x id="INTERPOLATION_1" equiv-text="{{ results().length }}"/> items</source>
         <target>Viendo <x id="INTERPOLATION" equiv-text="{{ visible().length }}" /> de <x id="INTERPOLATION_1" equiv-text="{{ results().length }}" /> piezas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">60,61</context>
         </context-group>
       </trans-unit>
@@ -1922,7 +1922,7 @@
         <source>Load more</source>
         <target>Cargar más</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">65,71</context>
         </context-group>
       </trans-unit>
@@ -1930,7 +1930,7 @@
         <source>No pieces match your selection</source>
         <target>Ninguna pieza coincide con tu selección</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">71,72</context>
         </context-group>
       </trans-unit>
@@ -1938,7 +1938,7 @@
         <source>Try another category or artist, or clear your filters.</source>
         <target>Prueba con otra categoría o artista, o quita los filtros.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">72,73</context>
         </context-group>
       </trans-unit>
@@ -1946,7 +1946,7 @@
         <source>Clear all filters</source>
         <target>Borrar todos los filtros</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.html</context>
           <context context-type="linenumber">73,77</context>
         </context-group>
       </trans-unit>
@@ -1954,7 +1954,7 @@
         <source>Results for “<x id="query" equiv-text="this.search()"/>”</source>
         <target>Resultados para “<x id="query" equiv-text="this.search()" />”</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">88</context>
         </context-group>
       </trans-unit>
@@ -1962,7 +1962,7 @@
         <source>The whole collection: art, numbered editions and pieces for the home.</source>
         <target>La colección completa: arte, ediciones numeradas y piezas para la casa.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">104</context>
         </context-group>
       </trans-unit>
@@ -1970,7 +1970,7 @@
         <source>Search</source>
         <target>Búsqueda</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">111</context>
         </context-group>
       </trans-unit>
@@ -1978,7 +1978,7 @@
         <source>Paintings, sculptures and photographs. Some exist only once; others, in very short editions.</source>
         <target>Pinturas, esculturas y fotografías. Algunas existen una sola vez; otras, en ediciones muy cortas.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">142</context>
         </context-group>
       </trans-unit>
@@ -1986,7 +1986,7 @@
         <source>Prints and illustration in numbered runs: original graphic work, within reach.</source>
         <target>Grabado e ilustración en tirajes numerados: obra gráfica original, al alcance.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">143</context>
         </context-group>
       </trans-unit>
@@ -1994,7 +1994,7 @@
         <source>Ceramics, textiles and mirrors made by hand, to use and to look at.</source>
         <target>Cerámica, textiles y espejos hechos a mano, para usar y para mirar.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/listing/pages/product-listing-page/product-listing-page.component.ts</context>
           <context context-type="linenumber">144</context>
         </context-group>
       </trans-unit>
@@ -2002,11 +2002,11 @@
         <source>Error 404</source>
         <target>Error 404</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">2,3</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">90,91</context>
         </context-group>
       </trans-unit>
@@ -2014,7 +2014,7 @@
         <source>We couldn’t find this page</source>
         <target>No encontramos esta página</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">3,4</context>
         </context-group>
       </trans-unit>
@@ -2022,7 +2022,7 @@
         <source>The link may be broken, or the page may have moved.</source>
         <target>Puede que el enlace esté roto o que la página se haya movido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">4,6</context>
         </context-group>
       </trans-unit>
@@ -2030,11 +2030,11 @@
         <source>Back to home</source>
         <target>Volver al inicio</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/not-found/pages/not-found-page/not-found-page.component.html</context>
           <context context-type="linenumber">6,7</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">67,70</context>
         </context-group>
       </trans-unit>
@@ -2042,7 +2042,7 @@
         <source>Order <x id="INTERPOLATION" equiv-text="{{ order.orderId }}"/></source>
         <target>Pedido <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
@@ -2050,7 +2050,7 @@
         <source>To <x id="INTERPOLATION" equiv-text="{{ order.city }}"/>, <x id="INTERPOLATION_1" equiv-text="{{ order.country }}"/></source>
         <target>A <x id="INTERPOLATION"/>, <x id="INTERPOLATION_1"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
@@ -2058,7 +2058,7 @@
         <source>Keep this link: it is the only way back to your order. No email is sent.</source>
         <target>Guarda este enlace: es la única forma de volver a tu pedido. No se envía ningún correo.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">17,18</context>
         </context-group>
       </trans-unit>
@@ -2066,11 +2066,11 @@
         <source>Link copied</source>
         <target>Enlace copiado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">19</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">21,25</context>
         </context-group>
       </trans-unit>
@@ -2078,7 +2078,7 @@
         <source>Copy the link</source>
         <target>Copiar el enlace</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">19,21</context>
         </context-group>
       </trans-unit>
@@ -2086,7 +2086,7 @@
         <source>This order won&apos;t go ahead, and nothing was charged. Its pieces are back in the store.</source>
         <target>Este pedido no seguirá adelante, y no se cobró nada. Sus piezas volvieron a la tienda.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">25,27</context>
         </context-group>
       </trans-unit>
@@ -2094,7 +2094,7 @@
         <source>Progress</source>
         <target>Avance</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">27,28</context>
         </context-group>
       </trans-unit>
@@ -2102,7 +2102,7 @@
         <source>Tracking number: <x id="INTERPOLATION" equiv-text="{{ order.trackingNumber }}"/></source>
         <target>Número de guía: <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">36,37</context>
         </context-group>
       </trans-unit>
@@ -2110,7 +2110,7 @@
         <source>Pending</source>
         <target>Pendiente</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">39,44</context>
         </context-group>
       </trans-unit>
@@ -2118,11 +2118,11 @@
         <source>Demonstration store: nothing is charged or shipped</source>
         <target>Tienda de demostración: no se cobra ni se envía nada</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">60,61</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">44,48</context>
         </context-group>
       </trans-unit>
@@ -2130,7 +2130,7 @@
         <source>We can&apos;t find that order</source>
         <target>No encontramos ese pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">65,66</context>
         </context-group>
       </trans-unit>
@@ -2138,7 +2138,7 @@
         <source>Check that the link is complete.</source>
         <target>Revisa que el enlace esté completo.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">66,67</context>
         </context-group>
       </trans-unit>
@@ -2146,7 +2146,7 @@
         <source>We can&apos;t show your order right now</source>
         <target>Ahora no podemos mostrar tu pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">71,72</context>
         </context-group>
       </trans-unit>
@@ -2154,7 +2154,7 @@
         <source>Your order is safe. Try again in a moment.</source>
         <target>Tu pedido está a salvo. Inténtalo de nuevo en un momento.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.html</context>
           <context context-type="linenumber">72,73</context>
         </context-group>
       </trans-unit>
@@ -2162,7 +2162,7 @@
         <source>Confirmed</source>
         <target>Confirmado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">11</context>
         </context-group>
       </trans-unit>
@@ -2170,7 +2170,7 @@
         <source>Your pieces are set aside.</source>
         <target>Tus piezas están apartadas.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">11</context>
         </context-group>
       </trans-unit>
@@ -2178,7 +2178,7 @@
         <source>Paid</source>
         <target>Pagado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">12</context>
         </context-group>
       </trans-unit>
@@ -2186,7 +2186,7 @@
         <source>The payment is simulated: the store marks it.</source>
         <target>El pago es simulado: lo marca la tienda.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">12</context>
         </context-group>
       </trans-unit>
@@ -2194,7 +2194,7 @@
         <source>On its way</source>
         <target>En camino</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
@@ -2202,7 +2202,7 @@
         <source>The order left with its tracking number.</source>
         <target>El pedido salió con su número de guía.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">13</context>
         </context-group>
       </trans-unit>
@@ -2210,7 +2210,7 @@
         <source>Delivered</source>
         <target>Entregado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
@@ -2218,7 +2218,7 @@
         <source>That&apos;s all. Thank you.</source>
         <target>Eso es todo. Gracias.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
@@ -2226,7 +2226,7 @@
         <source>Order cancelled</source>
         <target>Pedido cancelado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">53</context>
         </context-group>
       </trans-unit>
@@ -2234,7 +2234,7 @@
         <source>Thank you, your order is placed</source>
         <target>Gracias, tu pedido está hecho</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
@@ -2242,7 +2242,7 @@
         <source>How your order is going</source>
         <target>Así va tu pedido</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/order/pages/order-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/order/pages/order-page/order-page.component.ts</context>
           <context context-type="linenumber">55</context>
         </context-group>
       </trans-unit>
@@ -2250,7 +2250,7 @@
         <source>Technique</source>
         <target>Técnica</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">21,22</context>
         </context-group>
       </trans-unit>
@@ -2258,7 +2258,7 @@
         <source>Size</source>
         <target>Medidas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">22,23</context>
         </context-group>
       </trans-unit>
@@ -2266,7 +2266,7 @@
         <source>Availability</source>
         <target>Disponibilidad</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">23,27</context>
         </context-group>
       </trans-unit>
@@ -2274,23 +2274,23 @@
         <source>Sold out</source>
         <target>Agotado</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">28,29</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.html</context>
           <context context-type="linenumber">15,19</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/price-tag.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/price-tag/price-tag.component.html</context>
           <context context-type="linenumber">2,4</context>
         </context-group>
       </trans-unit>
@@ -2298,7 +2298,7 @@
         <source>This piece is sold out. Save it to your wishlist to keep it close.</source>
         <target>Esta pieza está agotada. Guárdala en favoritos para tenerla cerca.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">29,31</context>
         </context-group>
       </trans-unit>
@@ -2306,11 +2306,11 @@
         <source>Added to bag</source>
         <target>Agregado a la bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">32</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.html</context>
           <context context-type="linenumber">38,40</context>
         </context-group>
       </trans-unit>
@@ -2318,15 +2318,15 @@
         <source>Add to bag</source>
         <target>Agregar a la bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">32,35</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.html</context>
           <context context-type="linenumber">40,46</context>
         </context-group>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-card.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card/product-card.component.html</context>
           <context context-type="linenumber">32,35</context>
         </context-group>
       </trans-unit>
@@ -2334,7 +2334,7 @@
         <source>View bag (<x id="INTERPOLATION" equiv-text="{{ bagCount() }}"/>)</source>
         <target>Ver bolsa (<x id="INTERPOLATION" equiv-text="{{ bagCount() }}" />)</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">35,36</context>
         </context-group>
       </trans-unit>
@@ -2342,7 +2342,7 @@
         <source>Saved to wishlist</source>
         <target>Guardado en favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">42</context>
         </context-group>
       </trans-unit>
@@ -2350,7 +2350,7 @@
         <source>Add to wishlist</source>
         <target>Agregar a favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">42,44</context>
         </context-group>
       </trans-unit>
@@ -2358,7 +2358,7 @@
         <source>Goes well with</source>
         <target>Combina con</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">68,71</context>
         </context-group>
       </trans-unit>
@@ -2366,7 +2366,7 @@
         <source>This piece is not in the store</source>
         <target>Esta pieza no está en la tienda</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">91,92</context>
         </context-group>
       </trans-unit>
@@ -2374,7 +2374,7 @@
         <source>It may have been withdrawn, or the link is not right.</source>
         <target>Puede que se haya retirado, o que el enlace no sea correcto.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.html</context>
           <context context-type="linenumber">92,93</context>
         </context-group>
       </trans-unit>
@@ -2382,7 +2382,7 @@
         <source>More by <x id="artist" equiv-text="this.product()?.artist ?? &apos;&apos;"/></source>
         <target>Más de <x id="artist"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
@@ -2390,7 +2390,7 @@
         <source><x id="pieces" equiv-text="pieceCount(item.stock)"/> available</source>
         <target><x id="pieces"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">45</context>
         </context-group>
       </trans-unit>
@@ -2398,7 +2398,7 @@
         <source>What you get</source>
         <target>Qué recibes</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">93</context>
         </context-group>
       </trans-unit>
@@ -2406,7 +2406,7 @@
         <source>Reference: <x id="id" equiv-text="item.id"/></source>
         <target>Referencia: <x id="id"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">93</context>
         </context-group>
       </trans-unit>
@@ -2414,7 +2414,7 @@
         <source>About this piece</source>
         <target>Sobre esta pieza</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">95</context>
         </context-group>
       </trans-unit>
@@ -2422,7 +2422,7 @@
         <source>The piece and its artist are invented for this demonstration, and the photo was made with artificial intelligence.</source>
         <target>La pieza y su artista son inventados para esta demostración, y la foto se hizo con inteligencia artificial.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">97</context>
         </context-group>
       </trans-unit>
@@ -2430,7 +2430,7 @@
         <source>How buying works</source>
         <target>Cómo se compra</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">101</context>
         </context-group>
       </trans-unit>
@@ -2438,7 +2438,7 @@
         <source>When you confirm, Musa sets your piece aside before creating the order. If someone else got there first, you are told and nothing is ordered.</source>
         <target>Al confirmar, Musa aparta tu pieza antes de crear el pedido. Si alguien llegó antes, te avisa y no se hace ningún pedido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">103</context>
         </context-group>
       </trans-unit>
@@ -2446,7 +2446,7 @@
         <source>You get a private link to follow the order.</source>
         <target>Recibes un enlace privado para seguir tu pedido.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">104</context>
         </context-group>
       </trans-unit>
@@ -2454,7 +2454,7 @@
         <source>The original work. There is only one, and it is this one.</source>
         <target>La obra original. Hay una sola, y es esta.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">133</context>
         </context-group>
       </trans-unit>
@@ -2462,7 +2462,7 @@
         <source>One piece of a limited edition. No more will be made than the edition says.</source>
         <target>Una pieza de una edición limitada. No se harán más de las que dice la edición.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">134</context>
         </context-group>
       </trans-unit>
@@ -2470,7 +2470,7 @@
         <source>A print of the illustration. It is not numbered, and more may be made.</source>
         <target>Una lámina de la ilustración. No está numerada y pueden hacerse más.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">135</context>
         </context-group>
       </trans-unit>
@@ -2478,7 +2478,7 @@
         <source>A piece made by hand. Yours will have small differences from the photo.</source>
         <target>Una pieza hecha a mano. La tuya tendrá pequeñas diferencias con la foto.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/product/pages/product-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/product/pages/product-page/product-page.component.ts</context>
           <context context-type="linenumber">136</context>
         </context-group>
       </trans-unit>
@@ -2486,7 +2486,7 @@
         <source>Remove <x id="title" equiv-text="this.item().title"/> from wishlist</source>
         <target>Quitar <x id="title"/> de favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/components/wishlist-card/wishlist-card.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -2494,7 +2494,7 @@
         <source>{VAR_PLURAL, plural, one {<x id="INTERPOLATION"/> item} few {<x id="INTERPOLATION"/> items} many {<x id="INTERPOLATION"/> items} other {<x id="INTERPOLATION"/> items}}</source>
         <target>{VAR_PLURAL, plural, one {<x id="INTERPOLATION" /> pieza} other {<x id="INTERPOLATION" /> piezas}}</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">7,11</context>
         </context-group>
       </trans-unit>
@@ -2502,7 +2502,7 @@
         <source>Show</source>
         <target>Mostrar</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
@@ -2510,7 +2510,7 @@
         <source>Removed <x id="INTERPOLATION" equiv-text="{{ last.item.title }}"/></source>
         <target>Quitaste <x id="INTERPOLATION"/></target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">31,32</context>
         </context-group>
       </trans-unit>
@@ -2518,7 +2518,7 @@
         <source>Nothing here right now.</source>
         <target>No hay nada aquí por ahora.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">49</context>
         </context-group>
       </trans-unit>
@@ -2526,7 +2526,7 @@
         <source>Show all</source>
         <target>Mostrar todo</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">49,51</context>
         </context-group>
       </trans-unit>
@@ -2534,7 +2534,7 @@
         <source>Your wishlist is empty</source>
         <target>Aún no tienes favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">55,56</context>
         </context-group>
       </trans-unit>
@@ -2542,7 +2542,7 @@
         <source>Tap the heart on any piece to save it here, and come back to it whenever you like.</source>
         <target>Toca el corazón en cualquier pieza para guardarla aquí y vuelve a ella cuando quieras.</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.html</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.html</context>
           <context context-type="linenumber">56,58</context>
         </context-group>
       </trans-unit>
@@ -2550,7 +2550,7 @@
         <source>Available</source>
         <target>Disponibles</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
@@ -2558,7 +2558,7 @@
         <source>Based on your wishlist</source>
         <target>Según tus favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page.component.ts</context>
+          <context context-type="sourcefile">src/app/features/wishlist/pages/wishlist-page/wishlist-page.component.ts</context>
           <context context-type="linenumber">38</context>
         </context-group>
       </trans-unit>
@@ -2566,7 +2566,7 @@
         <source>Featured artists</source>
         <target>Artistas destacados</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/brand-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/brand-tiles/brand-tiles.component.ts</context>
           <context context-type="linenumber">19</context>
         </context-group>
       </trans-unit>
@@ -2574,7 +2574,7 @@
         <source>All artists</source>
         <target>Todos los artistas</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/brand-tiles.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/brand-tiles/brand-tiles.component.ts</context>
           <context context-type="linenumber">21</context>
         </context-group>
       </trans-unit>
@@ -2582,7 +2582,7 @@
         <source>Breadcrumb</source>
         <target>Ruta de navegación</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/breadcrumb.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/breadcrumb/breadcrumb.component.html</context>
           <context context-type="linenumber">1,2</context>
         </context-group>
       </trans-unit>
@@ -2590,7 +2590,7 @@
         <source>One of a kind piece</source>
         <target>Pieza única</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-card.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card/product-card.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
@@ -2598,7 +2598,7 @@
         <source>Add <x id="INTERPOLATION" equiv-text="this.item().title"/> to bag</source>
         <target>Agregar <x id="INTERPOLATION"/> a la bolsa</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-card.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/product-card/product-card.component.ts</context>
           <context context-type="linenumber">29</context>
         </context-group>
       </trans-unit>
@@ -2606,7 +2606,7 @@
         <source>Previous products</source>
         <target>Productos anteriores</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel/product-carousel.component.html</context>
           <context context-type="linenumber">11,12</context>
         </context-group>
       </trans-unit>
@@ -2614,7 +2614,7 @@
         <source>Next products</source>
         <target>Productos siguientes</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/product-carousel.component.html</context>
+          <context context-type="sourcefile">src/app/shared/components/product-carousel/product-carousel.component.html</context>
           <context context-type="linenumber">14,15</context>
         </context-group>
       </trans-unit>
@@ -2622,7 +2622,7 @@
         <source>this item</source>
         <target>esta pieza</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button/wishlist-button.component.ts</context>
           <context context-type="linenumber">14</context>
         </context-group>
       </trans-unit>
@@ -2630,7 +2630,7 @@
         <source>Save <x id="item" equiv-text="this.label()"/> to wishlist</source>
         <target>Guardar <x id="item" equiv-text="this.label()" /> en favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button/wishlist-button.component.ts</context>
           <context context-type="linenumber">16</context>
         </context-group>
       </trans-unit>
@@ -2638,7 +2638,7 @@
         <source>Remove <x id="item" equiv-text="this.label()"/> from wishlist</source>
         <target>Quitar <x id="item" equiv-text="this.label()" /> de favoritos</target>
         <context-group purpose="location">
-          <context context-type="sourcefile">src/app/shared/components/wishlist-button.component.ts</context>
+          <context context-type="sourcefile">src/app/shared/components/wishlist-button/wishlist-button.component.ts</context>
           <context context-type="linenumber">17</context>
         </context-group>
       </trans-unit>
