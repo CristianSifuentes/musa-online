@@ -16,6 +16,10 @@ export default defineConfig(
         project: ['./tsconfig.app.json', './tsconfig.spec.json', './tsconfig.e2e.json'],
         tsconfigRootDir: import.meta.dirname
       }
+    },
+    rules: {
+      // Every form is a Signal Form (D53): the classic ones don't come back.
+      'no-restricted-imports': ['error', { paths: [{ name: '@angular/forms', message: 'Use @angular/forms/signals (D53).' }] }]
     }
   },
   {

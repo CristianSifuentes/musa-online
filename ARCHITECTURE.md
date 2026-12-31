@@ -59,6 +59,7 @@ Los componentes conservan su nombre de Vestra, también `designer-card` y `brand
 
 - **Reintentar es seguro.** `features/checkout/services/purchase-attempt.ts` guarda una huella de la compra con su clave: repetir lo mismo, también después de recargar, devuelve el mismo pedido.
 - **Se compra lo que se vio.** Se envía el total de la pantalla; si Musa tiene otro, no hay pedido y se enseña el nuevo.
+- **El formulario es un Signal Form** (D53) con las reglas de `validateBuyer`. Lo que Musa rechaza no se le devuelve a Angular: bloquearía el siguiente envío hasta editar algo (D54, angular#67882).
 - **Cada rechazo dice qué hacer:** un dato mal, la bolsa cambió o conviene reintentar (`problemOf`, en `features/checkout/models/purchase.model.ts`).
 - **La página del pedido pregunta cada 10 segundos** mientras puede avanzar y está a la vista.
 - **El enlace es privado:** la página no lo revela a otros sitios (`referrer`), y quien lo tenga ve el pedido.
