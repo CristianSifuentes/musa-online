@@ -79,3 +79,15 @@ Los componentes conservan su nombre de Vestra, también `designer-card` y `brand
 | Las unidades pueden cambiar mientras se navega | Aceptado: la bolsa vuelve a preguntar, y Musa decide al comprar |
 | La lista de piezas está en Musa y su ficha, aquí | Una pieza sin ficha no se ve; una prueba cuenta las 24 |
 | Las herramientas de compilación tienen avisos de seguridad sin corrección | Abierto. No llegan a la tienda compilada |
+
+## Las fotos
+
+Se guardan con el código de su pieza (`PINT-101.png`) en `../imagenes-tienda`, y `python3 tools/photos.py` las prepara. Necesita Pillow.
+
+**Una pieza sin foto no se muestra** en la tienda compilada. En desarrollo sale con un recuadro gris.
+
+## Cambiar un texto
+
+1. En el código, en inglés y con su identificador: `i18n="@@area.nombre"`.
+2. `npm run extract-i18n`
+3. `python3 tools/translate.py nuevos.json`, con `{"area.nombre": "texto en español"}`. Si falta alguno, lo dice.

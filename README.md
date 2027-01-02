@@ -1,36 +1,42 @@
 # Musa Online
 
-La tienda de [Musa](https://github.com/CristianSifuentes/Musa) para el comprador: 24 piezas de arte y diseño, compra como invitado y pago simulado. Nace como copia de [Vestra](https://github.com/CristianSifuentes/vestra) (`ba7ae2e`): mismo diseño y mismos estilos. La estructura del código es ya la suya, por funcionalidades.
+**La tienda de arte para quien compra:** 24 piezas, compra como invitado y seguimiento del pedido, en español e inglés. Angular 22.
 
-**Estado:** completa en local: las 24 piezas con su foto, compra como invitado y seguimiento del pedido. La intención, las decisiones y los resultados están en Musa: `docs/musa-v2/18-tienda.md`.
+Es parte de **[Musa Platform](https://github.com/CristianSifuentes/musa-platform)**. El backend es [Musa](https://github.com/CristianSifuentes/Musa) y el panel, [musa-web](https://github.com/CristianSifuentes/musa-web).
 
-**Es una demostración.** Las piezas, los artistas y las fotos son inventados; no se cobra ni se envía nada.
+```mermaid
+flowchart LR
+    shop["musa-online<br/>:4300"] -->|"/api/shop"| gw["Gateway de Musa<br/>:7283"]
+    gw -->|"mirar"| r["Catalog.Api.Read"]
+    gw -->|"comprar"| s["Sales"]
+```
 
 ## Ejecutar
 
-Musa tiene que estar levantada (`tools/verificacion/levantar.sh`, en su repositorio) y con la colección creada (`tools/tienda/coleccion.sh crear`).
+Primero levanta Musa (`tools/verificacion/levantar.sh`, en su repositorio): también crea las 24 piezas. Después, aquí, `npm ci`.
 
 | Qué | Comando |
 |---|---|
-| La tienda en español, en http://localhost:4300 | `npm start` |
-| En inglés | `npm run start:en` |
-| Pruebas | `npm test` |
-| Revisar el código (lint) | `npm run lint` |
+| Abrir la tienda en http://localhost:4300 | `npm start` |
+| Abrirla en inglés | `npm run start:en` |
+| Pruebas unitarias | `npm test` |
 | Pruebas en el navegador, contra Musa real | `npm run e2e` |
-| Compilar los dos idiomas: español en `/`, inglés en `/en/` | `npm run build` |
+| Lint y límites entre carpetas | `npm run lint` · `npm run boundaries` |
+| Compilar los dos idiomas | `npm run build` |
 
-Compilada, la sirve el gateway de Musa a quien entra desde fuera con el código de comprador.
+## Lo que hay que saber
 
-## Las fotos
+- **Es una demostración:** las piezas, los artistas y las fotos son inventados. No se cobra ni se envía nada.
+- **Precios y unidades vienen de Musa.** Aquí solo están las fichas y las fotos.
+- **No hay cuentas.** La bolsa y los favoritos viven en el navegador.
+- **El pedido se sigue con un enlace firmado,** que no muestra el correo ni la calle.
 
-Se guardan con el código de su pieza (`PINT-101.png`) en `../imagenes-tienda`, y `python3 tools/photos.py` las prepara. Necesita Pillow.
+## Estructura
 
-**Una pieza sin foto no se muestra** en la tienda compilada. En desarrollo sale con un recuadro gris.
+| Carpeta | Contiene |
+|---|---|
+| `src/app/features` | Una carpeta por funcionalidad: `home`, `listing`, `product`, `bag`, `checkout`, `order`… Una no importa a otra |
+| `src/app/core` | Lo que usan varias: cabecera, pie, catálogo, bolsa y favoritos |
+| `src/app/shared` | Piezas que solo se ven: tarjeta, precio y campos |
 
-## Cambiar un texto
-
-1. En el código, en inglés y con su identificador: `i18n="@@area.nombre"`.
-2. `npm run extract-i18n`
-3. `python3 tools/translate.py nuevos.json`, con `{"area.nombre": "texto en español"}`. Si falta alguno, lo dice.
-
-La estructura y lo que cambia frente a Vestra: [`ARCHITECTURE.md`](ARCHITECTURE.md).
+Nació como copia de Vestra, otra tienda propia. Diseño, fotos y traducciones: **[ARCHITECTURE.md](ARCHITECTURE.md)**.
